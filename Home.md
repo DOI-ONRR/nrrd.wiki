@@ -10,7 +10,7 @@ Our working principles are based largely on those of [18F]( https://18f.gsa.gov/
 
 ### User-centered design and development
 
-Our team follows [user-centered design and development practices]( https://github.com/ONRR/doi-extractives-data/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at nrrd@onrr.gov.
+Our team follows [user-centered design and development practices](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at nrrd@onrr.gov.
 
 ### Working in the open
 
