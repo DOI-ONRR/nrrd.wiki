@@ -14,7 +14,7 @@ Our team follows [user-centered design and development practices]( https://githu
 
 ### Working in the open
 
-We work in the open, with open-source tools. We believe this approach is a good fit for government. [All of our site changes]( https://github.com/ONRR/doi-extractives-data/commits/dev) and [issues]( https://github.com/ONRR/doi-extractives-data/issues) are captured here in our GitHub repository, and anyone can clone our codebase. [Our license is Creative Commons]( https://github.com/ONRR/doi-extractives-data/blob/dev/LICENSE.md) and in the public domain.
+We work in the open, with open-source tools. We believe this approach is a good fit for government. [All of our site changes]( https://github.com/ONRR/nrrd) and [issues]( https://github.com/ONRR/nrrd/issues) are captured here in our GitHub repository, and anyone can clone our codebase. [Our license is Creative Commons]( https://github.com/ONRR/doi-extractives-data/blob/dev/LICENSE.md) and in the public domain.
 
 ### Our duty is to everyone
 
