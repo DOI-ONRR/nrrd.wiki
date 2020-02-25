@@ -12,7 +12,7 @@ The purpose of our innovation design blog is to share our user-centered design a
 
 Our blog is built with the open source site generator [GatsbyJS](https://www.gatsbyjs.org/). We built the blog in Gatsby as we simultaneously migrate the NRRD codebase from Jekyll to Gatsby.
 
-The blog is published on the same domain as NRRD (revenuedata.doi.gov/blog), and we manage the workflow for it in the same GitHub repository ([github/onrr/doi-extractives-data](https://github.com/ONRR/doi-extractives-data)). The blog is in a directory called `blog-site`. We manage the workflow in this folder of the NRRD repository; [Federalist](https://federalist.18f.gov/) builds the site and serves it at revenuedata.doi.gov/blog.
+The blog is published on the same domain as NRRD (revenuedata.doi.gov/blog), and we manage the workflow for it in the same GitHub repository ([github/onrr/doi-extractives-data](https://github.com/ONRR/need)). The blog is in a directory called `blog-site`. We manage the workflow in this folder of the NRRD repository; [Federalist](https://federalist.18f.gov/) builds the site and serves it at revenuedata.doi.gov/blog.
 
 ## Workflow
 
