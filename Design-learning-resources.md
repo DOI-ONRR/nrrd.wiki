@@ -31,7 +31,7 @@ In [issue #2861](https://github.com/18F/doi-extractives-data/issues/2861) the te
 
 ## Accessibility
 #### 1. External trainings / resources 
-- Resources in the [NRRD site wiki](https://github.com/18F/nrrd/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government#accessibility)
+- Resources in the [NRRD site wiki](https://github.com/onrr/nrrd/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government#accessibility)
 #### 2. Join communities of practice (gov/non-gov)
 - [Meetups for Accessibility or A11y groups](https://www.meetup.com/topics/accessibility/) (in many locations nationwide)  
 
