@@ -26,7 +26,6 @@ We'll cover each aspect of the workflow step by step below.
 ### Roles
 
 #### Editorial
-- **Managing editor**: Ryan Johnson, content strategist at the Office of Natural Resources Revenue
 - **Product owner and chief editor**: Jennifer Malcolm, product manager at the Office of Natural Resources Revenue
 
 #### Authors
