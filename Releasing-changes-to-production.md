@@ -1,4 +1,4 @@
-We aim to release changes to the [live site](https://revenuedata.doi.gov/) once a sprint, with rare [ad hoc releases](https://github.com/ONRR/doi-extractives-data/wiki/Releasing-changes-to-production/#ad-hoc-or-emergency-releases) as necessary. This generally follows a pretty simple process.
+We aim to release changes to the [live site](https://revenuedata.doi.gov/) once a sprint, with rare [ad hoc releases](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production/#ad-hoc-or-emergency-releases) as necessary. This generally follows a pretty simple process.
 
 ### Regular releases 
 
