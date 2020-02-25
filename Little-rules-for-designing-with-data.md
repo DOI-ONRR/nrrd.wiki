@@ -10,7 +10,7 @@ Your reward:
 
 ## The highest level!
 
-1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/18F/doi-extractives-data/wiki) for links to examples of this process.
+1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/18F/nrrd/wiki) for links to examples of this process.
 2. Get yer data! For reals! No mock data! The real deal data you'll need to display!
 3. Start to learn what this data actually says (and does not say) through throw-away prototypes, writing human-readable sentences, and design studios with your entire team.
 4. Build out your best design ideas _just enough_ to be able to show them to your target audiences, learn things.
@@ -45,7 +45,7 @@ Let's break it down -- this time, with rules!
 ### 4. Build out and test your most promising prototypes with target humans
 
 - **Once you think you've got a data communication idea, build it!** Perhaps even run a [design studio](https://18f.gsa.gov/2014/09/25/design-studio-onrr/) to brainstorm ideas! But...
-- **Only build what is strictly necessary to take the next step.** Your goal is not to build a finished product, but to learn enough to go back to the drawing board and resolve any issues that your testing reveals. Because you're absolutely not going to get it right the first, second, or even third time. Nope, you're not. And that's OK! Here's an [early research plan](https://github.com/18F/doi-extractives-data/blob/research/research/10_sprint-elegantechidna/sprint-elegantechidna_research-plan.md) from testing our ideas about state profile pages. And here's an early build of that page:
+- **Only build what is strictly necessary to take the next step.** Your goal is not to build a finished product, but to learn enough to go back to the drawing board and resolve any issues that your testing reveals. Because you're absolutely not going to get it right the first, second, or even third time. Nope, you're not. And that's OK! Here's an [early research plan](https://github.com/onrr/nrrd/blob/research/research/10_sprint-elegantechidna/sprint-elegantechidna_research-plan.md) from testing our ideas about state profile pages. And here's an early build of that page:
 <img width="802" alt="screenshot 2017-05-01 17 46 11" src="https://cloud.githubusercontent.com/assets/4827522/25600117/a86d56c2-2e96-11e7-9d9e-d5dea8e0a5ff.png">
 
 ----------
@@ -55,7 +55,7 @@ Let's break it down -- this time, with rules!
 
 ## Other tips
 
-- **Never skip retro.** Ever. Even if it feels like your team is going along just great. Here's a [suggested retro technique](https://github.com/18F/doi-extractives-data/wiki/Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
+- **Never skip retro.** Ever. Even if it feels like your team is going along just great. Here's a [suggested retro technique](https://github.com/onrr/nrrd/wiki/Sample-retro-doc). If you're not already holding retros once a sprint, go ahead, get started :)
 - **Be wary of any team that wants designers to work separately from developers.** Watch out for words like 'handoff'.
 - **Think about maintenance.** What does your data pipeline look like? Can you suggest content that pulls from data rather than needs to be special-snowflake written and updated across the site?
 - **As you learn, you'll learn how to structure the data pipeline, too.** This process is how you understand how your data could be pulled in and organized to best support what you want to support, and not be over-engineered to support use cases that you don't need.
