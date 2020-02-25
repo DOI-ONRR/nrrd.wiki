@@ -2,7 +2,7 @@ _written by [@meiqimichelle](https://github.com/meiqimichelle); h/t to Ultrasaur
 
 We've all done it. Mocked up a perfect dashboard with evenly-spaced bars on the bar charts, each with a readable label (because of course all the bars are big enough for that). All the boxes look so nice, evenly spaced. Then, in comes the data, and it's a jungle out there! The biggest value on the bar chart is huge, rendering the rest of the bars unreadable. We forgot to design for what we thought were mere edge cases (data-equals-zero versus data-equals-no-data, anyone?). Some labels are coming in at one word, and others hefting across at seven, nothing is lined up anymore! Worst of all, with a launch deadline looming, there's no space to make it better.
 
-...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://useiti.doi.gov/. This page is called 'rules' but I encourage you to think of them more as 'guidelines.' Improvise from here and form a process that works for you and your team.
+...But it doesn't have to be this way. Here, documented, is the user-research- and data-driven design and prototyping process that created https://revenuedata.doi.gov. This page is called 'rules' but I encourage you to think of them more as 'guidelines.' Improvise from here and form a process that works for you and your team.
 
 Your reward:
 - Team flow that creates designs that fit the data
@@ -10,7 +10,7 @@ Your reward:
 
 ## The highest level!
 
-1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/18F/nrrd/wiki) for links to examples of this process.
+1. Do user research without assuming what data or content your user groups are interested in. Check out our [wiki home page](https://github.com/onrr/nrrd/wiki) for links to examples of this process.
 2. Get yer data! For reals! No mock data! The real deal data you'll need to display!
 3. Start to learn what this data actually says (and does not say) through throw-away prototypes, writing human-readable sentences, and design studios with your entire team.
 4. Build out your best design ideas _just enough_ to be able to show them to your target audiences, learn things.
