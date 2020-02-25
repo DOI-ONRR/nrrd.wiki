@@ -27,7 +27,7 @@ GitHub is a platform for collaborative web development.
 
   - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
-  - [ ] Subscribe to the [doi-extractives-data repository](https://github.com/ONRR/doi-extractives-data) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity.
+  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity.
 
 ## Get access to other project tools and services that the team uses to communicate
 
@@ -41,26 +41,26 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 
 ## Learn about the project background and how the team works
 
-- [ ] Read the [Product Framing](https://github.com/ONRR/doi-extractives-data/wiki/product-framing) document
+- [ ] Read the [Product Framing](https://github.com/onrr/nrrd/wiki/product-framing) document
 
-- [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/doi-extractives-data/wiki/home)
+- [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/nrrd/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt) lists.
+- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt) lists.
 
-- [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/doi-extractives-data/wiki/Basics-for-making-distributed-work-work)
+- [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
-  - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/doi-extractives-data/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
+  - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
   - [ ] Review the most recent [NRRD project roadmap](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/reports/release?release=5cf68acf8d690c7080bd3b2b)
 
 
 ## Design checklist
 
-- [ ] **Learn about [what you need to know about doing design and research in the federal government](https://github.com/onrr/doi-extractives-data/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
+- [ ] **Learn about [what you need to know about doing design and research in the federal government](https://github.com/onrr/nrrd/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
 
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
-  - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/doi-extractives-data/wiki/Research-norms-and-processes)
+  - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
   - [ ] Learn about our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
     * [Research and findings from BodaciousBaboon](https://github.com/ONRR/doi-extractives-data/tree/research/research/25_bodaciousbaboon_leases_filterabletables)
@@ -72,9 +72,9 @@ Our research plans and findings are documented in the open as part of our GitHub
 - [ ] **Read the design principles for the NRRD site**  
 The design principles are on the front page of the [styleguide](https://revenuedata.doi.gov/patterns). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
-- [ ] **Review the [content guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
+- [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
-- [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/doi-extractives-data/wiki/Little-rules-for-designing-with-data)**  
+- [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
 
 - [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
 GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
