@@ -120,15 +120,18 @@ Check all responsive breakpoints
 Use the following checklist to check features on the website when updating data files.
 
 Production Monthly 
+
 Homepage
 - [ ] Monthly bar charts
 - [ ] CY bar charts
 - [ ] FY bar charts
 - [ ] Source file links
+
 Download
 - [ ] xls and csv files updated with correct dates and file size
 
 Production Calendar Year or Fiscal Year	
+
 Explore data filters 
 - [ ] Switch between state and county 
 - [ ] Show offshore 
