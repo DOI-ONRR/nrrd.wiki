@@ -206,12 +206,32 @@ Homepage
 - [ ] monthly bar charts 
 - [ ] FY bar charts 
 - [ ] Source file links
-
 Download: 
+- [ ] xls and csv files updated with correct dates and file size 
 
-xls and csv files updated with correct dates and file size 
-Disbursements Fiscal Year (disbursements)	
-- [ ] Homepage: FY bar chart
-- [ ] Explore data: by recipient table
-- [ ] State pages disbursements
-- [ ] Download: xls and csv files updated with correct dates and file size"
+Disbursements Fiscal Year 	
+Explore data Filters 
+- [ ] Switch between state and county 
+- [ ] Fiscal Year Period 
+- [ ] Add Nationwide federal card 
+- [ ] Add Native American Card 
+Explore data accuracy 
+- [ ] Select different years 
+- [ ] Data displaying correct FY  
+- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, top recipient data 
+- [ ] Nationwide Federal Card:  % of federal land, total disbursements for specified year, trendline, accurate year, disbursement by recipient data 
+- [ ] Detailed state cards: % of federal land, total disbursements for specified year, correct state title, trendline, total disbursement for specified year, disbursement by recipient data 
+- [ ] Detailed county cards: correct county & state title, total disbursement for specified year, trendline, accurate year 
+- [ ] Native American card: total disbursement for specified year, trendline, accurate year 
+- [ ] Check cards for states with no data 
+- [ ] Disbursements over time trend line data 
+- [ ] Nationwide disbursement summary bar chart data 
+- [ ] Top Nationwide recipients data 
+Query Data 
+- [ ] Recipient Filter 
+- [ ] Source Filter 
+- [ ] State/offshore region filter 
+- [ ] Grouping 
+- [ ] Download matches selected data 
+
+ 
