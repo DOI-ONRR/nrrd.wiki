@@ -119,7 +119,7 @@ Check all responsive breakpoints
 
 Use the following checklist to check features on the website when updating data files.
 
-**Production Monthly 
+**Production Monthly** 
 
 Homepage
 - [ ] Monthly bar charts
@@ -130,7 +130,7 @@ Homepage
 Download
 - [ ] xls and csv files updated with correct dates and file size
 
-**Production Calendar Year or Fiscal Year	
+**Production Calendar Year or Fiscal Year**	
 
 Explore data filters 
 - [ ] Switch between state and county 
@@ -162,7 +162,7 @@ Query Data
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
 
-**Revenue Monthly 	
+**Revenue Monthly** 	
 
 Homepage 
 - [ ] Revenue trends line chart 
@@ -174,7 +174,7 @@ Homepage
 Download Page 
 - [ ] xls and csv files updated with correct dates and file siz
 
-**Revenue Calendar Year or Fiscal year
+**Revenue Calendar Year or Fiscal year**
 
 Explore data filters 
 - [ ] Switch between state and county 
@@ -206,7 +206,7 @@ Query Data
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data  
 
-**Disbursements Monthly 
+**Disbursements Monthly** 
 
 Homepage	
 - [ ] disbursement trends line charts 
@@ -217,7 +217,7 @@ Homepage
 Download: 
 - [ ] xls and csv files updated with correct dates and file size 
 
-**Disbursements Fiscal Year 	
+**Disbursements Fiscal Year** 	
 
 Explore data Filters 
 - [ ] Switch between state and county 
