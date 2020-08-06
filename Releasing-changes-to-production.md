@@ -119,7 +119,7 @@ Check all responsive breakpoints
 
 Use the following checklist to check features on the website when updating data files.
 
-Production Monthly 
+**Production Monthly 
 
 Homepage
 - [ ] Monthly bar charts
@@ -130,7 +130,7 @@ Homepage
 Download
 - [ ] xls and csv files updated with correct dates and file size
 
-Production Calendar Year or Fiscal Year	
+**Production Calendar Year or Fiscal Year	
 
 Explore data filters 
 - [ ] Switch between state and county 
@@ -139,6 +139,7 @@ Explore data filters
 - [ ] Choose different commodities 
 - [ ] Add Nationwide federal card 
 - [ ] Add Native American Card 
+
 Explore data accuracy 
 - [ ] Select different commodities 
 - [ ] Select different years, correct FY or CY displaying 
@@ -151,6 +152,7 @@ Explore data accuracy
 - [ ] Check cards for states with no data 
 - [ ] Production over time trend line data 
 - [ ] Top Nationwide locations data 
+
 Query Data 
 - [ ] Land type filter 
 - [ ] State/Offshore region filter 
@@ -160,17 +162,20 @@ Query Data
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
 
-Revenue Monthly 	
+**Revenue Monthly 	
+
 Homepage 
 - [ ] Revenue trends line chart 
 - [ ] CY bar charts 
 - [ ] FY bar charts 
 - [ ] Monthly bar charts 
 - [ ] Source links 
+
 Download Page 
 - [ ] xls and csv files updated with correct dates and file siz
 
-Revenue Calendar Year or Fiscal year
+**Revenue Calendar Year or Fiscal year
+
 Explore data filters 
 - [ ] Switch between state and county 
 - [ ] Show offshore 
@@ -191,6 +196,7 @@ Explore data filters
 - [ ] Revenue over time trend line data 
 - [ ] Nationwide revenue summary bar chart data 
 - [ ] Top Nationwide locations data 
+
 Query Data 
 - [ ] Land type filter 
 - [ ] Revenue type filter 
@@ -200,21 +206,25 @@ Query Data
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data  
 
-Disbursements Monthly 
+**Disbursements Monthly 
+
 Homepage	
 - [ ] disbursement trends line charts 
 - [ ] monthly bar charts 
 - [ ] FY bar charts 
 - [ ] Source file links
+
 Download: 
 - [ ] xls and csv files updated with correct dates and file size 
 
-Disbursements Fiscal Year 	
+**Disbursements Fiscal Year 	
+
 Explore data Filters 
 - [ ] Switch between state and county 
 - [ ] Fiscal Year Period 
 - [ ] Add Nationwide federal card 
 - [ ] Add Native American Card 
+
 Explore data accuracy 
 - [ ] Select different years 
 - [ ] Data displaying correct FY  
@@ -227,6 +237,7 @@ Explore data accuracy
 - [ ] Disbursements over time trend line data 
 - [ ] Nationwide disbursement summary bar chart data 
 - [ ] Top Nationwide recipients data 
+
 Query Data 
 - [ ] Recipient Filter 
 - [ ] Source Filter 
