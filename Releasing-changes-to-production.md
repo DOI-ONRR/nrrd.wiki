@@ -119,49 +119,97 @@ Check all responsive breakpoints
 
 Use the following checklist to check features on the website when updating data files.
 
-Production Monthly (monthly_production)	
-- [ ] Homepage: monthly bar charts
-- [ ] Homepage: CY bar charts
-- [ ] Homepage: FY bar charts
-- [ ] Download: xls and csv files updated with correct dates and file size
+Production Monthly 
+ Homepage
+- [ ] Monthly bar charts
+- [ ] CY bar charts
+- [ ] FY bar charts
+- [ ] Source file links
 
-Production Calendar Year (calendar_year_production)	
-- [ ] State pages ( check a state with a lot of production ex: WY or NM, one with a lot of withelds ex: WY or UT, and one with no production ex: Maine): commodities bar charts and by county maps & table 
-- [ ] Offshore pages: commodities bar charts and by offshore area maps & table 
-- [ ] Explore data:  Federal bar charts trends by resources 
-- [ ] Download: xls and csv files updated with correct dates and file size
 
-Production Fiscal Year (fiscal_year_production)	
-- [ ] Download: xls and csv files updated with correct dates and file size
 
-Revenue Monthly (monthly_revenue)	
-- [ ] Homepage: revenue trends charts
-- [ ] Homepage: CY bar charts
-- [ ] Homepage: FY bar charts
-- [ ] Hompage: monthly bar charts
-- [ ] Download: xls and csv files updated with correct dates and file size
+ Download
+- [ ] xls and csv files updated with correct dates and file size
 
-Revenue Calendar Year (calendar_year_revenue)	
-- [ ] Explore data: Revenue detail by phase 
-- [ ] Explore data: bar charts revenue trends by resource 
-- [ ] State pages: revenue detail by phase 
-- [ ] State pages: commodities bar charts and by county maps & table 
-- [ ] Offshore pages: commodities bar charts and by offshore area map & table 
-- [ ] Download: xls and csv files updated with correct dates and file size
+Production Calendar Year or Fiscal Year	
+Explore data filters 
+- [ ] Switch between state and county 
+- [ ] Show offshore 
+- [ ] Switch between FY and CY 
+- [ ] Choose different commodities 
+- [ ] Add Nationwide federal card 
+- [ ] Add Native American Card 
+Explore data accuracy 
+- [ ] Select different commodities 
+- [ ] Select different years, correct FY or CY displaying 
+- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, correct abbreviation for commodity selected 
+- [ ] Nationwide Federal Card:  % of federal land, total production for specified year,  trendline, accurate year, production over time trendline data, top locations data 
+- [ ] Detailed state cards: % of federal land, total production for specified year, correct state title, trendline, total production for specified year, top county data, counties map 
+- [ ] Detailed county cards: correct county & state title, total production for specified year, trendline, accurate year, production overtimes trendline 
+- [ ] Native American card: total production for specified year, trendline, accurate year, production overtime trendline 
+- [ ] Offshore card: total production for specified year, trendline, accurate year, production overtime trendline 
+- [ ] Check cards for states with no data 
+- [ ] Production over time trend line data 
+- [ ] Top Nationwide locations data 
+Query Data 
+- [ ] Land type filter 
+- [ ] State/Offshore region filter 
+- [ ] County filter 
+- [ ] Commodity filter 
+- [ ] Grouping 
+- [ ] Change between fiscal and calendar year and change years 
+- [ ] Download matches selected data 
 
-Revenue Fiscal Year (fiscal_year_revenue)	
-- [ ] How it works: Native American revenue table 
-- [ ] Explore data: Filterable revenue data table 
-- [ ] Download: xls and csv files updated with correct dates and file size
+Revenue Monthly 	
+Homepage 
+- [ ] Revenue trends line chart 
+- [ ] CY bar charts 
+- [ ] FY bar charts 
+- [ ] Monthly bar charts 
+- [ ] Source links 
+Download Page 
+- [ ] xls and csv files updated with correct dates and file siz
 
-Federal Revenue by Company (federal_revenue_by_company_CY2013-CY2018)	
-- [ ] Federal revenue by company: total revenue by type & company data
-- [ ] Download: xls and csv files updated with correct dates and file size
+Revenue Calendar Year or Fiscal year
+Explore data filters 
+- [ ] Switch between state and county 
+- [ ] Show offshore 
+- [ ] Choose different commodities 
+- [ ] Switch between FY and CY 
+- [ ] Add Nationwide federal card 
+- [ ] Add Native American Card 
+- [ ] Explore data accuracy 
+- [ ] Select different commodities  
+- [ ] Select different years, correct FY or CY displaying 
+- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, commodities data, total # of commodities 
+- [ ] Nationwide Federal Card:  % of federal land, total revenue for specified year,  trendline, accurate year, commodities data, revenue type data 
+- [ ] Detailed state cards: % of federal land, total revenue for specified year, correct state title, trendline, total revenue for specified year, county map 
+- [ ] Detailed county cards: correct county & state title, total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
+- [ ] Native American card: total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
+- [ ] Offshore card: total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
+- [ ] Check cards for states with no data 
+- [ ] Revenue over time trend line data 
+- [ ] Nationwide revenue summary bar chart data 
+- [ ] Top Nationwide locations data 
+Query Data 
+- [ ] Land type filter 
+- [ ] Revenue type filter 
+- [ ] State/Offshore region filter 
+- [ ] Commodity filter 
+- [ ] Grouping 
+- [ ] Change between fiscal and calendar year and change years 
+- [ ] Download matches selected data  
 
-Disbursements Monthly (monthly_disbursements) 	
-- [ ] Homepage: disbursements trends
-- [ ] Download: xls and csv files updated with correct dates and file size
+Disbursements Monthly 
+Homepage	
+- [ ] disbursement trends line charts 
+- [ ] monthly bar charts 
+- [ ] FY bar charts 
+- [ ] Source file links
 
+Download: 
+
+xls and csv files updated with correct dates and file size 
 Disbursements Fiscal Year (disbursements)	
 - [ ] Homepage: FY bar chart
 - [ ] Explore data: by recipient table
