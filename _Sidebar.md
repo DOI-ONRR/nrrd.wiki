@@ -28,6 +28,7 @@
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
+* [Design Standards](Design-Standards)
 * [Usability testing process](Usability-Testing-Process)
 * [Observing user research](Observing-user-research)
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
