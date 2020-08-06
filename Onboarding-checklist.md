@@ -4,8 +4,8 @@ When someone new joins the team:
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
 * Replace `Buddy` with the onboarding buddy's name.
-* Update links to recent research with the two most recent studies. [Full list of research here](https://github.com/ONRR/doi-extractives-data/tree/research/research)
-*Update link to recent roadmap.
+* Update links to recent research with the two most recent studies. [Full list of research here](https://github.com/ONRR/research)
+* Update link to recent roadmap.
 * Delete any checklists irrelevant for the new person's skill domain.
 * Submit the issue.
 * Assign the issue to the person who volunteered to be the new person's Onboarding Buddy.
@@ -27,14 +27,12 @@ GitHub is a platform for collaborative web development.
 
   - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
-  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity.
+  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) and/or [ONRR.gov repository](https://github.com/ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/ONRR/research) and the [blog](https://github.com/ONRR/blog-nrrd), that you may want to subscribe to.
 
 ## Get access to other project tools and services that the team uses to communicate
 
-- [ ] <strike>`Buddy`: **Ask the 18F team PM to invite `NewPerson` to the #nrrd-partners slack channel**</strike>
+- [ ] <strike>`Buddy`: **Invite `NewPerson` to the nrrd-workspace slack**</strike>
   - [ ] <strike>`NewPerson`: Accept the slack invitation via email, and set up your Slack account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.</strike>
-
-_We're losing access to the 18F Slack channel._
 
 - [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
 Select the “Public Repos Only” option when prompted to log in. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
@@ -61,16 +59,14 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
   - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
-  - [ ] Learn about our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md)
+  - [ ] Learn about our [user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
-    * [Research and findings from BodaciousBaboon](https://github.com/ONRR/doi-extractives-data/tree/research/research/25_bodaciousbaboon_leases_filterabletables)
+    * [Research and findings](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
  
     * Read through the rest at your own pace  
 
-  You can find everything together in the branch index: https://github.com/ONRR/doi-extractives-data/tree/research  
-
 - [ ] **Read the design principles for the NRRD site**  
-The design principles are on the front page of the [styleguide](https://revenuedata.doi.gov/patterns). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
+The design principles are on the front page of the [styleguide](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/aml-spark/styleguide/). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
 - [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
@@ -88,7 +84,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 
 - [ ] **Get access to Adobe and Axure design tools so that you can access the design files if you need them**  
 
-- [ ] Get access to the [NRRD Portal Google Drive](https://drive.google.com/drive/folders/1vkJJJjTFPrk-H_U8ch87eruDcqyiglj9)  @mcharg is the owner of the folder, but anyone on the team should be able to add you.
+- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch)  @mcharg is the owner of the folder.
 
 - [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners. 
