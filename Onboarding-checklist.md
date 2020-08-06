@@ -66,7 +66,7 @@ Our research plans and findings are documented in the open as part of our GitHub
     * Read through the rest at your own pace  
 
 - [ ] **Read the design principles for the NRRD site**  
-The design principles are on the front page of the [styleguide](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/aml-spark/styleguide/). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
+The design principles are on the front page of the [styleguide](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
 
 - [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
