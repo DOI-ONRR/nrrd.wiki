@@ -39,17 +39,19 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 
 ## Learn about the project background and how the team works
 
-- [ ] Read the [Product Framing](https://github.com/onrr/nrrd/wiki/product-framing) document
+- [ ] Read the [NRRD Product Framing](https://github.com/onrr/nrrd/wiki/product-framing) document
+
+- [ ] Read the [ONRR.gov Product Framing](https://github.com/ONRR/onrr.gov-site/wiki/Product-framing) document
 
 - [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/nrrd/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt) lists.
+- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/nrrd/blob/dev/humans.txt) lists.
 
 - [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
   - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
-  - [ ] Review the most recent [NRRD project roadmap](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/reports/release?release=5cf68acf8d690c7080bd3b2b)
+  - [ ] Review the most recent [Data Display team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
 
 
 ## Design checklist
@@ -65,8 +67,7 @@ Our research plans and findings are documented in the open as part of our GitHub
  
     * Read through the rest at your own pace  
 
-- [ ] **Read the design principles for the NRRD site**  
-The design principles are on the front page of the [styleguide](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site). The styleguide is a collection of interaction and design patterns used across the site and the style rules that determine the site’s visual identity. 
+- [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
 
 - [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
