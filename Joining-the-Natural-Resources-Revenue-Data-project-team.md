@@ -13,7 +13,7 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 
 ## Project team
 
-- [Current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
+- [Current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
 ## Meetings
 The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
