@@ -45,7 +45,7 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 
 - [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/nrrd/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the [project team](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#current-project-team) and [humans.txt](https://github.com/ONRR/nrrd/blob/dev/humans.txt) lists.
+- [ ] `Buddy`: Add `NewPerson` to the  [humans.txt](https://github.com/ONRR/nrrd/blob/dev/humans.txt) project team list.
 
 - [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
 
