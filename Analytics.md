@@ -7,6 +7,8 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Aug 2020 (old)|17,340|5,849|4,979||||||||||
+Aug 2020 (beta)|797|192|105||||||||||
 Jul 2020 (old)|18,277|6,226|5,311||||||||||
 Jul 2020 (beta)|998|249|169||||||||||
 Jun 2020 (old)|17,314|5,449|4,531||||||||||
@@ -50,6 +52,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Aug 2020|[August 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_08.pdf)<br>[August 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_08.pdf)|
 Jul 2020|[July 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_07.pdf)<br>[July 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_07.pdf)|
 Jun 2020|[June 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_06.pdf)<br>[June 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_06.pdf)|
 May 2020|[May 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_05.pdf)|
