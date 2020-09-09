@@ -79,6 +79,8 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| August 2020 (old)|49|gomesa (2), log on (2)|  | 
+| August 2020 (beta)|4|2018, abandoned mine land, coal excise, gomesa|  | 
 | July 2020 (old)|41|gomesa (3), royalty (2)|  | 
 | June 2020 (old)|44|gomesa (5), indian (2), phillips coal (2)|  | 
 | May 2020|83|gomesa (2), land and water (2), montana (2), navajo (2), navajo nation (2), utah (2), water (2), wyoming (2), yaqui (2)|  | 
@@ -119,6 +121,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| August 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Native American Governance - new url](revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) | 1,705 (25.32%) <br> 1,019 (15.13%) <br> 419 (6.22%) | |
+| August 2020 (beta)| [Home](https://beta-nrrd.app.cloud.gov/) <br> [Explore](https://beta-nrrd.app.cloud.gov/explore/) <br>[Explore (no slash)](https://beta-nrrd.app.cloud.gov/explore) | 174 (78.38%) <br> 9 (4.05%) <br> 6 (2.70%) | |
 | July 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-it-works/ownership/) | 3,111 (42.86%) <br> 887 (12.22%) <br> 333 (4.59%) | |
 | July 2020 (beta)| [Home](https://beta-nrrd.app.cloud.gov/) <br> [Explore](https://beta-nrrd.app.cloud.gov/explore/) <br>[Explore (no slash)](https://beta-nrrd.app.cloud.gov/explore) | 252 (86.30%) <br> 15 (5.14%) <br> 10 (3.42%) | |
 | June 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[GOMESA](https://revenuedata.doi.gov/how-it-works/gomesa/) | 1,882 (29.18%) <br> 858 (13.30%) <br> 296 (4.59%) | |
@@ -136,6 +140,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| August 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance - new url](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)| 1,337<br>340<br>233| Google<br>Direct<br> onrr.gov| |
+| August 2020 (beta) | [Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/) | 69<br>9<br>7| Old site (home) <br>Direct<br> Blog| |
 | July 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 2,451<br>240<br>202| Google<br>Direct<br> onrr.gov| |
 | July 2020 (beta) | [Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/) | 78<br>32<br>13| Old site (home) <br>Direct<br> Old site (query tool)| |
 | June 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-it-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,455<br>189<br>183| Google<br>Google <br> Direct| |
@@ -179,6 +185,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| August 2020 (old)| 57.65% | 2.79% | 39.56% |  |
+| August 2020 (beta)| 86.67% | 3.81%% | 9.52% |  |
 | July 2020 (old)| 53.93% | 2.92% | 43.16% |  |
 | July 2020 (beta)| 91.72% | 2.37%% | 5.92% |  |
 | June 2020 (old)| 61.29% | 2.45% | 36.26% |  |
@@ -224,8 +232,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| July 2020 (old) |**Chrome (36.24%)** <br> Safari (5.98%) <br>  Edge (3.77%) <br>Firefox (3.48%) <br> Internet Explorer (3.00%) |**Safari (22.25%)**<br> **Chrome (18.40%)**<br>Samsung Internet (1.53%)|Safari (1.11%)  |  |
-| July 2020 (beta)|**Chrome (64.82%)** <br> Internet Explorer (7.54%)<br> Edge (6.03%)<br> Safari (5.53%)<br> Firefox (3.52%)    |Safari (4.02%)<br> Chrome (3.02%)<br>UC Broswer (2.01%)<br>Samsung Internet (1.01%)| Internet Explorer (1.51%) |  |
+| July 2020 (old) |**Chrome (41.27%)** <br> Safari (5.87%) <br>  Edge (4.02%) <br>Firefox (3.55%) <br> Internet Explorer (2.46%) |**Safari (20.55%)**<br> **Chrome (15.50%)**<br>Samsung Internet (1.40%)|  |  |
+| July 2020 (beta)|**Chrome (60.33%)** <br> Internet Explorer (8.26%)<br> Edge (8.26%)<br> Firefox (6.61%) <br> Safari (2.48%)   |Chrome (4.96%)<br>Safari (4.13%)<br> UC Broswer (1.65%)| Internet Explorer (3.31%) |  |
 | June 2020 (old) |**Chrome (43.29%)** <br> Safari (6.03%) <br> Firefox (3.91%)<br> Edge (3.88%)  <br> Internet Explorer (2.99%) |**Safari (18.77%)**<br> **Chrome (15.67%)**<br>Samsung Internet (1.06%)|  |  |
 | June 2020 (beta)|**Chrome (65.96%)** <br> Internet Explorer (7.80%)<br> Firefox (4.96%)<br> Edge (4.26%)<br> Safari (3.55%)    |Safari (4.96%)<br> Chrome (3.55%)<br>UC Broswer (3.55%)|  |  |
 | May 2020 |**Chrome (44.05%)** <br> Safari (8.11%) <br> Edge (3.78%)  <br> Firefox (3.20%)<br> Internet Explorer (2.20%) |**Safari (17.76%)**<br> **Chrome (15.17%)**<br>Samsung Internet (1.16%)| Safari (1.24%) |  |
@@ -254,6 +262,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| August 2020 (old)|Washington (6.34%), Houston (2.93%), Lowell(2.48%)|India (315), Australia (175), Canada (156) ||
+| August 2020 (beta)|Washington (12.46%), Mount Vernon (9.18), Lakewood (8.52%)|Estonia (42), Norway (22), Peru (14)||
 | July 2020 (old)|Washington (7.98%), Houston (2.44%), Lakewood(2.26%)|India (281), Canada (208), Nigeria (182) ||
 | July 2020 (beta)|Washington (13.67%), Brunswick (11.26%), Lakewood (11.26%)|Norway (64), Vietnam (14), China (12)||
 | June 2020 (old)|Washington (7.36%), Not Set (2.38%), Lakewood(2.18%)|India (304), Australia (252), Canada (208) ||
@@ -300,6 +310,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Aug 2020 (old)|xls:48, csv:10|xls:17, csv:3|
+|Aug 2020 (beta)|xls:4, csv:1|xls:3, csv:0|
 |Jul 2020 (old)|xls:68, csv:2|xls:18, csv:0|
 |Jul 2020 (beta)|xls:2, csv:0|xls:3, csv:0|
 |Jun 2020 (old)|xls:46, csv:6|xls:24, csv:2|
@@ -329,6 +341,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Aug 2020 (old)|xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
+|Aug 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
 |Jul 2020 (old)|xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
 |Jul 2020 (beta)|xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
 |Jun 2020 (old)|xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
@@ -358,7 +372,11 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
-|Jun 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
+|Aug 2020 (old)|xls:43, csv:7|xls:9, csv:4|xls:30, csv:4|
+|Aug 2020 (beta)|xls:5, csv:0|xls:1, csv:0|xls:7, csv:1|
+|Jul 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
+|Jul 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
+|Jun 2020 (old)|xls:24, csv:1|xls:24, csv:2|xls:26, csv:4|
 |Jun 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
 |May 2020|xls:45, csv:11|xls:38, csv:4|xls:32, csv:5|
 |Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
