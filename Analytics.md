@@ -54,6 +54,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Sep 2020|[September 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_09.pdf)|
 Aug 2020|[August 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_08.pdf)<br>[August 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_08.pdf)|
 Jul 2020|[July 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_07.pdf)<br>[July 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_07.pdf)|
 Jun 2020|[June 2020 Dashboard (old)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_06.pdf)<br>[June 2020 Dashboard (beta)](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/beta_2020_06.pdf)|
@@ -81,6 +82,8 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| **FY 2020 Totals**|**791**|**gomesa (32), alaska(10), lwcf(9), wyoming(9)**|  | 
+| September 2020|46|lwcf(3), alaska offshore(2), gomesa(2)|  | 
 | August 2020 (old)|49|gomesa (2), log on (2)|  | 
 | August 2020 (beta)|4|2018, abandoned mine land, coal excise, gomesa|  | 
 | July 2020 (old)|41|gomesa (3), royalty (2)|  | 
@@ -123,6 +126,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| **FY 2020 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 17,572 (19.03%) <br> 10,984 (11.90%) <br> 5,020 (5.44%) | |
+| September 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 2,610 (41.03%) <br> 982 (15.44%) <br> 430 (6.78%) | |
 | August 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Native American Governance - new url](revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) | 1,705 (25.32%) <br> 1,019 (15.13%) <br> 419 (6.22%) | |
 | August 2020 (beta)| [Home](https://beta-nrrd.app.cloud.gov/) <br> [Explore](https://beta-nrrd.app.cloud.gov/explore/) <br>[Explore (no slash)](https://beta-nrrd.app.cloud.gov/explore) | 174 (78.38%) <br> 9 (4.05%) <br> 6 (2.70%) | |
 | July 2020 (old)| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-it-works/ownership/) | 3,111 (42.86%) <br> 887 (12.22%) <br> 333 (4.59%) | |
