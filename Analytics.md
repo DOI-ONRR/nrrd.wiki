@@ -243,7 +243,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| ** FY 2020 Totals** |**Chrome (64.52%)** <br> Safari (6.45%) <br>  Edge (3.42%) <br>Firefox (3.19%)<br> Internet Explorer (3.02%)  |**Safari (15.77%)**<br> **Chrome (15.66%)**| Safari (1.59%) |  
+| **FY 2020 Totals** |**Chrome (64.52%)** <br> Safari (6.45%) <br>  Edge (3.42%) <br>Firefox (3.19%)<br> Internet Explorer (3.02%)  |**Safari (15.77%)**<br> **Chrome (15.66%)**| Safari (1.59%) |  
 | September 2020 |**Chrome (46.00%)** <br> Safari (6.88%) <br>  Edge (4.52%) <br> Internet Explorer (2.87%)<br>Firefox (2.79%)  |**Safari (19.04%)**<br> **Chrome (12.73%)**<br>Samsung Internet (1.12%)|  |  |
 | August 2020 (old) |**Chrome (41.27%)** <br> Safari (5.87%) <br>  Edge (4.02%) <br>Firefox (3.55%) <br> Internet Explorer (2.46%) |**Safari (20.55%)**<br> **Chrome (15.50%)**<br>Samsung Internet (1.40%)|  |  |
 | August 2020 (beta)|**Chrome (60.33%)** <br> Internet Explorer (8.26%)<br> Edge (8.26%)<br> Firefox (6.61%) <br> Safari (2.48%)   |Chrome (4.96%)<br>Safari (4.13%)<br> UC Broswer (1.65%)| Internet Explorer (3.31%) |  |
