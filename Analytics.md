@@ -147,6 +147,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| **FY 2020 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 13,498<br>2,685<br>2,607| Google<br>Google<br> Direct| |
+| September 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)<br>[Home](https://revenuedata.doi.gov/)| 2,063<br>308<br>205| Direct<br>Direct<br> Direct| |
 | August 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance - new url](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)| 1,337<br>340<br>233| Google<br>Direct<br> onrr.gov| |
 | August 2020 (beta) | [Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/)<br>[Home](https://beta-nrrd.app.cloud.gov/) | 69<br>9<br>7| Old site (home) <br>Direct<br> Blog| |
 | July 2020 (old) | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 2,451<br>240<br>202| Google<br>Direct<br> onrr.gov| |
@@ -192,6 +194,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| **FY 2020 Totals**| **66.69%** | **3.24%** | **30.08%** |  |
+| September 2020| 64.67% | 1.87% | 33.47% |  |
 | August 2020 (old)| 57.65% | 2.79% | 39.56% |  |
 | August 2020 (beta)| 86.67% | 3.81%% | 9.52% |  |
 | July 2020 (old)| 53.93% | 2.92% | 43.16% |  |
@@ -239,8 +243,12 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| July 2020 (old) |**Chrome (41.27%)** <br> Safari (5.87%) <br>  Edge (4.02%) <br>Firefox (3.55%) <br> Internet Explorer (2.46%) |**Safari (20.55%)**<br> **Chrome (15.50%)**<br>Samsung Internet (1.40%)|  |  |
-| July 2020 (beta)|**Chrome (60.33%)** <br> Internet Explorer (8.26%)<br> Edge (8.26%)<br> Firefox (6.61%) <br> Safari (2.48%)   |Chrome (4.96%)<br>Safari (4.13%)<br> UC Broswer (1.65%)| Internet Explorer (3.31%) |  |
+| ** FY 2020 Totals** |**Chrome (64.52%)** <br> Safari (6.45%) <br>  Edge (3.42%) <br>Firefox (3.19%)<br> Internet Explorer (3.02%)  |**Safari (15.77%)**<br> **Chrome (15.66%)**| Safari (1.59%) |  
+| September 2020 |**Chrome (46.00%)** <br> Safari (6.88%) <br>  Edge (4.52%) <br> Internet Explorer (2.87%)<br>Firefox (2.79%)  |**Safari (19.04%)**<br> **Chrome (12.73%)**<br>Samsung Internet (1.12%)|  |  |
+| August 2020 (old) |**Chrome (41.27%)** <br> Safari (5.87%) <br>  Edge (4.02%) <br>Firefox (3.55%) <br> Internet Explorer (2.46%) |**Safari (20.55%)**<br> **Chrome (15.50%)**<br>Samsung Internet (1.40%)|  |  |
+| August 2020 (beta)|**Chrome (60.33%)** <br> Internet Explorer (8.26%)<br> Edge (8.26%)<br> Firefox (6.61%) <br> Safari (2.48%)   |Chrome (4.96%)<br>Safari (4.13%)<br> UC Broswer (1.65%)| Internet Explorer (3.31%) |  |
+| July 2020 (old) |**Chrome (36.24%)** <br> Safari (5.98%) <br>  Edge (3.77%) <br>Firefox (3.48%) <br> Internet Explorer (3.00%) |**Safari (22.25%)**<br> **Chrome (18.40%)**<br>Samsung Internet (1.53%)| Safari (1.11%) |  |
+| July 2020 (beta)|**Chrome (64.82%)** <br> Internet Explorer (7.54%)<br> Edge (6.03%)<br> Safari (5.53%) <br> Firefox (3.52%)   |Safari (4.20%)<br>Chrome (3.02%)<br> UC Broswer (2.01%)<br>Samsung Internet (1.01%)| Internet Explorer (1.51%) |  |
 | June 2020 (old) |**Chrome (43.29%)** <br> Safari (6.03%) <br> Firefox (3.91%)<br> Edge (3.88%)  <br> Internet Explorer (2.99%) |**Safari (18.77%)**<br> **Chrome (15.67%)**<br>Samsung Internet (1.06%)|  |  |
 | June 2020 (beta)|**Chrome (65.96%)** <br> Internet Explorer (7.80%)<br> Firefox (4.96%)<br> Edge (4.26%)<br> Safari (3.55%)    |Safari (4.96%)<br> Chrome (3.55%)<br>UC Broswer (3.55%)|  |  |
 | May 2020 |**Chrome (44.05%)** <br> Safari (8.11%) <br> Edge (3.78%)  <br> Firefox (3.20%)<br> Internet Explorer (2.20%) |**Safari (17.76%)**<br> **Chrome (15.17%)**<br>Samsung Internet (1.16%)| Safari (1.24%) |  |
@@ -269,6 +277,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| **FY 2020 Totals**|Washington (5.74%), New York (3.48%), Not Set (3.30%)| ||
+| September 2020|Washington (4.41%), Denver (4.17%), Lowell(2.74%)|Canada (242), India (225), China (142) ||
 | August 2020 (old)|Washington (6.34%), Houston (2.93%), Lowell(2.48%)|India (315), Australia (175), Canada (156) ||
 | August 2020 (beta)|Washington (12.46%), Mount Vernon (9.18), Lakewood (8.52%)|Estonia (42), Norway (22), Peru (14)||
 | July 2020 (old)|Washington (7.98%), Houston (2.44%), Lakewood(2.26%)|India (281), Canada (208), Nigeria (182) ||
