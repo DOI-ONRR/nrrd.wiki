@@ -1,3 +1,6 @@
+# Monthly Updates
+
+## Data file preparation
 
 Please follow these steps for peer reviewing when receiving new monthly files and combining the new numbers with the old numbers.
 
@@ -27,7 +30,7 @@ Data file names:
   * disbursements-by-month.xlxs
   * disbursements-by-month.csv
 
-Updating Data on the NRRD website with download files:
+## Updating Data on the NRRD website with download files:
 1. Review file and ensure the following names match:
     * File Name
     * Sheet Name
@@ -46,7 +49,7 @@ Updating Data on the NRRD website with download files:
 11. If changes look correct, create a pull request to merge the branch into dev and add your reviewers
 12. Once approved merge the changes
 
-Data checklist once the database is updated:
+## Data checklist once the database is updated:
 
 Once the database is updated with the new files, this is the checklist to use to make sure all of the data-driven information on the website is correct. 
 
