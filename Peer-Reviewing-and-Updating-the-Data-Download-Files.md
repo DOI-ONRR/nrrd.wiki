@@ -19,10 +19,6 @@ Please follow these steps for peer reviewing when receiving new monthly files an
 
 9. Save the new combined source file. 
 
-
-
-Instructions for updating the data are described in each of the dataset-specific subdirectories under [the data directory](/18F/doi-extractives-data/tree/master/data).
-
 Data file names:
   * production_volumes.xlxs 
   * production_volumes.csv
@@ -46,7 +42,7 @@ Updating Data on the NRRD website with download files:
 7. Open the new branch in Atom and update file sizes and months in \nrrd\src\pages\downloads
 8. Commit changes
 9. Push changes
-1. Review changes on preview link
-1. If changes look correct, create a pull request to merge the branch into dev and add your reviewers
-1. Once approved merge the changes
+10. Review changes on preview link
+11. If changes look correct, create a pull request to merge the branch into dev and add your reviewers
+12. Once approved merge the changes
 
