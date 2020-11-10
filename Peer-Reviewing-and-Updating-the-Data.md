@@ -41,7 +41,7 @@ Updating Data on the NRRD website with excel files:
 1. Switch to dev branch and pull the latest changes
 1. Create a new branch in our github repository from the dev branch
 1. Update the excel file with the new file
-    * Files are currently located in \doi-extractives-data\gatsby-site\src\data-graphql
+    * Files are currently located in \nrrd\static\downloads
 1. Commit Changes
 1. Push Changes
 1. Review Changes on Federalist
