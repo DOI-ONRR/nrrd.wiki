@@ -1,7 +1,7 @@
 
 Please follow these steps for peer reviewing when receiving new monthly files and combining the new numbers with the old numbers.
 
-1. New source file (file comes from DORC team) : copy the data and note the number of lines copied. For the production monthly file, copy all the months. For the revenue monthly file, copy most recent month. 
+1. New source file (production and revenue files come from DORC team, disbursements file comes from Financial Management): copy the data and note the number of lines copied. For the production monthly file, copy all the months. For the revenue and disbursements monthly file, copy most recent month. 
 
 2. Combined source file (file comes from DORC and NRRD download): note the total number of lines before pasting the new data. 
 
@@ -15,7 +15,7 @@ Please follow these steps for peer reviewing when receiving new monthly files an
 
 7. Check all the columns were pasted correctly. 
 
-8. Check the sum of the revenue/volume columns match. 
+8. Check the sum of the revenue/disbursements/volume columns match. 
 
 9. Save the new combined source file. 
 
@@ -25,6 +25,11 @@ Instructions for updating the data are described in each of the dataset-specific
 
 Data file names:
   * production_volumes.xlxs - Monthly Production Volumes for Oil, Gas, and Coal
+  * production_volumes.csv
+  * revenue_volumes.xlxs
+  * revenue_volumes.csv
+  * disbursements-by-month.xlxs
+  * disbursements-by-month.csv
 
 Updating Data on the NRRD website with excel files:
 1. Review file and ensure the following names match:
