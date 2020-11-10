@@ -24,7 +24,7 @@ Please follow these steps for peer reviewing when receiving new monthly files an
 Instructions for updating the data are described in each of the dataset-specific subdirectories under [the data directory](/18F/doi-extractives-data/tree/master/data).
 
 Data file names:
-  * production_volumes.xlxs - Monthly Production Volumes for Oil, Gas, and Coal
+  * production_volumes.xlxs 
   * production_volumes.csv
   * revenue_volumes.xlxs
   * revenue_volumes.csv
