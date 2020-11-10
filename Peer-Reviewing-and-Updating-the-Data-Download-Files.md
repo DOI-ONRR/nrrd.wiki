@@ -31,20 +31,22 @@ Data file names:
   * disbursements-by-month.xlxs
   * disbursements-by-month.csv
 
-Updating Data on the NRRD website with excel files:
+Updating Data on the NRRD website with download files:
 1. Review file and ensure the following names match:
     * File Name
     * Sheet Name
     * Column Names
     * Data values that are strings (Example: Onshore, Offshore, Oil & Gas, etc...)
-1. Open Github Desktop or other favorite tool
-1. Switch to dev branch and pull the latest changes
-1. Create a new branch in our github repository from the dev branch
-1. Update the excel file with the new file
+2. Open Github Desktop or other favorite tool
+3. Switch to dev branch and pull the latest changes
+4. Create a new branch in our github repository from the dev branch
+5. Update the download file with the new file
     * Files are currently located in \nrrd\static\downloads
-1. Commit Changes
-1. Push Changes
-1. Review Changes on Federalist
+6. Commit changes
+7. Open the new branch in Atom and update file sizes and months in \nrrd\src\pages\downloads
+8. Commit changes
+9. Push changes
+1. Review changes on preview link
 1. If changes look correct, create a pull request to merge the branch into dev and add your reviewers
 1. Once approved merge the changes
 
