@@ -126,7 +126,14 @@ Homepage
 - [ ] CY bar charts
 - [ ] FY bar charts
 - [ ] Source file links
-
+Query Data 
+- [ ] Land type filter 
+- [ ] State/Offshore region filter 
+- [ ] County filter 
+- [ ] Commodity filter 
+- [ ] Grouping 
+- [ ] Change between fiscal and calendar year and change years 
+- [ ] Download matches selected data 
 Download
 - [ ] xls and csv files updated with correct dates and file size
 
@@ -161,6 +168,8 @@ Query Data
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
+Download Page 
+- [ ] xls and csv files updated with correct dates and file size
 
 **Revenue Monthly** 	
 
@@ -172,7 +181,7 @@ Homepage
 - [ ] Source links 
 
 Download Page 
-- [ ] xls and csv files updated with correct dates and file siz
+- [ ] xls and csv files updated with correct dates and file size
 
 **Revenue Calendar Year or Fiscal year**
 
@@ -205,6 +214,8 @@ Query Data
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data  
+Download Page 
+- [ ] xls and csv files updated with correct dates and file size
 
 **Disbursements Monthly** 
 
@@ -213,7 +224,12 @@ Homepage
 - [ ] monthly bar charts 
 - [ ] FY bar charts 
 - [ ] Source file links
-
+Query Data 
+- [ ] Recipient Filter 
+- [ ] Source Filter 
+- [ ] State/offshore region filter 
+- [ ] Grouping 
+- [ ] Download matches selected data 
 Download: 
 - [ ] xls and csv files updated with correct dates and file size 
 
@@ -245,4 +261,6 @@ Query Data
 - [ ] Grouping 
 - [ ] Download matches selected data 
 
- 
+ Download Page 
+- [ ] xls and csv files updated with correct dates and file size
+
