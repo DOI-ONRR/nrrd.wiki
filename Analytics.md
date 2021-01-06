@@ -7,6 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Dec 2020 |11,251|4,478|3,561||||||||||
 Nov 2020 |12,781|4,891|4,044||||||||||
 Oct 2020 |15,114|5,630|4,647||||||||||
 **FY 2020 Totals** |**237,935**|**79,750**|**68,712**||||||||||
@@ -56,6 +57,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Dec 2020|[December 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2020_12.pdf)|
 Nov 2020|[November 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2020_11.pdf)|
 Oct 2020|[October 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2020_10.pdf)|
 Sep 2020|[September 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY20/nrrd_2020_09.pdf)|
@@ -86,6 +88,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| December 2020|39|All one-offs|  | 
 | November 2020|37|gomesa(4), pattern library(2)|  | 
 | October 2020|53|other revenue(2), reported revenues(2)|  | 
 | **FY 2020 Totals**|**791**|**gomesa (32), alaska(10), lwcf(9), wyoming(9)**|  | 
@@ -132,6 +135,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| December 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,718 (34.03%) <br> 959 (19.00%) <br> 290 (5.74%) | |
 | November 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](https://revenuedata.doi.gov/explore/) | 2,351 (40.57%) <br> 850 (14.67%) <br> 348 (6.01%) | |
 | October 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-revenue-works/ownership/) | 2,557 (38.79%) <br> 1,081 (24.54%) <br> 370 (5.61%) | |
 | **FY 2020 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 17,572 (19.03%) <br> 10,984 (11.90%) <br> 5,020 (5.44%) | |
@@ -155,6 +159,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| December 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,322<br>203<br>186| Direct<br>onrr.gov<br>Direct| |
 | November 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 1,827<br>222<br>218| Direct<br>Direct<br> onrr.gov| |
 | October 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 2,021<br>226<br>225| Direct<br>onrr.gov<br> Direct| |
 | **FY 2020 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 13,498<br>2,685<br>2,607| Google<br>Google<br> Direct| |
@@ -204,6 +209,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| December 2020| 69.53% | 1.88% | 28.59% |  |
 | November 2020| 66.25% | 1.71% | 32.04% |  |
 | October 2020| 67.51% | 1.94% | 30.55% |  |
 | **FY 2020 Totals**| **66.69%** | **3.24%** | **30.08%** |  |
@@ -255,7 +261,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| November 2020 |**Chrome (46.49%)** <br> Safari (8.08%) <br>  Edge (4.50%) <br><br>Firefox (3.04%) Internet Explorer (2.52%)|**Safari (18.54%)**<br> **Chrome (11.44%)**|  |  |
+| December 2020 |**Chrome (48.92%)** <br> Safari (6.94%) <br>  Edge (5.39%) <br>Firefox (3.27%)<br> Internet Explorer (2.31%)|**Safari (16.99%)**<br> **Chrome (10.55%)**|  |  |
+| November 2020 |**Chrome (46.49%)** <br> Safari (8.08%) <br>  Edge (4.50%) <br>Firefox (3.04%) <br>Internet Explorer (2.52%)|**Safari (18.54%)**<br> **Chrome (11.44%)**|  |  |
 | October 2020 |**Chrome (47.20%)** <br> Safari (7.70%) <br>  Edge (4.62%) <br> Internet Explorer (2.91%)<br>Firefox (2.44%)<br>bitdiscovery (1.36%)  |**Safari (17.63%)**<br> **Chrome (11.62%)**|  |  |
 | **FY 2020 Totals** |**Chrome (64.52%)** <br> Safari (6.45%) <br>  Edge (3.42%) <br>Firefox (3.19%)<br> Internet Explorer (3.02%)  |**Safari (15.77%)**<br> **Chrome (15.66%)**| Safari (1.59%) |  
 | September 2020 |**Chrome (46.00%)** <br> Safari (6.88%) <br>  Edge (4.52%) <br> Internet Explorer (2.87%)<br>Firefox (2.79%)  |**Safari (19.04%)**<br> **Chrome (12.73%)**<br>Samsung Internet (1.12%)|  |  |
@@ -291,6 +298,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
+| December 2020|Denver (5.14%), Washington (3.693%), Not Set (3.06%)|Canada (126), India (84), Not Set (82) ||
 | November 2020|Washington (4.32%), Denver (4.03%), Houston (3.42%)|China (171), Canada (164), India (150) ||
 | October 2020|Not Set (3.52%), Washington (3.39%), Denver (3.28%)|Canada (376), Australia (204), Phillipines (177) ||
 | **FY 2020 Totals**|Washington (5.74%), New York (3.48%), Not Set (3.30%)| ||
@@ -343,6 +351,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Dec 2020|xls:11, csv:0|xls:4, csv:0|
 |Nov 2020|xls:10, csv:5|xls:3, csv:1|
 |Oct 2020|xls:23, csv:7|xls:17, csv:1|
 |**FY 2020Totals**|xls:858, csv:85|xls:287, csv:24|
@@ -378,6 +387,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
 |Nov 2020|xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
 |Oct 2020|xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
 |**FY 2020 Totals**|xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
@@ -413,6 +423,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
+|Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
 |Nov 2020|xls:35, csv:3|xls:7, csv:0|xls:35, csv:5|
 |Oct 2020|xls:34, csv:9|xls:13, csv:2|xls:31, csv:3|
 |**FY 2020 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
