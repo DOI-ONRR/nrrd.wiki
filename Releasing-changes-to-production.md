@@ -122,10 +122,14 @@ Use the following checklist to check features on the website when updating data 
 **Production Monthly** 
 
 Homepage
-- [ ] Monthly bar charts
+- [ ] Monthly bar charts (most recent 12 months, FY & CY)
 - [ ] CY bar charts
 - [ ] FY bar charts
+- [ ] Check all commodities
+- [ ] Check year over year comparison
+- [ ] Check month over month comparison
 - [ ] Source file links
+
 Query Data 
 - [ ] Land type filter 
 - [ ] State/Offshore region filter 
@@ -134,20 +138,19 @@ Query Data
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
-Download
-- [ ] xls and csv files updated with correct dates and file size
+
+Download 
+- [ ]xls and csv files updated with correct dates and file size
 
 **Production Calendar Year or Fiscal Year**	
 
-Explore data filters 
+Explore Data  
 - [ ] Switch between state and county 
 - [ ] Show offshore 
 - [ ] Switch between FY and CY 
 - [ ] Choose different commodities 
 - [ ] Add Nationwide federal card 
 - [ ] Add Native American Card 
-
-Explore data accuracy 
 - [ ] Select different commodities 
 - [ ] Select different years, correct FY or CY displaying 
 - [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, correct abbreviation for commodity selected 
@@ -168,24 +171,25 @@ Query Data
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
-Download Page 
+
+Download  
 - [ ] xls and csv files updated with correct dates and file size
 
 **Revenue Monthly** 	
 
 Homepage 
-- [ ] Revenue trends line chart 
-- [ ] CY bar charts 
-- [ ] FY bar charts 
-- [ ] Monthly bar charts 
-- [ ] Source links 
+- [ ] Monthly bar charts (most recent 12 months, FY & CY)
+- [ ] CY bar charts
+- [ ] FY bar charts
+- [ ] Check Breakouts (Source & Revenue type, commodity)
+- [ ] Check year over year comparison
+- [ ] Check month over month comparison
+- [ ] Source file links
 
-Download Page 
+Download 
 - [ ] xls and csv files updated with correct dates and file size
 
-**Revenue Calendar Year or Fiscal year**
-
-Explore data filters 
+Explore Data 
 - [ ] Switch between state and county 
 - [ ] Show offshore 
 - [ ] Choose different commodities 
@@ -214,34 +218,38 @@ Query Data
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data  
-Download Page 
+
+Download  
 - [ ] xls and csv files updated with correct dates and file size
 
 **Disbursements Monthly** 
 
 Homepage	
-- [ ] disbursement trends line charts 
-- [ ] monthly bar charts 
-- [ ] FY bar charts 
+- [ ] Monthly bar charts (most recent 12 months, FY & CY)
+- [ ] CY bar charts
+- [ ] FY bar charts
+- [ ] Check Breakouts (Source & Recipient)
+- [ ] Check year over year comparison
+- [ ] Check month over month comparison
 - [ ] Source file links
+
 Query Data 
 - [ ] Recipient Filter 
 - [ ] Source Filter 
 - [ ] State/offshore region filter 
 - [ ] Grouping 
 - [ ] Download matches selected data 
-Download: 
+
+Download 
 - [ ] xls and csv files updated with correct dates and file size 
 
 **Disbursements Fiscal Year** 	
 
-Explore data Filters 
+Explore Data 
 - [ ] Switch between state and county 
 - [ ] Fiscal Year Period 
 - [ ] Add Nationwide federal card 
 - [ ] Add Native American Card 
-
-Explore data accuracy 
 - [ ] Select different years 
 - [ ] Data displaying correct FY  
 - [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, top recipient data 
@@ -261,6 +269,6 @@ Query Data
 - [ ] Grouping 
 - [ ] Download matches selected data 
 
- Download Page 
+ Download 
 - [ ] xls and csv files updated with correct dates and file size
 
