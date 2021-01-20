@@ -140,7 +140,7 @@ Query Data
 - [ ] Download matches selected data 
 
 Download 
-- [ ]xls and csv files updated with correct dates and file size
+- [ ] xls and csv files updated with correct dates and file size
 
 **Production Calendar Year or Fiscal Year**	
 
