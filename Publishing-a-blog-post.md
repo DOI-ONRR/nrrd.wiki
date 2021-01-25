@@ -39,32 +39,32 @@ Most of the team already has git, as it's required software to work on NRRD. If 
 
 Once you have git and/or GitHub Desktop installed, you can clone the blog repository using this command in the command line interface (Terminal on macOS; PowerShell on Windows):
 
-`git -c http.sslVerify=false clone https://github.com/ONRR/doi-extractives-data.git`
+`git -c http.sslVerify=false clone https://github.com/ONRR/blog-nrrd.git`
 
 You can also use the "Clone or download" button in GitHub.
 
-#### Step 2: content calendar (*editorial*)
-Our team maintains a [content calendar](https://docs.google.com/spreadsheets/d/17otYr_Znm6AW4zXIrB9-XjGO8LgRYNFu1IreX-WnXBI/edit?usp=sharing) (limited access) for the purpose of planning and coordinating data and content publication, social media, press releases, and other outreach efforts. The first step in the workflow is to review this content calendar for opportunities to coordinate blog posts with other team activities or opportunities.
+#### Step 2: content calendar
+Our team maintains a content calendar (limited access) for the purpose of planning and coordinating data and content publication, social media, press releases, and other outreach efforts. The first step in the workflow is to review this content calendar for opportunities to coordinate blog posts with other team activities or opportunities.
 
 For instance, if we're planning to publish disbursements data in late December, we can add the task of authoring a blog post about disbursements user research to the previous sprint. The post will be ready to publish when we publish the data.
 
-#### Step 3: add blog posts to sprints (*editorial*)
-We work in two-week sprints, so we should refer to the content calendar and create issues that we can add to sprints. We can assign authors in GitHub to those issues. Since the blog is in the same repository as the site, we can apple our existing sprint workflow and tools (e.g. Waffle) to manage the publication of blog posts.
+#### Step 3: add blog posts to sprints
+We work in two-week sprints, so we should refer to the content calendar and create issues that we can add to sprints. We can assign authors in GitHub to those issues. Since the blog is in the same repository as the site, we can apple our existing sprint workflow and tools to manage the publication of blog posts.
 
-#### Step 4: use Google Docs to write blog post (*editorial*, *publishing*)
+#### Step 4: use a shared document to write blog post
 In a perfect world, we would use one software tool to draft, review, and publish a blog post. Unfortunately, we don't have a single tool that fulfills all of the requirements of our workflow.
 
-We'll use Google Docs to write our draft blog posts, for these reasons:
+We use shared documents to write our draft blog posts, for these reasons:
 
 - provides a real-time, collaborative environment for writing, editing, and commenting
-- our whole team has default access to Google Docs, so we don't need to work with IT to install new software
+- our whole team has default access to them so we don't need to work with IT to install new software
 - tracks revisions, so we can easily revert to a previous version
 - can export to multiple formats, some of which are relatively easy to convert to markdown (more on markdown later)
 
-When setting up the Google Doc, the author should share the doc with coauthors (if multiple authors) and the editorial team.
+When setting up the document, the author should share the doc with the coauthors and reviewers.
 
 **Formatting a post**:
-The author(s) can choose to format the post using default features in Google Docs (e.g. headings, bullets, links, styling), _or_ format the post using [markdown](https://www.markdowntutorial.com/). The post will eventually need to be converted to markdown, either manually or by using a tool such as [pandoc](https://pandoc.org/). There are advantages to each approach. If you use the default Google Docs formatting (instead of markdown), build time into the publication process to convert the document to markdown.
+The author(s) can choose to format the post as text (e.g. headings, bullets, links, styling), _or_ format the post using [markdown](https://www.markdowntutorial.com/). The post will eventually need to be converted to markdown, either manually or by using a tool such as [pandoc](https://pandoc.org/). There are advantages to each approach. If you use the default text formatting (instead of markdown), build time into the publication process to convert the document to markdown.
 
 **Refer to content guide**:
 While writing – or following the completion of a first draft – authors should [refer to the NRRD content guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-guide) for guidance on punctuation, capitalization, and vocabulary, among other things. We'll use the NRRD content guide for the blog as well, and we'll determine if we need a custom guide for the blog as we use this workflow.
