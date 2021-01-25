@@ -10,9 +10,9 @@ The purpose of our innovation design blog is to share our user-centered design a
 
 ## Development environment
 
-Our blog is built with the open source site generator [GatsbyJS](https://www.gatsbyjs.org/). We built the blog in Gatsby as we simultaneously migrate the NRRD codebase from Jekyll to Gatsby.
+Our blog is built with the open source site generator [GatsbyJS](https://www.gatsbyjs.org/). 
 
-The blog is published on the same domain as NRRD (revenuedata.doi.gov/blog), and we manage the workflow for it in the same GitHub repository ([github/onrr/doi-extractives-data](https://github.com/ONRR/need)). The blog is in a directory called `blog-site`. We manage the workflow in this folder of the NRRD repository; [Federalist](https://federalist.18f.gov/) builds the site and serves it at revenuedata.doi.gov/blog.
+The blog is published on the domain https://blog-nrrd.doi.gov, and we manage the workflow for it in a distinct [GitHub repository](github/onrr/blog-nrrd). 
 
 ## Workflow
 
@@ -25,11 +25,8 @@ We'll cover each aspect of the workflow step by step below.
 
 ### Roles
 
-#### Editorial
-- **Product owner and chief editor**: Jennifer Malcolm, product manager at the Office of Natural Resources Revenue
-
 #### Authors
-- **Authors**: the entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with approval and support from the editorial team. The editorial team encourages the submission of topics from any and all Information and Data Management team members.
+- The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review from Maroya Faied, product manager at the Office of Natural Resources Revenue. 
 
 ### Steps
 
