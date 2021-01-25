@@ -67,7 +67,7 @@ When setting up the document, the author should share the doc with the coauthors
 The author(s) can choose to format the post as text (e.g. headings, bullets, links, styling), _or_ format the post using [markdown](https://www.markdowntutorial.com/). The post will eventually need to be converted to markdown, either manually or by using a tool such as [pandoc](https://pandoc.org/). There are advantages to each approach. If you use the default text formatting (instead of markdown), build time into the publication process to convert the document to markdown.
 
 **Refer to content guide**:
-While writing – or following the completion of a first draft – authors should [refer to the NRRD content guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-guide) for guidance on punctuation, capitalization, and vocabulary, among other things. We'll use the NRRD content guide for the blog as well, and we'll determine if we need a custom guide for the blog as we use this workflow.
+While writing – or following the completion of a first draft – authors should [refer to the NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) for guidance on punctuation, capitalization, and vocabulary, among other things. We'll use the NRRD content guide for the blog as well, and we'll determine if we need a custom guide for the blog as we use this workflow.
 
 #### Step 5: update the GitHub issue (*editorial, publication*)
 When the draft post is complete in Google Docs, the author(s) should update the GitHub issue (in the `doi-extractives-data` repository) with the status and request a review by the editorial team ([Ryan](https://github.com/brentryanjohnson) and [Jennifer](https://github.com/jennmalcolm)).
