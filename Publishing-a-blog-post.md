@@ -156,10 +156,16 @@ Once your blog post is ready to go, you can commit the post to your branch and p
 - `git commit -m "Adds blog post on our homepage redesign"`
 - `git push origin blog-branch-name`
 
-Then you can open a pull request in GitHub and flag team members to review
+Then you can open a pull request in GitHub and flag team members to review.
 
-#### Step 11: relax and revel in your blog skills
-You've done it! Now you can relax, pet a dog, go for a walk, or start another blog post!
+#### Step 11: review and revisions
+
+Once you can see your blog builds you will be able to preview it in the final format. Now you can review to make sure that you properly formatted your markdown file
+-	Ensure that all of the images show up and the links are directed to the right destination
+-	Run the site through a tool like Hemingway to check for that the blog is written to no higher than a 10th grade level. 
+-	Check again for proper grammar and punctuation. 
+-	Have your colleagues review as well and make all changes before asking the product manager to review. 
+
 
 A few notes:
 
