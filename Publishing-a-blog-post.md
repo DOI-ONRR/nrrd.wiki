@@ -16,21 +16,12 @@ The blog is published on the domain https://blog-nrrd.doi.gov, and we manage the
 
 ## Workflow
 
-There are two aspects of our blog workflow:
-
-1. **Editorial**: the process of conceiving post ideas, applying editorial guidelines, reviewing and approving posts for publication, and strategic scheduling
-2. **Publishing**: the technical process of drafting and publishing a blog post 
-
-We'll cover each aspect of the workflow step by step below.
-
-### Roles
-
-#### Authors
+### Authors
 - The entire Information and Data Management team is welcome to submit ideas for blog posts and author them, with support from other team members and final review from Maroya Faied, product manager at the Office of Natural Resources Revenue. 
 
 ### Steps
 
-#### Step 1: clone the repository (*publishing*, *optional*)
+#### Step 1: clone the repository (*optional*)
 This is an optional step for authors who want to manage most of the publication workflow on their own, as opposed to being dependent on the editorial team to format their post.
 
 This step requires [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). Git can be installed on its own or by installing [GitHub Desktop](https://desktop.github.com/).
@@ -69,44 +60,39 @@ The author(s) can choose to format the post as text (e.g. headings, bullets, lin
 **Refer to content guide**:
 While writing – or following the completion of a first draft – authors should [refer to the NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) for guidance on punctuation, capitalization, and vocabulary, among other things. We'll use the NRRD content guide for the blog as well, and we'll determine if we need a custom guide for the blog as we use this workflow.
 
-#### Step 5: update the GitHub issue (*editorial, publication*)
-When the draft post is complete in Google Docs, the author(s) should update the GitHub issue (in the `doi-extractives-data` repository) with the status and request a review by the editorial team ([Ryan](https://github.com/brentryanjohnson) and [Jennifer](https://github.com/jennmalcolm)).
+#### Step 5: update the GitHub issue 
+When the draft post is complete in the document, the author(s) should update the GitHub issue (in the `blog-nrrd` repository) with the status and request a review by the by the team as appropriate.
 
-```
-My [draft blog post on accessible web content](#) (limited access) is finished! Please review it, @jennmalcolm and @brentryanjohnson.
-``` 
-Cool. Remember to mark Google Docs as "limited access," since outside observers will not be able to access it because of the Department of the Interior's restrictions.
-
-#### Step 6: edit and iterate (*editorial*)
-The review process is a collaborative effort between the editorial team and the author(s). The process may be real-time coworking or independent commenting and iteration.
+#### Step 6: edit and iterate 
+The review process is a collaborative effort between the author and the team. The process may be real-time coworking or independent commenting and iteration.
 
 The duration of the review-and-iterate process will depend on the post subject matter, the length and complexity of the content, and the availability of team members. Ideally, the process is complete within a given a two-week sprint. Regardless of duration, the process should result in a final version approved for publication.
 
-#### Step 7: convert to markdown and publish (*publishing*)
+#### Step 7: convert to markdown and publish 
 
-To start, you should create a new git branch on your local machine. Branch off `dev` and name the branch something descriptive, such as `blog-homepage-redesign`. Start the branch name with the word 'blog' so we know it's a post just by looking at the blog name.
+To start, you should create a new git branch on your local machine. Branch off `dev` and name the branch something descriptive, such as `blog-homepage-redesign`.
 
 ##### If the post is already formatted with markdown
-Preparing the post for publication is dependent on the format of the original Google Doc. If the Google Doc content is formatted in markdown, this may simply require copying and pasting the content into a plain-text file in the cloned version of the repository. Since our blog uses clean URLs, a new directory will need to be created in the `pages` directory. A sample file path for a blog post may be something like this:
+Preparing the post for publication is dependent on the format of the original document. If the document content is formatted in markdown, this may simply require copying and pasting the content into a plain-text file in the cloned version of the repository. Since our blog uses clean URLs, a new directory will need to be created in the `pages` directory. A sample file path for a blog post may be something like this:
 
-`doi-extractives-data`-->`blog-site`-->`src`-->`pages`-->`my-awesome-blog-post`-->`index.md`
+`onrr`-->`blog-nrrd`-->`src`-->`pages`-->`my-awesome-blog-post`-->`index.md`
 
 Even if the post was formatted markdown to start, images will need to be moved into the same directory as the markdown file. To include an image, move it into the same directory as the post (in this case, `my-awesome-blog-post`) and reference it in markdown:
 
 `![Text describing my awesome image for screenreaders](./my-awesome-image-name.jpg)`
 
-Double-check the formatting of the content. Pay particular attention to bullet styling, if used. If Google Docs converted markdown bullets to Google Docs bullets, you'll need to convert them back to markdown.
+Double-check the formatting of the content. Pay particular attention to bullet styling, if used. 
 
 ##### If the post needs to be converted to markdown
-If the post is formatted in Google Docs, you have a few options:
+If the post is formatted as text, you have a few options:
 
 - Ask someone on the team to convert it to markdown and prepare it for publication
 - Manually reformat to markdown yourself
-- Use a tool like pandoc to convert it, then audit the formatting for fidelity to the original structure (if you need help installing and/or using pandoc, request help from the editorial team)
+- Use a tool like pandoc to convert it, then audit the formatting for fidelity to the original structure (if you need help installing and/or using pandoc, request help from the team)
 
 If you're not comfortable writing in or converting the formatting to markdown, the editorial team will help you prepare the post for publication.
 
-#### Step 8: add front matter (*editorial*, *publishing*)
+#### Step 8: add front matter 
 
 In our publishing environment, blog posts must be in [markdown](https://en.wikipedia.org/wiki/Markdown) format with appropriate front matter. Front matter refers to metadata at the top of the blog post that defines custom variables. For example, our blog template front matter defines the blog title, author(s), an excerpt, the date of publication, and tags. Front matter is set apart from the rest of the post with three dashes:
 
@@ -124,7 +110,7 @@ tags:
 ---
 ```
 
-If you haven't authored a blog post for this site before, you'll also need to be added to the `author.yml` file. This file is located in `blog-site`-->`src`-->`data`-->`author.yml`. It includes three lines:
+If you haven't authored a blog post for this site before, you'll also need to be added to the `author.yml` file. This file is located in `blog-nrrd`-->`src`-->`data`-->`author.yml`. It includes three lines:
 
 - `id` (your name, written the same way as you'll use in the post front matter)
 - 'bio' (use the same format as the others listed)
@@ -140,7 +126,7 @@ If you haven't authored a blog post for this site before, you'll also need to be
   pic: /img/jennifer-pic.jpg
 ```
 
-You, or the editorial team, will need to add your properly formatted profile photo to this directory: `blog-site`-->`static`-->`img`
+You, or the team, will need to add your properly formatted profile photo to this directory: `blog-nrrd`-->`static`-->`img`
 
 The blog software uses the `id` to map to the list of authors in the front matter, and it automatically pulls the other fields into the blog post template.
 
@@ -149,30 +135,28 @@ Keep your excerpt short but informative. It should be no longer than a paragraph
 
 ***
 
-_The editorial team will complete the following steps._
-
-#### Step 9: publish, part 1 (*publishing*)
+#### Step 9: publish, part 1
 Since we're managing the blog in the NRRD repository, we will release new posts when we release NRRD site versions (usually every two weeks).
 
 If you want to preview your blog post on your computer, you will need to install [GatsbyJS](https://www.gatsbyjs.org/docs/) (if you haven't already). You will also need to install [node.js](https://nodejs.org/en/), which should include [npm](https://www.npmjs.com/).
 
-To preview your post, make sure you're in the NRRD repository on your computer and run the following commands in Powershell (or another command line tool):
+To preview your post, make sure you're in the Blog repository on your computer and run the following commands in Powershell (or another command line tool):
 
-- `cd blog-site` (changes directory to the blog)
+- `cd blog-nrrd` (changes directory to the blog)
 - `npm install` (installs the necessary software dependencies for the site)
 - `gatsby develop` (builds the site and launches a local server with the built site)
 - Go to `localhost:8000` in your browser
 
 You should see the site, with your shiny new blog post listed! Proof read your post and make sure the images are loading in properly.
 
-#### Step 10: publish, part 2 (*publishing*)
+#### Step 10: publish, part 2
 Once your blog post is ready to go, you can commit the post to your branch and push the branch to the remote repository:
 
 - `git add blog-branch-name` (Stages the post to prepare the commit)
 - `git commit -m "Adds blog post on our homepage redesign"`
 - `git push origin blog-branch-name`
 
-Then you can open a pull request in GitHub and flag `@jennmalcolm` and `@brentryanjohnson` to review
+Then you can open a pull request in GitHub and flag team members to review
 
 #### Step 11: relax and revel in your blog skills
 You've done it! Now you can relax, pet a dog, go for a walk, or start another blog post!
@@ -180,5 +164,4 @@ You've done it! Now you can relax, pet a dog, go for a walk, or start another bl
 A few notes:
 
 - To make it easier to start your blog post in markdown, you can copy and paste an existing post directory and edit the name and contents.
-- A previous version of this documentation assumed the blog workflow would be managed in a different repository. This documentation (12/3/18) updates that workflow.
 - The blog is a work in progress. We will continue to tweak the styling and layout as we go along.
