@@ -359,6 +359,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Jan 2021|xls:16, csv:4|xls:5, csv:1|
 |Dec 2020|xls:11, csv:0|xls:4, csv:0|
 |Nov 2020|xls:10, csv:5|xls:3, csv:1|
 |Oct 2020|xls:23, csv:7|xls:17, csv:1|
@@ -395,6 +396,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Jan 2021|xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
 |Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
 |Nov 2020|xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
 |Oct 2020|xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
@@ -431,6 +433,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
+|Jan 2021|xls:8, csv:0|xls:2, csv:0|xls:28, csv:4|
 |Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
 |Nov 2020|xls:35, csv:3|xls:7, csv:0|xls:35, csv:5|
 |Oct 2020|xls:34, csv:9|xls:13, csv:2|xls:31, csv:3|
