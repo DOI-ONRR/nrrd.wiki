@@ -132,9 +132,7 @@ Homepage
 
 Query Data 
 - [ ] Land type filter 
-- [ ] State/Offshore region filter 
-- [ ] County filter 
-- [ ] Commodity filter 
+- [ ] Product filter 
 - [ ] Grouping 
 - [ ] Change between fiscal and calendar year and change years 
 - [ ] Download matches selected data 
