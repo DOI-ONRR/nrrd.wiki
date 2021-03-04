@@ -22,7 +22,6 @@
 #### Writing & content management
 * [Content style guide](Content-style-guide)
 * [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
-* [Publishing a blog post](Publishing-a-blog-post)
 * [Content audits: a (sort-of) guide](Content-audits%3A-a-%28sort-of%29-guide)
 
 #### Design & user research processes
