@@ -121,152 +121,185 @@ Use the following checklist to check features on the website when updating data 
 
 **Production Monthly** 
 
-Homepage
-- [ ] Monthly bar charts (most recent 12 months, FY & CY)
-- [ ] CY bar charts
-- [ ] FY bar charts
-- [ ] Check all commodities
-- [ ] Check year over year comparison
-- [ ] Check month over month comparison
-- [ ] Source file links
+Homepage - Yearly Breakdown
+- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Commodity - Oil (bbl)
+    - [ ] Commodity - Gas (mcf)
+    - [ ] Commodity - Coal (tons)
 
-Query Data 
-- [ ] Land type filter 
-- [ ] Product filter 
-- [ ] Grouping 
-- [ ] Change between fiscal and calendar year and change years 
-- [ ] Download matches selected data 
+Homepage - Monthly Breakdown
+- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+    - [ ] Period - Most recent 12 months
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Commodity - Oil (bbl)
+    - [ ] Commodity - Gas (mcf)
+    - [ ] Commodity - Coal (tons)
 
-Download 
-- [ ] xls and csv files updated with correct dates and file size
+Query Data
+- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range. Repeat with a selected monthly range.
+    - [ ] One Land Type filter
+    - [ ] One State
+    - [ ] One Offshore Region
+    - [ ] One to three Product
+
+Source File
+- [ ] Check source file links are correct.
 
 **Production Calendar Year or Fiscal Year**	
 
-Explore Data  
-- [ ] Switch between state and county 
-- [ ] Show offshore 
-- [ ] Switch between FY and CY 
-- [ ] Choose different commodities 
-- [ ] Add Nationwide federal card 
-- [ ] Add Native American Card 
-- [ ] Select different commodities 
-- [ ] Select different years, correct FY or CY displaying 
-- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, correct abbreviation for commodity selected 
-- [ ] Nationwide Federal Card:  % of federal land, total production for specified year,  trendline, accurate year, production over time trendline data, top locations data 
-- [ ] Detailed state cards: % of federal land, total production for specified year, correct state title, trendline, total production for specified year, top county data, counties map 
-- [ ] Detailed county cards: correct county & state title, total production for specified year, trendline, accurate year, production overtimes trendline 
-- [ ] Native American card: total production for specified year, trendline, accurate year, production overtime trendline 
-- [ ] Offshore card: total production for specified year, trendline, accurate year, production overtime trendline 
-- [ ] Check cards for states with no data 
-- [ ] Production over time trend line data 
-- [ ] Top Nationwide locations data 
+Explore Data - Map and Detail Card 
+- [ ] Select a year and select a state with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected
+ 
+- [ ] Select a year and select a county with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected.
+ 
+- [ ] Select a year and select an offshore area, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected.
+ 
+- [ ] Select a state and county without data and verify the expected information is displayed.
+- [ ] Add Nationwide Federal Card and verify the expected information is displayed.
+- [ ] Add Native American Card and verify the expected information is displayed.
+
+Explore Data - Nationwide Production Summary and Top Nationwide Locations
+- [ ] Verify breakdowns by production type and source are correct as well nationwide locations for the conditions below.
+    - [ ] Not current Calendar Year
+    - [ ] Current Calendar Year
+    - [ ] Not current Fiscal Year
+    - [ ] Current Fiscal Year
 
 Query Data 
-- [ ] Land type filter 
-- [ ] State/Offshore region filter 
-- [ ] County filter 
-- [ ] Commodity filter 
-- [ ] Grouping 
-- [ ] Change between fiscal and calendar year and change years 
-- [ ] Download matches selected data 
+- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range. Repeat with a selected monthly range.
+    - [ ] One Land Type filter
+    - [ ] One State
+    - [ ] One Offshore Region
+    - [ ] One to three Product
 
-Download  
-- [ ] xls and csv files updated with correct dates and file size
+Source File
+- [ ] Check source file links are correct.
 
-**Revenue Monthly** 	
+**Revenue** 	
 
-Homepage 
-- [ ] Monthly bar charts (most recent 12 months, FY & CY)
-- [ ] CY bar charts
-- [ ] FY bar charts
-- [ ] Check Breakouts (Source & Revenue type, commodity)
-- [ ] Check year over year comparison
-- [ ] Check month over month comparison
-- [ ] Source file links
+Homepage - Yearly Breakdown
+- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Breakout - Source
+    - [ ] Breakout - Revenue Type
+    - [ ] Breakout - Commodity
+ 
+Homepage - Monthly Breakdown
+- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+    - [ ] Period - Most recent 12 months
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Breakout - Source
+    - [ ] Breakout - Revenue Type
+    - [ ] Breakout Commodity
+ 
+Source File
+- [ ] Check source file links are correct.
+ 
+Explore Data - Map and Detail Card
+- [ ] Select a year and select a state with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected
+ 
+- [ ] Select a year and select a county with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected.
+ 
+- [ ] Select a year and select an offshore area, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+    - [ ] Period - Calendar Year
+    - [ ] Period - Fiscal Year
+    - [ ] With only 2-3 commodities selected.
+ 
+- [ ] Select a state and county without data and verify the expected information is displayed.
+- [ ] Add Nationwide Federal Card and verify the expected information is displayed.
+- [ ] Add Native American Card and verify the expected information is displayed.
 
-Download 
-- [ ] xls and csv files updated with correct dates and file size
+Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
+- [ ] Verify breakdowns by revenue type and source are correct as well nationwide locations for the conditions below.
+    - [ ] Not current Calendar Year
+    - [ ] Current Calendar Year
+    - [ ] Not current Fiscal Year
+    - [ ] Current Fiscal Year
 
-Explore Data 
-- [ ] Switch between state and county 
-- [ ] Show offshore 
-- [ ] Choose different commodities 
-- [ ] Switch between FY and CY 
-- [ ] Add Nationwide federal card 
-- [ ] Add Native American Card 
-- [ ] Explore data accuracy 
-- [ ] Select different commodities  
-- [ ] Select different years, correct FY or CY displaying 
-- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, commodities data, total # of commodities 
-- [ ] Nationwide Federal Card:  % of federal land, total revenue for specified year,  trendline, accurate year, commodities data, revenue type data 
-- [ ] Detailed state cards: % of federal land, total revenue for specified year, correct state title, trendline, total revenue for specified year, county map 
-- [ ] Detailed county cards: correct county & state title, total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
-- [ ] Native American card: total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
-- [ ] Offshore card: total revenue for specified year, trendline, accurate year, commodities data, revenue type data 
-- [ ] Check cards for states with no data 
-- [ ] Revenue over time trend line data 
-- [ ] Nationwide revenue summary bar chart data 
-- [ ] Top Nationwide locations data 
+Explore Data - Federal Revenue by Company
+- [ ] Verify revenue by company information is correct for the conditions below.
+    - [ ] Not current Calendar Year
+    - [ ] Current Calendar Year
 
-Query Data 
-- [ ] Land type filter 
-- [ ] Revenue type filter 
-- [ ] State/Offshore region filter 
-- [ ] Commodity filter 
-- [ ] Grouping 
-- [ ] Change between fiscal and calendar year and change years 
-- [ ] Download matches selected data  
-
-Download  
-- [ ] xls and csv files updated with correct dates and file size
+Query Data
+- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range.
+    - [ ] One Land Type filter
+    - [ ] One Revenue Type filter
+    - [ ] One State
+    - [ ] One Offshore Region
+    - [ ] One to three Commodities
+    - [ ] Clear All and change grouping
 
 **Disbursements Monthly** 
 
-Homepage	
-- [ ] Monthly bar charts (most recent 12 months, FY & CY)
-- [ ] CY bar charts
-- [ ] FY bar charts
-- [ ] Check Breakouts (Source & Recipient)
-- [ ] Check year over year comparison
-- [ ] Check month over month comparison
-- [ ] Source file links
+Homepage - Yearly Breakdown
+- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+    - [ ] Breakout - Source 
+    - [ ] Breakout - Recipient
+ 
+Homepage - Monthly Breakdown
+- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+    - [ ] Period - Most recent 12 months
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Breakout - Source
+    - [ ] Breakout - Recipient
 
-Query Data 
-- [ ] Recipient Filter 
-- [ ] Source Filter 
-- [ ] State/offshore region filter 
-- [ ] Grouping 
-- [ ] Download matches selected data 
+Query Data
+- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected month range.
+    - [ ] One Recipient
+    - [ ] One Source
+    - [ ] One State
+    - [ ] One to three Commodities if applicable
+    - [ ] Clear All and change grouping
 
-Download 
-- [ ] xls and csv files updated with correct dates and file size 
+Source File
+- [ ] Check source file links are correct.
 
 **Disbursements Fiscal Year** 	
 
-Explore Data 
-- [ ] Switch between state and county 
-- [ ] Fiscal Year Period 
-- [ ] Add Nationwide federal card 
-- [ ] Add Native American Card 
-- [ ] Select different years 
-- [ ] Data displaying correct FY  
-- [ ] Summary Cards: correct state title, correct county & state title, trendline, accurate year, top recipient data 
-- [ ] Nationwide Federal Card:  % of federal land, total disbursements for specified year, trendline, accurate year, disbursement by recipient data 
-- [ ] Detailed state cards: % of federal land, total disbursements for specified year, correct state title, trendline, total disbursement for specified year, disbursement by recipient data 
-- [ ] Detailed county cards: correct county & state title, total disbursement for specified year, trendline, accurate year 
-- [ ] Native American card: total disbursement for specified year, trendline, accurate year 
-- [ ] Check cards for states with no data 
-- [ ] Disbursements over time trend line data 
-- [ ] Nationwide disbursement summary bar chart data 
-- [ ] Top Nationwide recipients data 
+Explore Data - Map and Detail Card
+- [ ] With a fiscal year selected, verify the detail card and Disbursements Over Time are correct for the conditions below. Repeat with the current fiscal year.
+    - [ ] State with data
+    - [ ] State without data
+    - [ ] County with data
+    - [ ] County without data
+    - [ ] Offshore Region
+    - [ ] Nationwide Federal Card
+    - [ ] Native American Card
 
-Query Data 
-- [ ] Recipient Filter 
-- [ ] Source Filter 
-- [ ] State/offshore region filter 
-- [ ] Grouping 
-- [ ] Download matches selected data 
+Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
+- [ ] Verify breakdowns by disbursement recipient and source are correct as well nationwide recipients for the conditions below.
+    - [ ] Not current Fiscal Year
+    - [ ] Current Fiscal Year
 
- Download 
-- [ ] xls and csv files updated with correct dates and file size
+Query Data
+- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected month range.
+    - [ ] One Recipient
+    - [ ] One Source
+    - [ ] One State
+    - [ ] One to three Commodities if applicable
+    - [ ] Clear All and change grouping
 
+Source File
+- [ ] Check source file links are correct.
