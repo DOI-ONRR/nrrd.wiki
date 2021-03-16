@@ -138,15 +138,18 @@ Homepage - Monthly Breakdown
     - [ ] Commodity - Gas (mcf)
     - [ ] Commodity - Coal (tons)
 
+Homepage - Source File
+- [ ] Check source file links are correct.
+
 Query Data
-- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range. Repeat with a selected monthly range.
     - [ ] One Land Type filter
     - [ ] One State
     - [ ] One Offshore Region
     - [ ] One to three Product
+    - [ ] Downloads matches filtered data
 
-Source File
-- [ ] Check source file links are correct.
+Download Page
+- [ ] Dates and file size are correct for csv and excel
 
 **Production Calendar Year or Fiscal Year**	
 
@@ -178,14 +181,15 @@ Explore Data - Nationwide Production Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data 
-- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range. Repeat with a selected monthly range.
     - [ ] One Land Type filter
     - [ ] One State
     - [ ] One Offshore Region
     - [ ] One to three Product
+    - [ ] Downloads matches filtered data
 
-Source File
-- [ ] Check source file links are correct.
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+
 
 **Revenue** 	
 
@@ -206,7 +210,7 @@ Homepage - Monthly Breakdown
     - [ ] Breakout - Revenue Type
     - [ ] Breakout Commodity
  
-Source File
+Homepage - Source File
 - [ ] Check source file links are correct.
  
 Explore Data - Map and Detail Card
@@ -236,24 +240,24 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Not current Fiscal Year
     - [ ] Current Fiscal Year
 
-Explore Data - Federal Revenue by Company
-- [ ] Verify revenue by company information is correct for the conditions below.
-    - [ ] Not current Calendar Year
-    - [ ] Current Calendar Year
-
 Query Data
-- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected calendar year range.
+    - [ ] With a selected fiscal or calendar  year range, verify the data is correct and then for the conditions below. 
     - [ ] One Land Type filter
     - [ ] One Revenue Type filter
     - [ ] One State
     - [ ] One Offshore Region
     - [ ] One to three Commodities
     - [ ] Clear All and change grouping
+    - [ ] Downloads matches filtered data
+
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+
 
 **Disbursements Monthly** 
 
 Homepage - Yearly Breakdown
-- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+    - [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
     - [ ] Breakout - Source 
     - [ ] Breakout - Recipient
  
@@ -266,15 +270,16 @@ Homepage - Monthly Breakdown
     - [ ] Breakout - Recipient
 
 Query Data
-- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected month range.
     - [ ] One Recipient
     - [ ] One Source
     - [ ] One State
     - [ ] One to three Commodities if applicable
     - [ ] Clear All and change grouping
+    - [ ] Downloads matches filtered data
 
-Source File
-- [ ] Check source file links are correct.
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+
 
 **Disbursements Fiscal Year** 	
 
@@ -294,12 +299,13 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data
-- [ ] With a selected fiscal year range, verify the data is correct and then for the conditions below. Then repeat with a selected month range.
     - [ ] One Recipient
     - [ ] One Source
     - [ ] One State
     - [ ] One to three Commodities if applicable
     - [ ] Clear All and change grouping
+    - [ ] Downloads matches filtered data
 
-Source File
-- [ ] Check source file links are correct.
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+.
