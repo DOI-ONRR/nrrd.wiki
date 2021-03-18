@@ -167,7 +167,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
-| January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Download revenue by location](https://revenuedata.doi.gov/downloads/federal-revenue-by-location/)| 1,629<br>422<br>226| Direct<br>Direct<br>Google| |
+| January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,371<br>339<br>280| Direct<br>Google<br>onrr.gov| |
 | December 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,322<br>203<br>186| Direct<br>onrr.gov<br>Direct| |
 | November 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 1,827<br>222<br>218| Direct<br>Direct<br> onrr.gov| |
 | October 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 2,021<br>226<br>225| Direct<br>onrr.gov<br> Direct| |
@@ -218,6 +218,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ | 
+| February 2021| 69.22% | 2.53% | 28.25% |  |
 | January 2021| 62.40% | 2.79% | 34.81% |  |
 | December 2020| 69.53% | 1.88% | 28.59% |  |
 | November 2020| 66.25% | 1.71% | 32.04% |  |
@@ -271,6 +272,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| February 2021 |**Chrome (46.95%)** <br> Safari (7.04%) <br>Edge (6.15%)<br>Firefox (3.10%)<br>Internet Explorer (2.88%)<br>bitdiscovery(1.93%)|**Safari (15.46%)**<br> **Chrome (10.85%)**| |  |
 | January 2021 |**Chrome (42.90%)** <br> Safari (6.48%) <br>Edge (5.57%)<br>Firefox (2.72%)<br>bitdiscovery(2.24%)<br>Internet Explorer (2.02%)|**Safari (19.47%)**<br> **Chrome (12.66%)**<br>Samsung Internet (1.08%)| |  |
 | December 2020 |**Chrome (48.92%)** <br> Safari (6.94%) <br>  Edge (5.39%) <br>Firefox (3.27%)<br> Internet Explorer (2.31%)|**Safari (16.99%)**<br> **Chrome (10.55%)**|  |  |
 | November 2020 |**Chrome (46.49%)** <br> Safari (8.08%) <br>  Edge (4.50%) <br>Firefox (3.04%) <br>Internet Explorer (2.52%)|**Safari (18.54%)**<br> **Chrome (11.44%)**|  |  |
@@ -306,6 +308,130 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | October 2018 | **Chrome (53.29%)** <br> Safari (5.13%) <br> Internet Explorer (4.81%) <br> Firefox (3.01%) <br> Edge (2.80%)| **Safari (14.02%)** <br> Chrome (8.94%) | Safari (4.79%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_102018.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%)| **Safari (11.22%)** <br> Chrome (6.78%) | Safari (3.73%) <br> Internet Explorer (1.27%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY18.pdf) |
 
+
+## Downloads
+
+## Disbursements
+
+**Month**|**Fiscal Year**|**Monthly**|
+:-----:|:-----:|:-----:|
+|Feb 2021|xls:10, csv:1|xls:6, csv:0|
+|Jan 2021|xls:16, csv:4|xls:5, csv:1|
+|Dec 2020|xls:11, csv:0|xls:4, csv:0|
+|Nov 2020|xls:10, csv:5|xls:3, csv:1|
+|Oct 2020|xls:23, csv:7|xls:17, csv:1|
+|**FY 2020Totals**|xls:858, csv:85|xls:287, csv:24|
+|Sep 2020|xls:32, csv:2|xls:22, csv:1|
+|Aug 2020 (old)|xls:48, csv:10|xls:17, csv:3|
+|Aug 2020 (beta)|xls:4, csv:1|xls:3, csv:0|
+|Jul 2020 (old)|xls:68, csv:2|xls:18, csv:0|
+|Jul 2020 (beta)|xls:2, csv:0|xls:3, csv:0|
+|Jun 2020 (old)|xls:46, csv:6|xls:24, csv:2|
+|Jun 2020 (beta)|xls:0, csv:0|xls:0, csv:0|
+|May 2020|xls:54, csv:5|xls:24, csv:5|
+|Apr 2020|xls:97, csv:12|xls:17, csv:0|
+|Mar 2020|xls:103, csv:9|xls:35, csv:3|
+|Feb 2020|xls:71, csv:6|xls:34, csv:2|
+|Jan 2020|xls:63, csv:3|xls:16, csv:0|
+|Dec 2019|xls:59, csv:6|xls:16, csv:1|
+|Nov 2019|xls:76, csv:3|xls:16, csv:3|
+|Oct 2019|xls:144, csv:21|xls:48, csv:4|
+|**FY 2019 Totals** |xls:945, csv:32|xls:74, csv:14|
+|Sep 2019|xls:84, csv:7|xls:24, csv:4|
+|Aug 2019|xls:73, csv:10|xls:20, csv:5|
+|Jul 2019|xls:83, csv:7|xls:7, csv:2|
+|Jun 2019|xls:80, csv:8|xls:20, csv:3|
+|May 2019|88|30|
+|Apr 2019|73|11|
+|Mar 2019|104||
+|Feb 2019|68||
+|Jan 2019|37||
+|Dec 2018|33||
+|Nov 2018|67||
+|Oct 2018|117||
+
+### Revenue
+**Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Feb 2021|xls:59, csv:10|xls:47, csv:10|xls:3, csv:0|xls:24, csv:5|||||||||
+|Jan 2021|xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
+|Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
+|Nov 2020|xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
+|Oct 2020|xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
+|**FY 2020 Totals**|xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
+|Sep 2020|xls:53, csv:8|xls:33, csv:4|xls:25, csv:0|xls:49, csv:5|||||||||
+|Aug 2020 (old)|xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
+|Aug 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
+|Jul 2020 (old)|xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
+|Jul 2020 (beta)|xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
+|Jun 2020 (old)|xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
+|Jun 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
+|May 2020|xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
+|Apr 2020|xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
+|Mar 2020|xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
+|Feb 2020|xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
+|Jan 2020|xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
+|Dec 2019|xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
+|Nov 2019|xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
+|Oct 2019|xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
+|**FY 2019 Totals**|xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
+|Sep 2019|xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
+|Aug 2019|xls:72, csv:8|xls:35, csv:11|xls:14, csv:4|xls:18, csv:3|xls:2, csv:1|xls:5, csv:3|||||||
+|Jul 2019|xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
+|Jun 2019|xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
+|May 2019|13|62|20|39|7|5|32||36||8||
+|Apr 2019||34|11|45|7|9|22||28||10||
+|Mar 2019||65|9|21|||52||26||8||
+|Feb 2019||42|16|23|||58|6|30|6|4||
+|Jan 2019|||5|13|||25|19|19|9|4|4|
+|Dec 2018|||12|11|||26|17|9|10|7|5|
+|Nov 2018|||8|27|||40|49|29|28|4|6|
+|Oct 2018||||12|||57|40|50|59|16|6|
+
+### Production
+**Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
+:-----:|:-----:|:-----:|:-----:|
+|Feb 2021|xls:11, csv:2|xls:5, csv:0|xls:13, csv:1|
+|Jan 2021|xls:8, csv:0|xls:2, csv:0|xls:28, csv:4|
+|Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
+|Nov 2020|xls:35, csv:3|xls:7, csv:0|xls:35, csv:5|
+|Oct 2020|xls:34, csv:9|xls:13, csv:2|xls:31, csv:3|
+|**FY 2020 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
+|Sep 2020|xls:26, csv:0|xls:11, csv:1|xls:29, csv:5|
+|Aug 2020 (old)|xls:43, csv:7|xls:9, csv:4|xls:30, csv:4|
+|Aug 2020 (beta)|xls:5, csv:0|xls:1, csv:0|xls:7, csv:1|
+|Jul 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
+|Jul 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
+|Jun 2020 (old)|xls:24, csv:1|xls:24, csv:2|xls:26, csv:4|
+|Jun 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
+|May 2020|xls:45, csv:11|xls:38, csv:4|xls:32, csv:5|
+|Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
+|Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
+|Feb 2020|xls:47, csv:5|xls:18, csv:3|xls:19, csv:3|
+|Jan 2020|xls:49, csv:11|xls:37, csv:5|xls:24, csv:8|
+|Dec 2019|xls:36, csv:12|xls:16, csv:3|xls:17, csv:6|
+|Nov 2019|xls:47, csv:4|xls:25, csv:4|xls:22, csv:6|
+|Oct 2019|xls:115, csv:15|xls:70, csv:8|xls:46, csv:4|
+|**FY 2019 Totals**|xls:578, csv:31|xls:346, csv:21|xls:197, csv:17|
+|Sep 2019|xls:67, csv:7|xls:25, csv:1|xls:30, csv:4|
+|Aug 2019|xls:60, csv:12|xls:33, csv:8|xls:15, csv:7|
+|Jul 2019|xls:61, csv:7|xls:37, csv:7|xls:26, csv:3|
+|Jun 2019|xls:70, csv:5|xls:46, csv:5|xls:30, csv:3|
+|May 2019|66|35|30|
+|Apr 2019|31|28|19|
+|Mar 2019|42|42|19|
+|Feb 2019|47|32|14|
+|Jan 2019|22|7|4|
+|Dec 2018|25|11|10|
+|Nov 2018|31|19||
+|Oct 2018|56|31||
+
+# No longer tracking
+We are no longer updating the following metrics because we are short staffed.
+
+## Behavior
+This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
+https://fpdr4c.axshare.com/
 ## Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
@@ -356,122 +482,4 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | November 2017 (NRRD)| Washington (13.96%), Portland (9.28%), Lakewood (9.14%) | Germany (32), United Kingdom (26), Canada (24) | |
 | November 2017 (useiti) | Washington (21.78%), Houston (5.17%), Lakewood (4.95%) | United Kingdom (26), Norway (23), Colombia (22) | |
 | October 2017 (useiti) | Washington (12.91%), San Francisco (6.46%), Lakewood (6.27%) | Colombia (59), United Kingdom (55), Germany (51) | |
-
-## Downloads
-
-## Disbursements
-
-**Month**|**Fiscal Year**|**Monthly**|
-:-----:|:-----:|:-----:|
-|Jan 2021|xls:16, csv:4|xls:5, csv:1|
-|Dec 2020|xls:11, csv:0|xls:4, csv:0|
-|Nov 2020|xls:10, csv:5|xls:3, csv:1|
-|Oct 2020|xls:23, csv:7|xls:17, csv:1|
-|**FY 2020Totals**|xls:858, csv:85|xls:287, csv:24|
-|Sep 2020|xls:32, csv:2|xls:22, csv:1|
-|Aug 2020 (old)|xls:48, csv:10|xls:17, csv:3|
-|Aug 2020 (beta)|xls:4, csv:1|xls:3, csv:0|
-|Jul 2020 (old)|xls:68, csv:2|xls:18, csv:0|
-|Jul 2020 (beta)|xls:2, csv:0|xls:3, csv:0|
-|Jun 2020 (old)|xls:46, csv:6|xls:24, csv:2|
-|Jun 2020 (beta)|xls:0, csv:0|xls:0, csv:0|
-|May 2020|xls:54, csv:5|xls:24, csv:5|
-|Apr 2020|xls:97, csv:12|xls:17, csv:0|
-|Mar 2020|xls:103, csv:9|xls:35, csv:3|
-|Feb 2020|xls:71, csv:6|xls:34, csv:2|
-|Jan 2020|xls:63, csv:3|xls:16, csv:0|
-|Dec 2019|xls:59, csv:6|xls:16, csv:1|
-|Nov 2019|xls:76, csv:3|xls:16, csv:3|
-|Oct 2019|xls:144, csv:21|xls:48, csv:4|
-|**FY 2019 Totals** |xls:945, csv:32|xls:74, csv:14|
-|Sep 2019|xls:84, csv:7|xls:24, csv:4|
-|Aug 2019|xls:73, csv:10|xls:20, csv:5|
-|Jul 2019|xls:83, csv:7|xls:7, csv:2|
-|Jun 2019|xls:80, csv:8|xls:20, csv:3|
-|May 2019|88|30|
-|Apr 2019|73|11|
-|Mar 2019|104||
-|Feb 2019|68||
-|Jan 2019|37||
-|Dec 2018|33||
-|Nov 2018|67||
-|Oct 2018|117||
-
-### Revenue
-**Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|Jan 2021|xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
-|Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
-|Nov 2020|xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
-|Oct 2020|xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
-|**FY 2020 Totals**|xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
-|Sep 2020|xls:53, csv:8|xls:33, csv:4|xls:25, csv:0|xls:49, csv:5|||||||||
-|Aug 2020 (old)|xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
-|Aug 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
-|Jul 2020 (old)|xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
-|Jul 2020 (beta)|xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
-|Jun 2020 (old)|xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
-|Jun 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
-|May 2020|xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
-|Apr 2020|xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
-|Mar 2020|xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
-|Feb 2020|xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
-|Jan 2020|xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
-|Dec 2019|xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
-|Nov 2019|xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
-|Oct 2019|xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
-|**FY 2019 Totals**|xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
-|Sep 2019|xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
-|Aug 2019|xls:72, csv:8|xls:35, csv:11|xls:14, csv:4|xls:18, csv:3|xls:2, csv:1|xls:5, csv:3|||||||
-|Jul 2019|xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
-|Jun 2019|xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
-|May 2019|13|62|20|39|7|5|32||36||8||
-|Apr 2019||34|11|45|7|9|22||28||10||
-|Mar 2019||65|9|21|||52||26||8||
-|Feb 2019||42|16|23|||58|6|30|6|4||
-|Jan 2019|||5|13|||25|19|19|9|4|4|
-|Dec 2018|||12|11|||26|17|9|10|7|5|
-|Nov 2018|||8|27|||40|49|29|28|4|6|
-|Oct 2018||||12|||57|40|50|59|16|6|
-
-### Production
-**Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
-:-----:|:-----:|:-----:|:-----:|
-|Jan 2021|xls:8, csv:0|xls:2, csv:0|xls:28, csv:4|
-|Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
-|Nov 2020|xls:35, csv:3|xls:7, csv:0|xls:35, csv:5|
-|Oct 2020|xls:34, csv:9|xls:13, csv:2|xls:31, csv:3|
-|**FY 2020 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
-|Sep 2020|xls:26, csv:0|xls:11, csv:1|xls:29, csv:5|
-|Aug 2020 (old)|xls:43, csv:7|xls:9, csv:4|xls:30, csv:4|
-|Aug 2020 (beta)|xls:5, csv:0|xls:1, csv:0|xls:7, csv:1|
-|Jul 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
-|Jul 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
-|Jun 2020 (old)|xls:24, csv:1|xls:24, csv:2|xls:26, csv:4|
-|Jun 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
-|May 2020|xls:45, csv:11|xls:38, csv:4|xls:32, csv:5|
-|Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
-|Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
-|Feb 2020|xls:47, csv:5|xls:18, csv:3|xls:19, csv:3|
-|Jan 2020|xls:49, csv:11|xls:37, csv:5|xls:24, csv:8|
-|Dec 2019|xls:36, csv:12|xls:16, csv:3|xls:17, csv:6|
-|Nov 2019|xls:47, csv:4|xls:25, csv:4|xls:22, csv:6|
-|Oct 2019|xls:115, csv:15|xls:70, csv:8|xls:46, csv:4|
-|**FY 2019 Totals**|xls:578, csv:31|xls:346, csv:21|xls:197, csv:17|
-|Sep 2019|xls:67, csv:7|xls:25, csv:1|xls:30, csv:4|
-|Aug 2019|xls:60, csv:12|xls:33, csv:8|xls:15, csv:7|
-|Jul 2019|xls:61, csv:7|xls:37, csv:7|xls:26, csv:3|
-|Jun 2019|xls:70, csv:5|xls:46, csv:5|xls:30, csv:3|
-|May 2019|66|35|30|
-|Apr 2019|31|28|19|
-|Mar 2019|42|42|19|
-|Feb 2019|47|32|14|
-|Jan 2019|22|7|4|
-|Dec 2018|25|11|10|
-|Nov 2018|31|19||
-|Oct 2018|56|31||
-
-# Behavior
-This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
-https://fpdr4c.axshare.com/
 
