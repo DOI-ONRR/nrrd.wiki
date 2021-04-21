@@ -7,6 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Mar 2021 |15,882|6,287|4,934||||||||||
 Feb 2021 |13,551|5,560|4,270||||||||||
 Jan 2021 |13,785|5,778|4,624||||||||||
 Dec 2020 |11,251|4,478|3,561||||||||||
@@ -59,6 +60,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Mar 2021|[March 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_03.pdf)|
 Feb 2021|[February 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_02.pdf)|
 Jan 2021|[January 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_01.pdf)|
 Dec 2020|[December 2020 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2020_12.pdf)|
@@ -92,6 +94,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| March 2021|55|biological (2), biological resources (2), county case studies (2), geothermal (2), gomesa (2), native american (2), ngl (2)|  
 | February 2021|52|coal excise tax (3), flaring (2), wy (2)|  
 | January 2021|49|glossary (2), GOMESA (2)|  
 | December 2020|39|All one-offs|  | 
@@ -141,6 +144,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| March 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](https://revenuedata.doi.gov/explore/) | 1,962 (27.61%) <br> 1,373 (19.32%) <br> 579 (8.15%) | |
 | February 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,846 (28.93%) <br> 1,195 (18.72%) <br> 446 (7.30%) | |
 | January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>Not set | 2,147 (32.93%) <br> 1,425 (21.86%) <br> 376 (5.77%) | |
 | December 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,718 (34.03%) <br> 959 (19.00%) <br> 290 (5.74%) | |
@@ -167,7 +171,9 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
-| January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,371<br>339<br>280| Direct<br>Google<br>onrr.gov| |
+| March 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Explore Data](https://revenuedata.doi.gov/Explore/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)| 1,114<br>458<br>440| Google<br>Direct<br>Direct| |
+| February 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,371<br>339<br>280| Direct<br>Google<br>onrr.gov| |
+| January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Revenue Downloads](https://revenuedata.doi.gov/downloads/federal-revenue-by-location/)| 1,629<br>422<br>226| Direct<br>Direct<br>Google| |
 | December 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,322<br>203<br>186| Direct<br>onrr.gov<br>Direct| |
 | November 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 1,827<br>222<br>218| Direct<br>Direct<br> onrr.gov| |
 | October 2020 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 2,021<br>226<br>225| Direct<br>onrr.gov<br> Direct| |
@@ -217,7 +223,8 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
-| :----- | :------- | :------ | :------ | :------ | 
+| :----- | :------- | :------ | :------ | :------ |
+| March 2021| 74.79% | 1.97% | 23.24% |  | 
 | February 2021| 69.22% | 2.53% | 28.25% |  |
 | January 2021| 62.40% | 2.79% | 34.81% |  |
 | December 2020| 69.53% | 1.88% | 28.59% |  |
@@ -272,6 +279,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| March 2021 |**Chrome (49.33%)** <br>Edge (6.72%)<br> Safari (6.24%) <br>Internet Explorer (3.78%)<br>Firefox (3.62%)<br>bitdiscovery(3.08%)|**Safari (13.22%)**<br> Chrome (9.00%)| |  |
 | February 2021 |**Chrome (46.95%)** <br> Safari (7.04%) <br>Edge (6.15%)<br>Firefox (3.10%)<br>Internet Explorer (2.88%)<br>bitdiscovery(1.93%)|**Safari (15.46%)**<br> **Chrome (10.85%)**| |  |
 | January 2021 |**Chrome (42.90%)** <br> Safari (6.48%) <br>Edge (5.57%)<br>Firefox (2.72%)<br>bitdiscovery(2.24%)<br>Internet Explorer (2.02%)|**Safari (19.47%)**<br> **Chrome (12.66%)**<br>Samsung Internet (1.08%)| |  |
 | December 2020 |**Chrome (48.92%)** <br> Safari (6.94%) <br>  Edge (5.39%) <br>Firefox (3.27%)<br> Internet Explorer (2.31%)|**Safari (16.99%)**<br> **Chrome (10.55%)**|  |  |
@@ -315,6 +323,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Mar 2021|xls:10, csv:1|xls:5, csv:0|
 |Feb 2021|xls:10, csv:1|xls:6, csv:0|
 |Jan 2021|xls:16, csv:4|xls:5, csv:1|
 |Dec 2020|xls:11, csv:0|xls:4, csv:0|
@@ -353,6 +362,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Mar 2021|xls:42, csv:11|xls:25, csv:6|xls:9, csv:4|xls:27, csv:5|||||||||
 |Feb 2021|xls:59, csv:10|xls:47, csv:10|xls:3, csv:0|xls:24, csv:5|||||||||
 |Jan 2021|xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
 |Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
@@ -391,6 +401,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|:-----:|
+|Mar 2021|xls:4, csv:0|xls:6, csv:0|xls:7, csv:1|
 |Feb 2021|xls:11, csv:2|xls:5, csv:0|xls:13, csv:1|
 |Jan 2021|xls:8, csv:0|xls:2, csv:0|xls:28, csv:4|
 |Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
