@@ -92,26 +92,13 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
 
 ## Development checklist
 
-- [ ] Install required developers tools
-           * - node 
-           * - visual studio
-           * - docker
-           * - git
-
-
-
+- [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
-
-- [ ] Clone repository locally git clone https://github.com/ONRR/doi-extractives-data.git
-              
-- [ ]  Git application running locally in develop mode. 
-  - [ ] install dependencies: npm install
-  - [ ] ** work through any dependency installation issues. **
- Hint: if dependency fails install individually track down any issues.
- Example: sharp fails to compile, try compiling individually, research see it depends on libvis, install libvis and libvis-dev.  Note warning  sharp doesn't have prebuilt binaries in latest branch of  node.  Solution downgrade node to LTS. 
-  - [ ] start application:  gatsby develop
-
+- [ ] Review technical overview to become familiar with our tech stack and tools
+- [ ] Clone repository locally git clone https://github.com/ONRR/nrrd
+- [ ] Run docker-compose up
+* You should have localhost running on port 8000
 - [ ]  ** Create new branch for developing on **.
-               - get issue from issue zenhub.
-               - create branch with name that starts with issue number
-               - push branch remotely for senior developer to review. 
+* get issue from issue zenhub.
+* create branch with name that starts with issue number
+* push branch remotely for senior developer to review. 
