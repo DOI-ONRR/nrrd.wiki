@@ -27,14 +27,14 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![Tab layout showing placement and number of releases](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release-tab.PNG)
 
-7. Use the [Federalist preview link for the dev branch](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/) to carefully review the site and make sure only the expected things have changed.
+7. Use the [Preview link for the dev branch](https://dev-nrrd.app.cloud.gov/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
-     - Check different layouts and interactions, including the homepage, [explore data pages](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/explore/), and a [range](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/dev/how-it-works/offshore-oil-gas/) of [other](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/staging/how-it-works/federal-revenue-by-company/2016/) [templates](https://federalist-proxy.app.cloud.gov/preview/onrr/doi-extractives-data/staging/case-studies/).
+     - Check different layouts and interactions
      - Make sure data is still present and unchanged (or changed only in expected ways).
 
 8. Based on their knowledge and skill sets, assign at least two other team members to review the PR.
 
-9. The assigned team members should [review changes](https://github.com/onrr/doi-extractives-data/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes), commits, and the preview to make sure everything looks as expected.
+9. The assigned team members should review changes, commits, and the preview to make sure everything looks as expected.
 
 10. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
