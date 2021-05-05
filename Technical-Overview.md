@@ -7,6 +7,10 @@ We use [JAMstack](https://jamstack.org/what-is-jamstack/) as our architectural d
 * Security
 * Performance
 
+## Development Environment
+* [Gatsbyjs](https://www.gatsbyjs.com/) - Static site generator and our development environment setup
+* [Docker](https://www.docker.com/) - We have dockerized our development environment to easily get started on any platform (except for government issued laptops)
+
 ## Frontend Overview
 * [Reactjs](https://reactjs.org/) - Client side state management
 * [D3js](https://d3js.org/) - Assist in data visualizations
