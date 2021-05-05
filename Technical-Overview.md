@@ -17,3 +17,11 @@ We use [JAMstack](https://jamstack.org/what-is-jamstack/) as our architectural d
 * [Hasura](https://hasura.io/) - Graphql Server/API
 * [PostgresSql](https://www.postgresql.org/) - Database
 * [Cloud.gov](https://cloud.gov/) - Hosting solution
+
+## Testing Overview
+* Previews - User Acceptance testing, each code branch has a preview site generated
+* [ESLint](https://eslint.org/) - Code syntax and formatting
+* [Jest](https://jestjs.io/en/) - Javascript Testing Framework
+* [react-testing-library](https://testing-library.com/docs/intro) - Integration, Unit testing
+* [puppeteer](https://github.com/puppeteer/puppeteer) - End to End testing
+* [lighthouse](https://github.com/GoogleChrome/lighthouse) - Performance and Accessibility testing
