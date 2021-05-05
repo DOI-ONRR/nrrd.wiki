@@ -91,7 +91,10 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners. 
 
 ## Development checklist
-
+- [ ] Get access to:
+* Github repos
+* CircleCi
+* cloud.gov
 - [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
 - [ ] Review [Technical Overview](https://github.com/ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
@@ -102,3 +105,5 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
 * get issue from issue zenhub.
 * create branch with name that starts with issue number
 * push branch remotely for senior developer to review. 
+- [ ] Login to Hasura console to review graphql schema and run test queries
+- [ ] Review Database management documentation
