@@ -41,7 +41,6 @@
 #### Development
 * [Technical Overview](Technical-Overview)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
-* [Continuous integration tools](Continuous-integration-tools)
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
