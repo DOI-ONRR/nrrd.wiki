@@ -94,7 +94,7 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
 
 - [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
-- [ ] Review technical overview to become familiar with our tech stack and tools
+- [ ] Review [Technical Overview](https://github.com/ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
 - [ ] Clone repository locally git clone https://github.com/ONRR/nrrd
 - [ ] Run docker-compose up
 * You should have localhost running on port 8000
