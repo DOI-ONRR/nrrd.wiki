@@ -46,7 +46,7 @@
 
 #### Data
 * [Data overview](Data-Types)
-* [Peer Reviewing and Updating the data](Peer-Reviewing-and-Updating-the-Data)
+* [Peer Reviewing and Updating the data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#updating-data-files)
 
 #### Archive
 * [Data catalog](Data-Catalog)
