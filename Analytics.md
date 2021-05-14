@@ -7,6 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Apr 2021 |12,359|4,773|3,748||||||||||
 Mar 2021 |15,882|6,287|4,934||||||||||
 Feb 2021 |13,551|5,560|4,270||||||||||
 Jan 2021 |13,785|5,778|4,624||||||||||
@@ -60,6 +61,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Apr 2021|[April 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_04.pdf)|
 Mar 2021|[March 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_03.pdf)|
 Feb 2021|[February 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_02.pdf)|
 Jan 2021|[January 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY21/nrrd_2021_01.pdf)|
@@ -94,6 +96,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| April 2021|63|navajo (2), navajo nation (2), navajo tribe (2), south dakota (2)| 
 | March 2021|55|biological (2), biological resources (2), county case studies (2), geothermal (2), gomesa (2), native american (2), ngl (2)|  
 | February 2021|52|coal excise tax (3), flaring (2), wy (2)|  
 | January 2021|49|glossary (2), GOMESA (2)|  
@@ -144,6 +147,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| April 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](https://revenuedata.doi.gov/explore/) | 1,962 (27.61%) <br> 1,373 (19.32%) <br> 579 (8.15%) | |
 | March 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](https://revenuedata.doi.gov/explore/) | 1,962 (27.61%) <br> 1,373 (19.32%) <br> 579 (8.15%) | |
 | February 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,846 (28.93%) <br> 1,195 (18.72%) <br> 446 (7.30%) | |
 | January 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>Not set | 2,147 (32.93%) <br> 1,425 (21.86%) <br> 376 (5.77%) | |
