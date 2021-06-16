@@ -337,7 +337,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
-|May 2021|xls:, csv:|xls:, csv:|
+|May 2021|xls:, csv:7|xls:, csv:5|
 |Apr 2021|xls:7, csv:8|xls:2, csv:10|
 |Mar 2021|xls:10, csv:1|xls:5, csv:0|
 |Feb 2021|xls:10, csv:1|xls:6, csv:0|
@@ -376,48 +376,50 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Oct 2018|117||
 
 ### Revenue
-**Month**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|Apr 2021|xls:7, csv:15|xls:4, csv:11|xls:8, csv:7|xls:5, csv:5|||||||||xls:6, csv:
-|Mar 2021|xls:42, csv:11|xls:25, csv:6|xls:9, csv:4|xls:27, csv:5|||||||||
-|Feb 2021|xls:59, csv:10|xls:47, csv:10|xls:3, csv:0|xls:24, csv:5|||||||||
-|Jan 2021|xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
-|Dec 2020|xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
-|Nov 2020|xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
-|Oct 2020|xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
-|**FY 2020 Totals**|xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
-|Sep 2020|xls:53, csv:8|xls:33, csv:4|xls:25, csv:0|xls:49, csv:5|||||||||
-|Aug 2020 (old)|xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
-|Aug 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
-|Jul 2020 (old)|xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
-|Jul 2020 (beta)|xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
-|Jun 2020 (old)|xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
-|Jun 2020 (beta)|xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
-|May 2020|xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
-|Apr 2020|xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
-|Mar 2020|xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
-|Feb 2020|xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
-|Jan 2020|xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
-|Dec 2019|xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
-|Nov 2019|xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
-|Oct 2019|xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
-|**FY 2019 Totals**|xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
-|Sep 2019|xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
-|Aug 2019|xls:72, csv:8|xls:35, csv:11|xls:14, csv:4|xls:18, csv:3|xls:2, csv:1|xls:5, csv:3|||||||
-|Jul 2019|xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
-|Jun 2019|xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
-|May 2019|13|62|20|39|7|5|32||36||8||
-|Apr 2019||34|11|45|7|9|22||28||10||
-|Mar 2019||65|9|21|||52||26||8||
-|Feb 2019||42|16|23|||58|6|30|6|4||
-|Jan 2019|||5|13|||25|19|19|9|4|4|
-|Dec 2018|||12|11|||26|17|9|10|7|5|
-|Nov 2018|||8|27|||40|49|29|28|4|6|
-|Oct 2018||||12|||57|40|50|59|16|6|
+**Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|May 2021|xls:3|csv:9|csv:7|csv:4|csv:17|||||||||
+|Apr 2021||xls:7, csv:15|xls:4, csv:11|xls:8, csv:7|xls:5, csv:5|||||||||
+|Mar 2021||xls:42, csv:11|xls:25, csv:6|xls:9, csv:4|xls:27, csv:5|||||||||
+|Feb 2021||xls:59, csv:10|xls:47, csv:10|xls:3, csv:0|xls:24, csv:5|||||||||
+|Jan 2021||xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
+|Dec 2020||xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
+|Nov 2020||xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
+|Oct 2020||xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
+|**FY 2020 Totals**||xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
+|Sep 2020||xls:53, csv:8|xls:33, csv:4|xls:25, csv:0|xls:49, csv:5|||||||||
+|Aug 2020 (old)||xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
+|Aug 2020 (beta)||xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
+|Jul 2020 (old)||xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
+|Jul 2020 (beta)||xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
+|Jun 2020 (old)||xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
+|Jun 2020 (beta)||xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
+|May 2020||xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
+|Apr 2020||xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
+|Mar 2020||xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
+|Feb 2020||xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
+|Jan 2020||xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
+|Dec 2019||xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
+|Nov 2019||xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
+|Oct 2019||xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
+|**FY 2019 Totals**||xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
+|Sep 2019||xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
+|Aug 2019||xls:72, csv:8|xls:35, csv:11|xls:14, csv:4|xls:18, csv:3|xls:2, csv:1|xls:5, csv:3|||||||
+|Jul 2019||xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
+|Jun 2019||xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
+|May 2019||13|62|20|39|7|5|32||36||8||
+|Apr 2019|||34|11|45|7|9|22||28||10||
+|Mar 2019|||65|9|21|||52||26||8||
+|Feb 2019|||42|16|23|||58|6|30|6|4||
+|Jan 2019||||5|13|||25|19|19|9|4|4|
+|Dec 2018||||12|11|||26|17|9|10|7|5|
+|Nov 2018||||8|27|||40|49|29|28|4|6|
+|Oct 2018|||||12|||57|40|50|59|16|6|
 
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production|
 :-----:|:-----:|:-----:|:-----:|:-----:|
+|May2021|xls:0, csv:2|xls:0, csv:2|xls:0, csv:0|xls:0, csv:0|
 |Apr 2021|xls:9, csv:7|xls:16, csv:8|xls:9, csv:9|xls:6, csv:0|
 |Mar 2021|xls:4, csv:0|xls:6, csv:0|xls:7, csv:1|
 |Feb 2021|xls:11, csv:2|xls:5, csv:0|xls:13, csv:1|
