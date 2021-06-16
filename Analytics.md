@@ -179,7 +179,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
-| May 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,255<br>287<br>223| Google<br>onrr.gov<br>Direct| |
+| May 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,140<br>271<br>217| Direct<br>onrr.gov<br>Direct| |
 | April 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,255<br>287<br>223| Google<br>onrr.gov<br>Direct| |
 | March 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Explore Data](https://revenuedata.doi.gov/Explore/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)| 1,114<br>458<br>440| Google<br>Direct<br>Direct| |
 | February 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)<br>[Home](https://revenuedata.doi.gov/)| 1,371<br>339<br>280| Direct<br>Google<br>onrr.gov| |
@@ -234,6 +234,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| May 2021| 70.51% | 1.85% | 27.63% |  | 
 | April 2021| 72.81% | 1.79% | 25.40% |  | 
 | March 2021| 74.79% | 1.97% | 23.24% |  | 
 | February 2021| 69.22% | 2.53% | 28.25% |  |
@@ -290,6 +291,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| May 2021 |**Chrome (47.61%)** <br>Edge (6.23%)<br> Safari (6.10%) <br>bitdiscovery(3.99%)<br>Firefox (2.53%)<br>Internet Explorer (2.45%)|**Safari (15.15%)**<br> Chrome (11.37%)| |  |
 | April 2021 |**Chrome (46.55%)** <br>Edge (7.68%)<br> Safari (7.56%) <br>bitdiscovery(3.17%)<br>Firefox (2.87%)<br>Internet Explorer (2.27%)|**Safari (14.15%)**<br> Chrome (11.22%)| |  |
 | March 2021 |**Chrome (49.33%)** <br>Edge (6.72%)<br> Safari (6.24%) <br>Internet Explorer (3.78%)<br>Firefox (3.62%)<br>bitdiscovery(3.08%)|**Safari (13.22%)**<br> Chrome (9.00%)| |  |
 | February 2021 |**Chrome (46.95%)** <br> Safari (7.04%) <br>Edge (6.15%)<br>Firefox (3.10%)<br>Internet Explorer (2.88%)<br>bitdiscovery(1.93%)|**Safari (15.46%)**<br> **Chrome (10.85%)**| |  |
@@ -335,6 +337,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|May 2021|xls:, csv:|xls:, csv:|
 |Apr 2021|xls:7, csv:8|xls:2, csv:10|
 |Mar 2021|xls:10, csv:1|xls:5, csv:0|
 |Feb 2021|xls:10, csv:1|xls:6, csv:0|
