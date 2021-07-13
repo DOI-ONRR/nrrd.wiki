@@ -16,7 +16,7 @@
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
-* [DAP report & user segment](Analytics-Segments-and-Reports)
+* [DAP report & user segment](Analytics-Reports)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
 
 #### Writing & content management
