@@ -24,7 +24,7 @@ Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web
 <br><br>Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
-Data is in the Dashboard Report.  Apply the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ) to the report and export it to pdf.  Then upload it to the [Analytics](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo and add a row to the markdown table.
+Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw).  Apply the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ) to the report and export it to pdf.  Then upload it to the [Analytics](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo and add a row to the markdown table.
 
 ## Site Searches
 Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Site Searches tab. Add the top few search terms where there's a logical cutoff in the number of searches (often those with 2 or more result in fewer than 5 terms).
