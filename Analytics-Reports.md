@@ -39,7 +39,7 @@ Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web
 ## Devices
 Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Devices tab.  Add a row with the percentages to the markdown table.
 
-# Browsers
+## Browsers
 Data is in the [NRRD Portal 2 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Browsers tab. Add Device Category as a Secondary Dimension (the control for this is in the table header). Add any browsers over 1% to the table and bold any over 10%.
 
 
