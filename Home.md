@@ -24,10 +24,11 @@ We work for the people of the United States, and thus believe [our product and w
 
 Our team is comprised of:
 
-- product manager (2)
-- developers (3)
+- product manager (1)
+- developers (2)
 - user experience designer (1)
-- program analyst (1)
+- content strategist (1)
+- program analyst (2)
 
 Our larger team includes data governance and data management specialists.
 
