@@ -6,7 +6,7 @@ https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw
 
 ## Custom reports
 NRRD Portal 1 (Page Views, Locations, Site Searches, Referring Pages, and Devices): https://analytics.google.com/analytics/web/template?uid=ow7Gt5STShCgAxTqkPXj9A
-And our NRRD Portal 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw
+<br>NRRD Portal 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw
 
 ## User segment
 NRRD Users: https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ
