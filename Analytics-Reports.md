@@ -1,5 +1,5 @@
 # DAP Reports
-If you have a DAP account, you can use this link to import our NRRD Portal reports. Select DOI Agency Profile when prompted for a profile during the import process.
+If you have a DAP account, you can use these links to import our NRRD Portal reports. Select DOI Agency Profile when prompted for a profile during the import process.
 
 ## Dashboard
 https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw
