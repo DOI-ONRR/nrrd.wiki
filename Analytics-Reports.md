@@ -1,4 +1,4 @@
-# DAP Reports
+# DAP templates
 If you have a DAP account, you can use these links to import our NRRD Portal reports. Select DOI Agency Profile when prompted for a profile during the import process.
 
 ## Dashboard
