@@ -12,6 +12,7 @@
     + [Punctuation](#punctuation)
     + [Subscript and superscript](#subscript-and-superscript)
 - [Specific words and phrases](#specific-words-and-phrases)
+    + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
 - [Glossary terms in markdown](#glossary-terms) 
 - [Additional resources](#additional-resources) 
@@ -210,6 +211,20 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 **USEITI**: no periods or spaces
 
 **north, south, east, west**: Do not capitalize directions _except_ when referring to specific regions (e.g., "the West")
+
+### Use of gender
+
+As per President Biden's [Executive Order on Preventing and Combating Discrimination on the Basis of Gender Identity or Sexual Orientation](https://www.whitehouse.gov/briefing-room/presidential-actions/2021/01/20/executive-order-preventing-and-combating-discrimination-on-basis-of-gender-identity-or-sexual-orientation/) it is the policy of the Office of Natural Resource Revenue to make products and services as inclusive and accessible as possible.
+
+To that end, it is our policy to minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.  Gender neutral options include:
+* reporter/the reporter
+* mineral owner/the mineral owner
+* individual/the individual
+* the company
+* we
+* one
+* they
+
 
 ### Company names
 
