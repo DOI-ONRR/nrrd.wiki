@@ -5,6 +5,7 @@
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
     + [Active voice](#active-voice)
+    + [Alt text](#alt-text)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
@@ -78,6 +79,14 @@ In an active sentence, the person or agency that’s acting is the subject of th
 | Our state office must approve your permit.     | The permit must be approved by the agency’s state office.       |
 
 More than any other writing technique, using active voice and specifying who is performing an action will change the character of your writing.
+
+
+### Alt text
+
+Alt text adds a caption or description of a photo.  This helps to add context and detail, and is especially helpful for users who are blind.  Alt text is picked up by screen reading software and communicates the description of the image out loud.
+
+Writing alt text is inclusive design, so be sure to keep the purpose of your alt text in mind.  Alt text should be simple, informative and concise, but does not need to be short.  It is alright to allow up to six or even eight sentences to describe the contents of an image.
+
 
 ### Bulleted lists
 
