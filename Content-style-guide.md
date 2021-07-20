@@ -38,7 +38,7 @@
  - Organize the information. Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order. Use lists for visual clarity.  Put the most important information at the beginning and include background information (when necessary) toward the end.
 
  - Choose your words carefully. Words matter. They are the most basic building blocks of written and spoken communication. Don’t complicate things by using jargon, technical terms, or abbreviations without a full title. Choose your words carefully and be consistent in your writing style.
-Word choice is an important part of communicating clearly. While there is generally no problem with being expressive, most federal writing has no place for literary flair. People do not curl up in front of the fire with a federal regulation to have a relaxing read.  Keep your words short and your writing simple and familiar.
+Word choice is an important part of communicating clearly.
 
  - Be concise.
  
