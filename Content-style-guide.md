@@ -74,6 +74,26 @@ Word choice is an important part of communicating clearly. While there is genera
   - oil
   - natural gas
 
+#### About ordered lists
+
+Much of the content on the site is in [markdown](https://www.markdownguide.org/). Markdown will auto-generate your ordered list (1, 2, 3...) when you list them each starting with 1. For example:
+
+```
+1. a thing
+1. another thing
+1. yet another thing
+``` 
+
+This will render as:
+
+1. a thing
+1. another thing
+1. yet another thing
+
+This behavior is useful, especially if the list changes over time. Without this behavior, if you needed to add an item in the second position, you'd need to manually reorder every number thereafter (since you'd now have two number 2s!). By numbering each item with `1.`, and letting markdown do the work for you, you can add to or edit the list without manually reordering the rest of the list.
+
+For this behavior to work, the numbers cannot be separated by other elements. This auto-ordering behavior will only work if the list items follow each other without other elements in between (such as an unordered list).
+
 
 ### Capitalization
 
