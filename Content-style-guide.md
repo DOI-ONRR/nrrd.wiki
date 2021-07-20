@@ -1,5 +1,6 @@
 ## Table of contents
 - [Introduction](#introduction)
+    + [Plain language](#plain-language)
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
@@ -25,9 +26,25 @@
 
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
-- Keep text simple and concise, with reader accessibility in mind.
+- Keep text simple and concise, with reader accessibility in mind. Remember, we are doing inclusive design here. That means we keep accessibility in mind at every stage of the process.
 
-   
+### Plain Language
+ - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
+
+ -  Write for your audience. The first rule of plain language is: write for your audience. Use language your audience understands and feels comfortable with.  Know the expertise and interest of your average reader, and write to that person.  We aim for a grade ten reading level on revenuedata.doi.gov.
+
+ - Organize the information. Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order. Use lists for visual clarity.  Put the most important information at the beginning and include background information (when necessary) toward the end.
+
+ - Choose your words carefully. Words matter. They are the most basic building blocks of written and spoken communication. Don’t complicate things by using jargon, technical terms, or abbreviations without a full title. Choose your words carefully and be consistent in your writing style.
+
+Word choice is an important part of communicating clearly. While there is generally no problem with being expressive, most federal writing has no place for literary flair. People do not curl up in front of the fire with a federal regulation to have a relaxing read.  Keep your words short and your writing simple and familiar.
+
+ - Be concise.
+ 
+ - Keep it conversational. Verbs are the fuel of writing. They give your sentences power and direction. They enliven your writing and make it more interesting. Verbs tell your audience what to do. Make sure it’s clear who does what.
+
+ - Design for reading. We want our writing to help people get information, comply with requirements, and conduct research with the least possible burden. Dense, cluttered writing deters people from taking the time to read.
+
 
 ## Style guidelines 
 
