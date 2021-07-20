@@ -26,7 +26,9 @@
 
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
-- Keep text simple and concise, with reader accessibility in mind. Remember, we are doing inclusive design here. That means we keep accessibility in mind at every stage of the process.
+- Content in the '[How it works](https://revenuedata.doi.gov/how-it-works/)' section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
+
+### Plain text
 
 ### Plain Language
  - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
