@@ -4,6 +4,7 @@
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
+    + [Active voice](#active-voice)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
@@ -27,8 +28,6 @@
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
 - Content in the '[How it works](https://revenuedata.doi.gov/how-it-works/)' section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
-
-### Plain text
 
 ### Plain Language
  - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
@@ -65,6 +64,20 @@ Word choice is an important part of communicating clearly. While there is genera
 - Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
 - Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
+
+### Active voice
+
+Active voice makes it clear who is supposed to do what. It eliminates ambiguity about responsibilities. Passive voice obscures who is responsible for what and is one of the biggest problems with government writing. Don’t confuse passive voice with past tense.
+
+In an active sentence, the person or agency that’s acting is the subject of the sentence. In a passive sentence, the person or item that is acted upon is the subject of the sentence. Passive sentences often do not identify who is performing the action.
+
+| Active voice     | Passive voice |
+| ----------- | ----------- |
+| The company polluted the lake.	    | The lake was polluted by the company.	       |
+| The House Rules Committee recommended new regulations.   | New regulations were recommended.        |
+| Our state office must approve your permit.     | The permit must be approved by the agency’s state office.       |
+
+More than any other writing technique, using active voice and specifying who is performing an action will change the character of your writing.
 
 ### Bulleted lists
 
