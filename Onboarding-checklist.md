@@ -25,7 +25,7 @@ GitHub is a platform for collaborative web development.
 
   - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. (Skip step #4)
 
-  - [ ] Let the Product Manager know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
+  - [ ] Let the Product Manager (or anyone who is an admin) know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
   - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) and/or [ONRR.gov repository](https://github.com/ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/ONRR/research) and the [blog](https://github.com/ONRR/blog-nrrd), that you may want to subscribe to.
 
@@ -83,12 +83,12 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
     Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
      * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
 
-- [ ] **Get access to Adobe and Axure design tools so that you can access the design files if you need them**  
+- [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
 
-- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch)  @mcharg is the owner of the folder.
+- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch), [onrr.gov One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/onrr.gov?csf=1&web=1&e=oPun3V), NRRD Teams Group, and Data Display Outlook team calendar. @mcharg is the owner of these.
 
-- [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv** (optional)  
-A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners. 
+- [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
+A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
 
 ## Development checklist
 - [ ] Get access to:
