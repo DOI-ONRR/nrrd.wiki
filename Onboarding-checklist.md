@@ -4,7 +4,6 @@ When someone new joins the team:
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
 * Replace `Buddy` with the onboarding buddy's name.
-* Update links to recent research with the two most recent studies. [Full list of research here](https://github.com/ONRR/research)
 * Update link to recent roadmap.
 * Delete any checklists irrelevant for the new person's skill domain.
 * Submit the issue.
@@ -64,8 +63,8 @@ Our research plans and findings are documented in the open as part of our GitHub
   - [ ] Learn about our [user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
     * [Research and findings](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
- 
-    * Read through the rest at your own pace  
+    * Read through the rest at your own pace
+  - [ ] Update links to recent research with the most recent studies. [Full list of research here.](https://github.com/ONRR/research)  
 
 - [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
 
@@ -82,6 +81,8 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
   * **Understand the basics of writing in [Markdown](https://guides.github.com/features/mastering-markdown/)**  
     Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
      * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
+
+- [ ] Update links to recent research with the most recent studies. [Full list of research here.](https://github.com/ONRR/research) 
 
 - [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
 
