@@ -69,7 +69,7 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 The Revenue, Disbursement, and Production data are updated on a monthly basis. Below are directions for properly uploading the data.
 
 1. The Data Display Team will receive an email from DORK (or other respective group) with the new monthly data attached as an Excel document.
-1. Save this original file from the email in Teams folder (General>NRRD>Data)
+1. Save this original file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
 1. Open up GitHub desktop:
@@ -78,7 +78,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * refresh the repository to make sure it is updated before adding new information
 1. Create new branch in Github desktop.
    * Give the branch a simple but descriptive name like "upload monthly data"
-1. In your Repository (within GitHub dek top), click:
+1. In your Repository (within GitHub desktop), click:
    * "Show in explorer" > click on the database folder > Static > csv
 1. Then click on the folder with the type of data you're uploading
 1. Save the new csv file if you're uploading revenue monthly
