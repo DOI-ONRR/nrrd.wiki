@@ -46,7 +46,7 @@
 
 #### Data
 * [Data overview](Data-Types)
-* [How to upload data] (https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
+* [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
 * [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#updating-data-files)
 
 #### Archive
