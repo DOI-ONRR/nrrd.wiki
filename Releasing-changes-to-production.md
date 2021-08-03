@@ -68,18 +68,18 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 
 The Revenue, Disbursement, and Production data are updated on a monthly basis. Below are directions for properly uploading the data.
 
-1. The Data Display Team will receive an email from DORK (or other respective group) with the new monthly data attached as an Excel document.
+1. The Data Display Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
 1. Save this original file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
 1. Open up GitHub desktop:
    * navigate to the NRRD Repository, 
    * make sure your current branch is "Dev", and 
-   * refresh the repository to make sure it is updated before adding new information
+   * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information
 1. Create new branch in Github desktop.
    * Give the branch a simple but descriptive name like "upload monthly data"
-1. In your Repository (within GitHub desktop), click:
-   * "Show in explorer" > click on the database folder > Static > csv
+1. Within GitHub desktop), click:
+   * "Repository"> "Show in explorer" > click on the database folder > Static > csv
 1. Then click on the folder with the type of data you're uploading
 1. Save the new csv file if you're uploading revenue monthly
 1. Copy and past new data to existing csv file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
@@ -87,7 +87,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded July 21 disbursements"
 1. Hit the commit button and create a Pull Request.
 1. For Pull Requests:
-   * For these monthly data uploads, we usually do a monthly Pull Request for all the uploads.
+   * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
    * Remember your Branch Name - you will need it to fill out the Pull Request.
    * Include the appropriate checklist (those listed below on this page in the appendix) in the Pull Request description, or as a comment.
 
