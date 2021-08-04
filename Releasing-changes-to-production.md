@@ -170,11 +170,11 @@ Homepage - Source File
 - [ ] Check source file links are correct.
 
 Query Data
-    - [ ] One Land Type filter
-    - [ ] One State
-    - [ ] One Offshore Region
-    - [ ] One to three Product
-    - [ ] Downloads matches filtered data
+- [ ] One Land Type filter
+- [ ] One State
+- [ ] One Offshore Region
+- [ ] One to three Products
+- [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
@@ -209,11 +209,11 @@ Explore Data - Nationwide Production Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data 
-    - [ ] One Land Type filter
-    - [ ] One State
-    - [ ] One Offshore Region
-    - [ ] One to three Product
-    - [ ] Downloads matches filtered data
+- [ ] One Land Type filter
+- [ ] One State
+- [ ] One Offshore Region
+- [ ] One to three Product
+- [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
@@ -269,14 +269,14 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data
-    - [ ] With a selected fiscal or calendar  year range, verify the data is correct and then for the conditions below. 
-    - [ ] One Land Type filter
-    - [ ] One Revenue Type filter
-    - [ ] One State (for Yearly data only)
-    - [ ] One Offshore Region
-    - [ ] One to three Commodities
-    - [ ] Clear All and change grouping
-    - [ ] Downloads matches filtered data
+- [ ] With a selected fiscal or calendar  year range, verify the data is correct and then for the conditions below. 
+- [ ] One Land Type filter
+- [ ] One Revenue Type filter
+- [ ] One State (for Yearly data only)
+- [ ] One Offshore Region
+- [ ] One to three Commodities
+- [ ] Clear All and change grouping
+- [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
@@ -285,9 +285,9 @@ Download Page
 **Disbursements Monthly** 
 
 Homepage - Yearly Breakdown
-    - [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
-    - [ ] Breakout - Source 
-    - [ ] Breakout - Recipient
+- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+- [ ] Breakout - Source 
+- [ ] Breakout - Recipient
  
 Homepage - Monthly Breakdown
 - [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
@@ -298,12 +298,12 @@ Homepage - Monthly Breakdown
     - [ ] Breakout - Recipient
 
 Query Data
-    - [ ] One Recipient
-    - [ ] One Source
-    - [ ] One State
-    - [ ] One to three Commodities if applicable
-    - [ ] Clear All and change grouping
-    - [ ] Downloads matches filtered data
+- [ ] One Recipient
+- [ ] One Source
+- [ ] One State
+- [ ] One to three Commodities if applicable
+- [ ] Clear All and change grouping
+- [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
@@ -327,12 +327,12 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data
-    - [ ] One Recipient
-    - [ ] One Source
-    - [ ] One State
-    - [ ] One to three Commodities if applicable
-    - [ ] Clear All and change grouping
-    - [ ] Downloads matches filtered data
+- [ ] One Recipient
+- [ ] One Source
+- [ ] One State
+- [ ] One to three Commodities if applicable
+- [ ] Clear All and change grouping
+- [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
