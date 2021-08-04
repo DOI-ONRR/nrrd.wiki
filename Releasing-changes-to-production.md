@@ -153,7 +153,7 @@ Use the following checklist to check features on the website when updating data 
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Homepage - Yearly Breakdown
-- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
     - [ ] Period - Fiscal Year
     - [ ] Period - Calendar Year
     - [ ] Commodity - Oil (bbl)
@@ -161,7 +161,7 @@ Homepage - Yearly Breakdown
     - [ ] Commodity - Coal (tons)
 
 Homepage - Monthly Breakdown
-- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+- Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
     - [ ] Period - Most recent 12 months
     - [ ] Period - Fiscal Year
     - [ ] Period - Calendar Year
@@ -190,17 +190,17 @@ Monthly Snap Shot
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Explore Data - Map and Detail Card 
-- [ ] Select a year and select a state with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+- Select a year and select a state with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected
  
-- [ ] Select a year and select a county with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+- Select a year and select a county with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected.
  
-- [ ] Select a year and select an offshore area, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
+- Select a year and select an offshore area, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected.
@@ -210,7 +210,7 @@ Explore Data - Map and Detail Card
 - [ ] Add Native American Card and verify the expected information is displayed.
 
 Explore Data - Nationwide Production Summary and Top Nationwide Locations
-- [ ] Verify breakdowns by production type and source are correct as well nationwide locations for the conditions below.
+- Verify breakdowns by production type and source are correct as well nationwide locations for the conditions below.
     - [ ] Not current Calendar Year
     - [ ] Current Calendar Year
     - [ ] Not current Fiscal Year
@@ -232,7 +232,7 @@ Download Page
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Homepage - Yearly Breakdown
-- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
     - [ ] Period - Fiscal Year
     - [ ] Period - Calendar Year
     - [ ] Breakout - Source
@@ -240,7 +240,7 @@ Homepage - Yearly Breakdown
     - [ ] Breakout - Commodity
  
 Homepage - Monthly Breakdown
-- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+- Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
     - [ ] Period - Most recent 12 months
     - [ ] Period - Fiscal Year
     - [ ] Period - Calendar Year
@@ -252,17 +252,17 @@ Homepage - Source File
 - [ ] Check source file links are correct.
  
 Explore Data - Map and Detail Card
-- [ ] Select a year and select a state with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+- Select a year and select a state with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected
  
-- [ ] Select a year and select a county with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+- Select a year and select a county with data, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected.
  
-- [ ] Select a year and select an offshore area, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
+- Select a year and select an offshore area, verify information on the detail cards are correct as well as the Revenue Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
     - [ ] With only 2-3 commodities selected.
@@ -272,7 +272,7 @@ Explore Data - Map and Detail Card
 - [ ] Add Native American Card and verify the expected information is displayed.
 
 Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
-- [ ] Verify breakdowns by revenue type and source are correct as well nationwide locations for the conditions below.
+- Verify breakdowns by revenue type and source are correct as well nationwide locations for the conditions below.
     - [ ] Not current Calendar Year
     - [ ] Current Calendar Year
     - [ ] Not current Fiscal Year
@@ -308,7 +308,7 @@ Homepage - Yearly Breakdown
 - [ ] Breakout - Recipient
  
 Homepage - Monthly Breakdown
-- [ ] Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+- Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
     - [ ] Period - Most recent 12 months
     - [ ] Period - Fiscal Year
     - [ ] Period - Calendar Year
@@ -334,7 +334,7 @@ Monthly Snap Shot
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Explore Data - Map and Detail Card
-- [ ] With a fiscal year selected, verify the detail card and Disbursements Over Time are correct for the conditions below. Repeat with the current fiscal year.
+- With a fiscal year selected, verify the detail card and Disbursements Over Time are correct for the conditions below. Repeat with the current fiscal year.
     - [ ] State with data
     - [ ] State without data
     - [ ] County with data
@@ -344,7 +344,7 @@ Explore Data - Map and Detail Card
     - [ ] Native American Card
 
 Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
-- [ ] Verify breakdowns by disbursement recipient and source are correct as well nationwide recipients for the conditions below.
+- Verify breakdowns by disbursement recipient and source are correct as well nationwide recipients for the conditions below.
     - [ ] Not current Fiscal Year
     - [ ] Current Fiscal Year
 
