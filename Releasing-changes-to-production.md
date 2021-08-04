@@ -72,6 +72,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. Save this original file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
+   * Open the .csv file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
 1. Open up GitHub desktop:
    * navigate to the NRRD Repository, 
    * make sure your current branch is "Dev", and 
