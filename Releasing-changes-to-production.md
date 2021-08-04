@@ -150,6 +150,8 @@ Use the following checklist to check features on the website when updating data 
 
 **Production Monthly** 
 
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
+
 Homepage - Yearly Breakdown
 - [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
     - [ ] Period - Fiscal Year
@@ -180,7 +182,12 @@ Query Data
 Download Page
 - [ ] Dates and file size are correct for csv and excel
 
-**Production Calendar Year or Fiscal Year**	
+Monthly Snap Shot
+- [ ] Check graphs match homepage
+
+**Production Calendar Year or Fiscal Year**
+	
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Explore Data - Map and Detail Card 
 - [ ] Select a year and select a state with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
@@ -221,6 +228,8 @@ Download Page
 
 
 **Revenue** 	
+
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Homepage - Yearly Breakdown
 - [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
@@ -282,8 +291,16 @@ Query Data
 Download Page
 - [ ] Dates and file size are correct for csv and excel
 
+Monthly Snap Shot
+- [ ] Check graphs match homepage
+
 
 **Disbursements Monthly** 
+
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
+- [ ] Check Treasury Fund column is deleted
+- [ ] Check Hidalgo Caounty is changed to Hidalgo County under county column
+- [ ] Check "BLM - Permit Processing and Improvement" is changed to to "Lease Processing and Improvement" (BLM) under fund type column
 
 Homepage - Yearly Breakdown
 - [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
@@ -309,8 +326,12 @@ Query Data
 Download Page
 - [ ] Dates and file size are correct for csv and excel
 
+Monthly Snap Shot
+- [ ] Check graphs match homepage
 
 **Disbursements Fiscal Year** 	
+
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Explore Data - Map and Detail Card
 - [ ] With a fiscal year selected, verify the detail card and Disbursements Over Time are correct for the conditions below. Repeat with the current fiscal year.
