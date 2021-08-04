@@ -80,11 +80,9 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. Create new branch in Github desktop.
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
-   * Repository > Show in explorer > database > Static > csv > (revenue, production, or disbursements)
-1. Then click on the folder with the type of data you're uploading
-1. Save the new csv file if you're uploading revenue monthly
-1. Copy and past new data to existing csv file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
-   * Note: For monthly revenue data, you just need to copy the entire csv file over to the folder. There is no need to copy+paste new data into an existing csv file
+   * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
+1. Copy and past new data (from the new csv file you previously saved to your computer) to existing csv file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
+   * Note: For monthly revenue data, you just need to copy the entire csv file over to the folder. There is no need to copy+paste new data into an existing csv file.
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded July 21 disbursements"
 1. Hit the commit button and create a Pull Request.
