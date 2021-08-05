@@ -279,13 +279,13 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
 
 Query Data
 - With a selected fiscal or calendar year range, verify the data is correct and then for the conditions below. 
-- [ ] One Land Type filter
-- [ ] One Revenue Type filter
-- [ ] One State (for Yearly data only)
-- [ ] One Offshore Region
-- [ ] One to three Commodities
-- [ ] Clear All and change grouping
-- [ ] Downloads matches filtered data
+   - [ ] One Land Type filter
+   - [ ] One Revenue Type filter
+   - [ ] One State (for Yearly data only)
+   - [ ] One Offshore Region
+   - [ ] One to three Commodities
+   - [ ] Clear All and change grouping
+   - [ ] Downloads matches filtered data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
