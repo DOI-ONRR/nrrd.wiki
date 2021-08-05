@@ -278,7 +278,7 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Current Fiscal Year
 
 Query Data
-- [ ] With a selected fiscal or calendar  year range, verify the data is correct and then for the conditions below. 
+- With a selected fiscal or calendar year range, verify the data is correct and then for the conditions below. 
 - [ ] One Land Type filter
 - [ ] One Revenue Type filter
 - [ ] One State (for Yearly data only)
@@ -357,4 +357,3 @@ Query Data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
-.
