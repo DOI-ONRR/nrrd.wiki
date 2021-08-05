@@ -69,10 +69,10 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 The Revenue, Disbursement, and Production data are updated on a monthly basis. Below are directions for properly uploading the data.
 
 1. The Data Display Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
-1. Save this original file from the email in Teams folder (General > NRRD > Data)
+1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
-   * Open the .csv file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
+   * Open the .CSV file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
 1. Open up GitHub desktop:
    * navigate to the NRRD Repository, 
    * make sure your current branch is "Dev", and 
@@ -81,10 +81,10 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
-1. Copy and past new data (from the new csv file you previously saved to your computer) to existing csv file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
-   * Note: For monthly revenue data, you just need to copy the entire csv file over to the folder. There is no need to copy+paste new data into an existing csv file.
+1. Copy and past new data (from the new .CSV file you previously saved to your computer) to existing .CSV file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
+   * Note: For monthly revenue data, you just need to copy the entire .CSV file over to the folder. There is no need to copy+paste new data into an existing .CSV file.
 1. Then, you need to commit. 
-   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded July 21 disbursements"
+   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements"
 1. Hit the commit button and create a Pull Request.
 1. For Pull Requests:
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
