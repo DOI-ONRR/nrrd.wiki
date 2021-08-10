@@ -225,8 +225,47 @@ Query Data
 Download Page
 - [ ] Dates and file size are correct for csv and excel
 
+**Revenue Monthly** 	
 
-**Revenue** 	
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
+
+Homepage - Yearly Breakdown
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Breakout - Source
+    - [ ] Breakout - Revenue Type
+    - [ ] Breakout - Commodity
+ 
+Homepage - Monthly Breakdown
+- Select a month and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent month. Be sure to verify negative numbers are correct if applicable
+    - [ ] Period - Most recent 12 months
+    - [ ] Period - Fiscal Year
+    - [ ] Period - Calendar Year
+    - [ ] Breakout - Source
+    - [ ] Breakout - Revenue Type
+    - [ ] Breakout Commodity
+ 
+Homepage - Source File
+- [ ] Check source file links are correct.
+ 
+Query Data
+- With a selected fiscal or calendar year range, verify the data is correct and then for the conditions below. 
+   - [ ] One Land Type filter
+   - [ ] One Revenue Type filter
+   - [ ] One State (for Yearly data only)
+   - [ ] One Offshore Region
+   - [ ] One to three Commodities
+   - [ ] Clear All and change grouping
+   - [ ] Downloads matches filtered data
+
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+
+Monthly Snap Shot
+- [ ] Check graphs match homepage
+
+**Revenue Calendar Year or Fiscal Year** 	
 
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
@@ -289,9 +328,6 @@ Query Data
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
-
-Monthly Snap Shot
-- [ ] Check graphs match homepage
 
 
 **Disbursements Monthly** 
