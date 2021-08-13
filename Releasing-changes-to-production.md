@@ -171,7 +171,7 @@ Homepage - Monthly Breakdown
 Homepage - Source File
 - [ ] Check source file links are correct.
 
-Query Data
+Query Data - In the 'Period' category, filter to 'Monthly' and check the following:
 - [ ] One Land Type filter
 - [ ] One State
 - [ ] One Offshore Region
@@ -215,7 +215,7 @@ Explore Data - Nationwide Production Summary and Top Nationwide Locations
     - [ ] Not current Fiscal Year
     - [ ] Current Fiscal Year
 
-Query Data 
+Query Data, in the 'Period' category, filter to either 'Calendar Year' or 'Fiscal Year' and check the following:
 - [ ] One Land Type filter
 - [ ] One State
 - [ ] One Offshore Region
@@ -249,8 +249,7 @@ Homepage - Monthly Breakdown
 Homepage - Source File
 - [ ] Check source file links are correct.
  
-Query Data
-- With a selected fiscal or calendar year range, verify the data is correct and then for the conditions below. 
+Query Data - In the 'Period' category, filter to 'Monthly' and check the following:
    - [ ] One Land Type filter
    - [ ] One Revenue Type filter
    - [ ] One State (for Yearly data only)
@@ -350,7 +349,7 @@ Homepage - Monthly Breakdown
     - [ ] Breakout - Source
     - [ ] Breakout - Recipient
 
-Query Data
+Query Data - In the 'Period' category, filter to 'Monthly' and check the following:
 - [ ] One Recipient
 - [ ] One Source
 - [ ] One State
@@ -383,7 +382,7 @@ Explore Data - Nationwide Revenue Summary and Top Nationwide Locations
     - [ ] Not current Fiscal Year
     - [ ] Current Fiscal Year
 
-Query Data
+Query Data - In the 'Period' category, filter to 'Fiscal Year' and check the following:
 - [ ] One Recipient
 - [ ] One Source
 - [ ] One State
