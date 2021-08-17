@@ -102,6 +102,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| July 2021|20|all one-offs| 
 | June 2021|40|all one-offs| 
 | May 2021|39|historic preservation fund (2)| 
 | April 2021|63|navajo (2), navajo nation (2), navajo tribe (2), south dakota (2)| 
@@ -186,6 +187,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,174<br>310<br>255| Direct<br>Direct<br>onrr.gov| |
 | June 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,094<br>320<br>303| Direct<br>onrr.gov<br>Direct| |
 | May 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,140<br>271<br>217| Direct<br>onrr.gov<br>Direct| |
 | April 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,255<br>287<br>223| Google<br>onrr.gov<br>Direct| |
@@ -242,6 +244,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| July 2021| 67.82% | 1.36% | 30.82% |  | 
 | June 2021| 69.61% | 1.63% | 28.76% |  | 
 | May 2021| 70.51% | 1.85% | 27.63% |  | 
 | April 2021| 72.81% | 1.79% | 25.40% |  | 
