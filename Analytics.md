@@ -303,6 +303,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| July 2021 |**Chrome (51.60%)** <br>Safari (22.14%)<br>bitdiscovery(9.79%)<br>Edge (6.98%) <br>Firefox (3.07%)<br>Internet Explorer (2.61%)|**Safari (14.94%)**<br> Chrome (13.15%)| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> Chrome (13.15%)| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> Chrome (13.15%)| |  |
 | May 2021 |**Chrome (47.61%)** <br>Edge (6.23%)<br> Safari (6.10%) <br>bitdiscovery(3.99%)<br>Firefox (2.53%)<br>Internet Explorer (2.45%)|**Safari (15.15%)**<br> Chrome (11.37%)| |  |
