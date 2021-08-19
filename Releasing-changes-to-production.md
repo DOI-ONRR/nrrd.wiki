@@ -264,6 +264,29 @@ Download Page
 Monthly Snap Shot
 - [ ] Check graphs match homepage
 
+**Revenue by Company**
+
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved [here]
+
+Explore Data - Click on the "Federal revenue by company" link below the map
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year
+  - [ ]  One to three Companies
+  - [ ]  Revenue Types within a Company
+  - [ ]  One to three Commodities
+  - [ ]  Check the Top 10 Companies (highest revenue) to ensure revenue sums and their percent of total is correct
+  - [ ]  Check "Other Companies" to ensure that the revenue sum and percent of total is correct
+
+Query Data - In the "Data Type" category, filter to "Federal revenue by company"
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year
+  - [ ]  One to three Companies
+  - [ ]  One to three Revenue Types
+  - [ ]  One to three Commodities
+  - [ ]  Clear All and change grouping
+  - [ ]  Download matches filtered data
+
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+
 **Revenue Calendar Year or Fiscal Year** 	
 
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
