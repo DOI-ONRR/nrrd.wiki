@@ -266,7 +266,9 @@ Monthly Snap Shot
 
 **Revenue by Company**
 
-- [ ] Make sure the downloaded data matches the raw data. Raw data saved [here]
+Download Page
+- [ ] Dates and file size are correct for csv and excel
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
 Explore Data - Click on the "Federal revenue by company" link below the map
 - Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year
@@ -283,9 +285,6 @@ Query Data - In the "Data Type" category, filter to "Federal revenue by company"
   - [ ]  One to three Commodities
   - [ ]  Clear All and change grouping
   - [ ]  Download matches filtered data
-
-Download Page
-- [ ] Dates and file size are correct for csv and excel
 
 **Revenue Calendar Year or Fiscal Year** 	
 
