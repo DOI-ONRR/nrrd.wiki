@@ -55,9 +55,10 @@ Select the “Public Repos Only” option when prompted to log in. We use ZenHub
 ## Data Checklist
 
 - [ ] Learn about the different data sets in our NRRD website by visiting the [download page](https://revenuedata.doi.gov/downloads/)
+- [ ] Learn about the [data types](https://github.com/ONRR/nrrd/wiki/Data-Types) within NRRD 
 - [ ] Learn about the different data visuals on our NRRD website by visiting the [Explore Data Page](https://revenuedata.doi.gov/explore)
 - [ ] Learn about the [Query data page](https://revenuedata.doi.gov/query-data)
-- [ ] Review the [peer reviewing and updating the data checklist](https://github.com/ONRR/nrrd/wiki/Peer-Reviewing-and-Updating-the-Data)
+- [ ] Review the [how to upload data checklist](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
 - [ ] Review the [updating data files checklist](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes)
 - [ ] Review previous intern's [data quality script](https://github.com/ONRR/Revdoi-Data-Quality/wiki)
 
