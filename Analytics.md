@@ -349,12 +349,13 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
-| Jul 2021|[Monthly Production](https://revenuedata.doi.gov/downloads/monthly_production.xlsx)<br>[Monthly Production](https://revenuedata.doi.gov/downloads/monthly_production.csv)<br>[Federal Revenue by Company](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.xlsx)|11<br>8<br>5|
+(https://revenuedata.doi.gov/downloads/monthly_production.csv)<br>[Federal Revenue by Company](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.xlsx)|11<br>8<br>5|
 
 ## Disbursements
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|Jul 2021|xls:7, csv:3|xls:2, csv:1|
 |Jun 2021|xls:12, csv:4|xls:10, csv:4|
 |May 2021|xls:, csv:7|xls:, csv:5|
 |Apr 2021|xls:7, csv:8|xls:2, csv:10|
@@ -397,6 +398,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|Jul 2021|xls:5|csv:9|csv:4|csv:5|xls:7|||||||||
 |Jun 2021|xls:4|csv:10|csv:9|csv:4|xls:14|||||||||
 |May 2021|xls:3|csv:9|csv:7|csv:4|csv:17|||||||||
 |Apr 2021||xls:7, csv:15|xls:4, csv:11|xls:8, csv:7|xls:5, csv:5|||||||||
@@ -439,6 +441,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production|
 :-----:|:-----:|:-----:|:-----:|:-----:|
+|Jul 2021|xls:0, csv:3|xls:0, csv:1|xls:10, csv:14|xls:3, csv:0|
 |Jun 2021|xls:0, csv:5|xls:0, csv:2|xls:1, csv:3|xls:3, csv:0|
 |May 2021|xls:0, csv:2|xls:0, csv:2|xls:0, csv:0|xls:0, csv:0|
 |Apr 2021|xls:9, csv:7|xls:16, csv:8|xls:9, csv:9|xls:6, csv:0|
