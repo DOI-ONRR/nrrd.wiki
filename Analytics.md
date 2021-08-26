@@ -347,8 +347,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 
 ## Downloads
-| Month | Top Files | Downloads | 
-| :----- | :--------------------- | :--------- | 
+
 
 
 ## Disbursements
@@ -398,7 +397,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|Jul 2021|xls:5|csv:9|csv:4|csv:5|xls:7|||||||||
+|Jul 2021|xls:5|csv:9|csv:4|csv:5|xls:7, csv:9|||||||||
 |Jun 2021|xls:4|csv:10|csv:9|csv:4|xls:14|||||||||
 |May 2021|xls:3|csv:9|csv:7|csv:4|csv:17|||||||||
 |Apr 2021||xls:7, csv:15|xls:4, csv:11|xls:8, csv:7|xls:5, csv:5|||||||||
