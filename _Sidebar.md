@@ -45,7 +45,7 @@
 * [Github Labels](Github-Labels)
 
 #### Data
-* [Data overview](Data-Types)
+* [Data overview](Data-Overview)
 * [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
 * [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#updating-data-files)
 
