@@ -73,32 +73,12 @@ Our research plans and findings are documented in the open as part of our GitHub
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
     * [Research and findings](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
     * Read through the rest at your own pace
-  - [ ] Update links to recent research with the most recent studies. [Full list of research here.](https://github.com/ONRR/research)  
 
 - [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
 
 - [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)** to get a sense of how to write and talk about NRRD content
 
 - [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
-
-- [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
-GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
-  * **Understand the [GitHub workflow](https://guides.github.com/introduction/flow/) that code-based changes to the website go through.**  
-    Even if you won’t be contributing code changes, it helps to share the same vocabulary as your team.  
-  * **Learn about [GitHub issues](https://guides.github.com/features/issues/)**  
-    Issues are how the team tracks tasks to work on or bugs to fix.
-  * **Understand the basics of writing in [Markdown](https://guides.github.com/features/mastering-markdown/)**  
-    Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
-     * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
-
-- [ ] Update links to recent research with the most recent studies. [Full list of research here.](https://github.com/ONRR/research) 
-
-- [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
-
-- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch), [onrr.gov One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/onrr.gov?csf=1&web=1&e=oPun3V), NRRD Teams Group, and Data Display Outlook team calendar. @mcharg is the owner of these.
-
-- [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
-A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
 
 ## Development checklist
 - [ ] Get access to:
@@ -117,3 +97,21 @@ A mailing list of fellow UX designers across government. Useful for sharing reso
 * push branch remotely for senior developer to review. 
 - [ ] Login to Hasura console to review graphql schema and run test queries
 - [ ] Review Database management documentation
+
+## General
+- [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
+GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
+  * **Understand the [GitHub workflow](https://guides.github.com/introduction/flow/) that code-based changes to the website go through.**  
+    Even if you won’t be contributing code changes, it helps to share the same vocabulary as your team.  
+  * **Learn about [GitHub issues](https://guides.github.com/features/issues/)**  
+    Issues are how the team tracks tasks to work on or bugs to fix.
+  * **Understand the basics of writing in [Markdown](https://guides.github.com/features/mastering-markdown/)**  
+    Markdown is a lightweight way of creating formatting for text. Using certain characters tells the text to render as headlines, bullets, etc. It will be helpful to know the basics of Markdown because GitHub uses it as the default syntax for writing issues (although they have recently implemented a WYSIWYG toolbar that helps!)
+     * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
+
+- [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
+
+- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch), [onrr.gov One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/onrr.gov?csf=1&web=1&e=oPun3V), NRRD Teams Group, and Data Display Outlook team calendar. @mcharg is the owner of these.
+
+- [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
+A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
