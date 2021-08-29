@@ -15,6 +15,7 @@
 
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
+  * [Checking Load time performance](Checking-load-time-performance)
 * [Analytics](Analytics)
 * [DAP templates & instructions](Analytics-Reports)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
