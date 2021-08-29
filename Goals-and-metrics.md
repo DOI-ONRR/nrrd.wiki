@@ -35,7 +35,7 @@ _Goals and metrics_
   - Ability for more than one member of the NRRD team to update data (with ONRR-furnished equipment)
   - Number of manual steps in data update process
   - Decrease amount of manually curated data content that could be data-driven on the site
-  - Load time (Technical/user experience)
+  - [Load time](https://github.com/ONRR/nrrd/wiki/Checking-load-time-performance) (Technical/user experience) 
   - Code coverage
 
 ## What does success look like for our blog?
