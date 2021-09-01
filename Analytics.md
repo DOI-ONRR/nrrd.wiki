@@ -103,6 +103,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| August 2021|37|3 (10), calvin jackson (2)|
 | July 2021|20|all one-offs| 
 | June 2021|40|all one-offs| 
 | May 2021|39|historic preservation fund (2)| 
