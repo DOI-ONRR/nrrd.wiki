@@ -77,7 +77,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * navigate to the NRRD Repository, 
    * make sure your current branch is "Dev", and 
    * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information
-1. Create new branch in Github desktop.
+1. If this is the first new data set in this release, create a new branch in Github desktop. If there is already an existing pull request, then open that pull request and make your changes directly within that pull request. We want all of our data changes for each release to be within one branch and pull request. By working from the existing pull request, you are also working within the branch that was created for that pull request. 
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
@@ -85,7 +85,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Note: For monthly revenue data, you just need to copy the entire .CSV file over to the folder. There is no need to copy+paste new data into an existing .CSV file.
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements"
-1. Hit the commit button and create a Pull Request.
+1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
 1. For Pull Requests:
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
    * Remember your Branch Name - you will need it to fill out the Pull Request.
