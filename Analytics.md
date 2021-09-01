@@ -308,7 +308,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%)bitdiscovery(2.84%)<br> <br>**Safari (11.45%)**<br> **Chrome (9.51%)**<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
+| August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%) <br>bitdiscovery(2.84%)<br>Firefox (1.98%) <br>Internet Explorer (1.49%)|**Safari (11.45%)**<br> Chrome (9.41%)** <br>Samsung Internet (.83%) <br> UC Browser (.46%)| |  |
 | July 2021 |**Chrome (37.25%)**<br>bitdiscovery(9.79%)<br>Edge (6.98%) <br>Safari (5.45%)<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
