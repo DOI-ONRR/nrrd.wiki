@@ -71,7 +71,7 @@ Our research plans and findings are documented in the open as part of our GitHub
   - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
   - [ ] Learn about our [user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
-    * [Research and findings](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
+    * [Research and findings](https://github.com/ONRR/research/tree/master/nrrd-research)
     * Read through the rest at your own pace
 
 - [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
