@@ -55,6 +55,7 @@ Word choice is an important part of communicating clearly.
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
 - Try to limit the use of acronyms, especially several in a row. If you are writing in the voice of an agency or bureau – and the origin of that voice is obvious to users – write 'we' instead of the distant and formal acronym.
+- Plurals of acronyms and initialisms are indicated with an s without an apostrophe. UCAs, not UCA's. Apostrophes denote possession, not plural form.
 
 ### Accessibility
 
