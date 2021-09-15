@@ -173,8 +173,6 @@ Homepage - Source File
 
 Query Data - In the 'Period' category, filter to 'Monthly' and check the following:
 - [ ] One Land Type filter
-- [ ] One State
-- [ ] One Offshore Region
 - [ ] One to three Products
 - [ ] Downloads matches filtered data
 
