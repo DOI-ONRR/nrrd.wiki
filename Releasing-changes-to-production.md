@@ -358,7 +358,7 @@ Download Page
 - [ ] Check "BLM - Permit Processing and Improvement" is changed to to "Lease Processing and Improvement" (BLM) under fund type column
 
 Homepage - Yearly Breakdown
-- [ ] Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
+- Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
 - [ ] Breakout - Source 
 - [ ] Breakout - Recipient
  
