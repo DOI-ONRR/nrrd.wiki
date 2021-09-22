@@ -394,7 +394,6 @@ Explore Data - Map and Detail Card
     - [ ] State without data
     - [ ] County with data
     - [ ] County without data
-    - [ ] Offshore Region
     - [ ] Nationwide Federal Card
     - [ ] Native American Card
 
@@ -407,7 +406,6 @@ Query Data - In the 'Period' category, filter to 'Fiscal Year' and check the fol
 - [ ] One Recipient
 - [ ] One Source
 - [ ] One State
-- [ ] One to three Commodities if applicable
 - [ ] Clear All and change grouping
 - [ ] Downloads matches filtered data
 
