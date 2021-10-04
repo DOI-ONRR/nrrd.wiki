@@ -7,7 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**FY 2021 Totals** |**391,943**|**220,960**|**157,302**||||||||||
+**FY 2021 Totals** |**xxx**|**xxx**|**xxx**||||||||||
 Sep 2021 |11,875|5,021|4,238||||||||||
 Aug 2021 |10,491|5,073|4,542||||||||||
 Jul 2021 |9,280|3,837|3,297||||||||||
@@ -163,6 +163,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| **FY 2021 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | XXX (XXX%) <br> XXX (XXX%) <br> XXX (XXX%) | |
 | September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,434 (42.73%) <br> 959 (16.84%) <br> 315 (5.53%) | |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,607 (28.53%) <br> 896 (15.91%) <br> 297 (5.27%) | |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,655 (36.27%) <br> 1,089 (23.87%) <br> 193 (4.23%) | |
