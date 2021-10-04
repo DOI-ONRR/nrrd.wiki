@@ -104,6 +104,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| September 2021|37|mullens media lock (3), 3 (2),  glossary (2), gomesa (2)|
 | August 2021|37|3 (10), calvin jackson (2)|
 | July 2021|20|all one-offs| 
 | June 2021|40|all one-offs| 
@@ -191,6 +192,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,796<br>233<br>217| Direct<br>Direct<br>onrr.gov| |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,215<br>252<br>243| Direct<br>onrr.gov<br>Direct| |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,174<br>310<br>255| Direct<br>Direct<br>onrr.gov| |
 | June 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,094<br>320<br>303| Direct<br>onrr.gov<br>Direct| |
@@ -249,6 +251,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| September 2021| 69.59% | 1.32% | 29.09% |  |
 | August 2021| 78.14% | .99% | 20.87% |  |
 | July 2021| 67.82% | 1.36% | 30.82% |  | 
 | June 2021| 69.61% | 1.63% | 28.76% |  | 
