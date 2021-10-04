@@ -7,7 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**FY 2021 Totals** |**xxx**|**xxx**|**xxx**||||||||||
+**FY 2021 Totals** |**145,771**|**59,180**|**58,648**||||||||||
 Sep 2021 |11,875|5,021|4,238||||||||||
 Aug 2021 |10,491|5,073|4,542||||||||||
 Jul 2021 |9,280|3,837|3,297||||||||||
@@ -163,7 +163,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
-| **FY 2021 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | XXX (XXX%) <br> XXX (XXX%) <br> XXX (XXX%) | |
+| **FY 2021 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 23,218 (34.11%) <br> 12,973 (19.06%) <br> 3,200 (4.70%) | |
 | September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,434 (42.73%) <br> 959 (16.84%) <br> 315 (5.53%) | |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,607 (28.53%) <br> 896 (15.91%) <br> 297 (5.27%) | |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,655 (36.27%) <br> 1,089 (23.87%) <br> 193 (4.23%) | |
@@ -197,6 +197,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| **FY 2021 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 15,169<br>3,206<br>3,111| Direct<br>Google<br>onrr.gov| |
 | September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,796<br>233<br>217| Direct<br>Direct<br>onrr.gov| |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,215<br>252<br>243| Direct<br>onrr.gov<br>Direct| |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,174<br>310<br>255| Direct<br>Direct<br>onrr.gov| |
@@ -256,6 +257,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| **FY 2021 Totals**| **68.66%** | **1.84%** | **29.50%** |  |
 | September 2021| 69.59% | 1.32% | 29.09% |  |
 | August 2021| 78.14% | .99% | 20.87% |  |
 | July 2021| 67.82% | 1.36% | 30.82% |  | 
@@ -317,6 +319,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| **FY 2021 Totals** |**Chrome (46.03%)** <br> Safari (6.66%) <br>  Edge (5.86%) <br>bitdiscover (3.34) <br>Firefox (2.81%)<br> Internet Explorer (2.21%)  |**Safari (16.45%)**<br> **Chrome (11.71%)**| Safari (0.53%) <br> Chrome (0.51%) |  
 | September 2021 |**Chrome (47.16%)**<br>Edge (6.71%)<br>Safari (6.40%) <br>bitdiscovery(3.43%)<br>Firefox (2.76%) <br>Internet Explorer (1.43%)|**Safari (16.01%)**<br> **Chrome (11.34%)** <br>| |  |
 | August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%) <br>bitdiscovery(2.84%)<br>Firefox (1.98%) <br>Internet Explorer (1.49%)|**Safari (11.45%)**<br> Chrome (9.41%) <br>| |  |
 | July 2021 |**Chrome (37.25%)**<br>bitdiscovery(9.79%)<br>Edge (6.98%) <br>Safari (5.45%)<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
