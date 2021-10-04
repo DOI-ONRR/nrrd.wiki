@@ -465,7 +465,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production|
 :-----:|:-----:|:-----:|:-----:|:-----:|
-|**FY 2021 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
+|**FY 2021 Totals**|xls:104, csv:21|xls:54, csv:18|xls:51, csv:72|xls:17,|
 |Sep 2021|xls:0, csv:6|xls:0, csv:3|xls:8, csv:13|xls:5, csv:0|
 |Aug 2021|xls:0, csv:1|xls:0, csv:1|xls:28, csv:27|xls:0, csv:0|
 |Jul 2021|xls:0, csv:3|xls:0, csv:1|xls:10, csv:14|xls:3, csv:0|
