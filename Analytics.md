@@ -162,6 +162,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,434 (42.73%) <br> 959 (16.84%) <br> 315 (5.53%) | |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,607 (28.53%) <br> 896 (15.91%) <br> 297 (5.27%) | |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,655 (36.27%) <br> 1,089 (23.87%) <br> 193 (4.23%) | |
 | June 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[GOMESA](https://revenuedata.doi.gov/how-revenue-works/gomesa/) | 1,508 (33.337%) <br> 1,070 (23.65%) <br> 207 (4.57%) | |
@@ -314,6 +315,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| September 2021 |**Chrome (47.16%)**<br>Edge (6.71%)<br>Safari (6.40%) <br>bitdiscovery(3.43%)<br>Firefox (2.76%) <br>Internet Explorer (1.43%)|**Safari (16.01%)**<br> **Chrome (11.34%)** <br>| |  |
 | August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%) <br>bitdiscovery(2.84%)<br>Firefox (1.98%) <br>Internet Explorer (1.49%)|**Safari (11.45%)**<br> Chrome (9.41%) <br>| |  |
 | July 2021 |**Chrome (37.25%)**<br>bitdiscovery(9.79%)<br>Edge (6.98%) <br>Safari (5.45%)<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
