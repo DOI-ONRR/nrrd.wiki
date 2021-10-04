@@ -373,6 +373,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
+|**FY 2021 Totals**|xls:21, csv:24|xls:41, csv:12|
 |Sep 2021|xls:0, csv:1|xls:0, csv:0|
 |Aug 2021|xls:2, csv:2|xls:0, csv:1|
 |Jul 2021|xls:7, csv:3|xls:2, csv:1|
@@ -385,7 +386,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Dec 2020|xls:11, csv:0|xls:4, csv:0|
 |Nov 2020|xls:10, csv:5|xls:3, csv:1|
 |Oct 2020|xls:23, csv:7|xls:17, csv:1|
-|**FY 2020Totals**|xls:858, csv:85|xls:287, csv:24|
+|**FY 2020 Totals**|xls:858, csv:85|xls:287, csv:24|
 |Sep 2020|xls:32, csv:2|xls:22, csv:1|
 |Aug 2020 (old)|xls:48, csv:10|xls:17, csv:3|
 |Aug 2020 (beta)|xls:4, csv:1|xls:3, csv:0|
@@ -464,6 +465,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production|
 :-----:|:-----:|:-----:|:-----:|:-----:|
+|**FY 2021 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
 |Sep 2021|xls:0, csv:6|xls:0, csv:3|xls:8, csv:13|xls:5, csv:0|
 |Aug 2021|xls:0, csv:1|xls:0, csv:1|xls:28, csv:27|xls:0, csv:0|
 |Jul 2021|xls:0, csv:3|xls:0, csv:1|xls:10, csv:14|xls:3, csv:0|
