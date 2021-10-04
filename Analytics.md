@@ -197,7 +197,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
-| **FY 2021 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Texas](https://revenuedata.doi.gov/explore/tx/)<br>[Explore Data](https://revenuedata.doi.gov/explore/)| 15,169<br>3,206<br>3,111| Direct<br>Google<br>onrr.gov| |
+| **FY 2021 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)| 15,169<br>3,206<br>3,111| Direct<br>Google<br>onrr.gov| |
 | September 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,796<br>233<br>217| Direct<br>Direct<br>onrr.gov| |
 | August 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,215<br>252<br>243| Direct<br>onrr.gov<br>Direct| |
 | July 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)| 1,174<br>310<br>255| Direct<br>Direct<br>onrr.gov| |
