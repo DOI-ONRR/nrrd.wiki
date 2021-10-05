@@ -420,7 +420,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ### Revenue
 **Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|**FY 2021 Totals**|xls: 27|xls:443, csv:80|xls:210, csv:48|xls:78, csv:31|xls:144, csv:50|||||||||
+|**FY 2021 Totals**|xls: 28, csv:0|xls:443, csv:144|xls:210, csv:85|xls:78, csv:46|xls:62, csv:50|||||||||
 |Sep 2021|xls:5|csv:14|csv:7|csv:4|xls:27, csv:10|||||||||
 |Aug 2021|xls:4|csv:6|csv:2|csv:7|xls:14, csv:9|||||||||
 |Jul 2021|xls:5|csv:9|csv:4|csv:5|xls:7, csv:9|||||||||
