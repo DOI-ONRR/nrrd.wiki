@@ -107,6 +107,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| **FY 2021 Totals**|**526**|**gomesa (12), 3 (12), native american (7), glossary (6)**|  | 
 | September 2021|42|mullens media lock (3), 3 (2),  glossary (2), gomesa (2)|
 | August 2021|37|3 (10), calvin jackson (2)|
 | July 2021|20|all one-offs| 
