@@ -47,7 +47,7 @@ If you’re using lists, use either a numbered or bulleted list.  This helps scr
 
 If color is the only means of identifying information, like in text linking to an external site, some people with color blindness or visual impairments may not be able to see the link.  Underline links as well as indicating the link with color.  
 
-For example, this first link to the NRRD Homepage is not as accessible as the second link to the ONRR homepage. The first uses color and no underlining, and the second uses both color and underlining. 
+For example, text that is <span style="color:blue">blue in color</span> is less accessible than text that is <span style="color:blue"><u>both blue and underlined</u></span>both blue and underlined.
 
 
  
