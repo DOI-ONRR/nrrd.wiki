@@ -1,6 +1,3 @@
-# How to Write a 508 Compliant Email
-
-
 So, you’re looking to ensure the emails you are writing are as accessible as possible to all people.  Fantastic! 
 
 This guide is intended to support the Department of the Interior’s efforts (and your efforts!)  towards digital inclusion and accessibility. 
