@@ -69,7 +69,7 @@ When using headers, follow a logical top to bottom order to organize information
 
 When using tables, keep in mind how screen readers will read them.   Keep formatting simple when sending emails, use one header per table.  To add alt text to a table, select the full table, right click and select Table Properties.  On Table Properties, navigate to the right, click “Alt Text,” and select your alt text. 
 
-![Like right clicking an image, right clicking a table brings up a menu that allows you to select "Table Properties"](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties.png) ![Table properties has five tabs, with "Alt Text" on the far right](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
+![Like right clicking an image, right clicking a table brings up a menu that allows you to select "Table Properties"](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties.png)       ![Table properties has five tabs, with "Alt Text" on the far right](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
 
 
 <br>
