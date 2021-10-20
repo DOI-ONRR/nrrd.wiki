@@ -47,9 +47,9 @@ When using headers, follow a logical top to bottom order to organize information
 
 When using tables, keep in mind how screen readers will read them.   Keep formatting simple when sending emails, use one header per table.  To add alt text to a table, select the full table, right click and select Table Properties.  On Table Properties, navigate to the right, click “Alt Text,” and select your alt text. 
 
-INSERT PIC 2
+![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties.png)
 
-INSERT PIC 3
+![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
 
 
 
@@ -68,7 +68,7 @@ But in general, just use black text for email.
 
 Finally, before sending your email, use Outlook’s Check Accessibility feature.  Navigate to the Review tab on the top of the page, and select Check Accessibility from there.  
 
-INSERT PIC 4
+![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Outlook_Accessibility_Checker.png)
 
 Check Accessibility will check for accessibility options and provide a list of fixes called Recommended Actions.  These actions provide easy fixes to accessibility issues.  You can also have the Outlook Accessibility Checker run while you work in Outlook by selecting File -> Options -> Ease of Access -> Keep accessibility checker running while I work. 
 
