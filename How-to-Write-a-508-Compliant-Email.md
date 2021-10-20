@@ -6,7 +6,6 @@ It  covers the basics for sending accessible emails: alternative text, accessibl
 
 
 <br>
-<br>
 
 **1. Add alternative text for all visuals**
 
@@ -21,6 +20,8 @@ When writing alt text, answer the question: How would you describe this object a
 ![once you have right clicked an image, a menu appears with "Edit Alt Text" as an option](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png)
 
 
+<br>
+
 
 
 **2. Utilize meaningful words in link text**
@@ -29,12 +30,16 @@ When writing text for a link, provide meaningful words to communicate informatio
 
 
 
+<br>
+
 
 **3. Use accessible list formats**
 
 If you’re using lists, use either a numbered or bulleted list.  This helps screen readers to read the list. 
 
 
+
+<br>
 
  
 
@@ -46,6 +51,8 @@ For example, this first link to the NRRD Homepage is not as accessible as the se
 
 
  
+<br>
+
 
 **5. Use an accessible font setting** 
 
@@ -53,6 +60,8 @@ Section 508 does not contain specific guidance on font settings.  To make your e
 
 When using headers, follow a logical top to bottom order to organize information.  Start with an H1, then use an d H2, and finally an H3.  This helps individuals with impaired vision differentiate between sections and makes it easier for screen readers to read your email. 
 
+
+<br>
 
 
 
@@ -64,6 +73,8 @@ When using tables, keep in mind how screen readers will read them.   Keep format
 
 ![Table properties has five tabs, with "Alt Text" on the far right](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
 
+
+<br>
 
 
 
@@ -78,6 +89,8 @@ https://contrastchecker.com/
 But in general, just use black text for email. 
 
 
+
+<br>
 
 
 **8. Use the Outlook Accessibility Checker**
