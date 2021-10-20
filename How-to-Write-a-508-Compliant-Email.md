@@ -8,7 +8,7 @@ This guide is intended to support the Department of the Interior’s efforts (an
 It  covers the basics for sending accessible emails: alternative text, accessible links, accessible list formats, fonts, tables, and Outlook’s accessibility checking function. 
 
 
-**1. Add alternative text for all visuals **
+**1. Add alternative text for all visuals**
 
 If you are adding visuals, like images, charts, or graphics, to your email, assign descriptive alt text (also called alternative text) to the visual.  This text serves as an alternative to images and helps screen readers convey what is contained in the visual. 
 
@@ -20,12 +20,12 @@ When writing alt text, answer the question: How would you describe this object a
 
 INSERT PIC 1
 
-**2. Utilize meaningful words in link text **
+**2. Utilize meaningful words in link text**
 
 When writing text for a link, provide meaningful words to communicate information about the linked page.  An individual using a screen reader has a better experience reading several different descriptive link texts than they do reading “Click here” several times on the same page.  
 
 
-**3. Use accessible list formats **
+**3. Use accessible list formats**
 
 If you’re using lists, use either a numbered or bulleted list.  This helps screen readers to read the list. 
 
@@ -46,7 +46,7 @@ Section 508 does not contain specific guidance on font settings.  To make your e
 When using headers, follow a logical top to bottom order to organize information.  Start with an H1, then use an d H2, and finally an H3.  This helps individuals with impaired vision differentiate between sections and makes it easier for screen readers to read your email. 
 
 
-**6. Use an accessible table format **
+**6. Use an accessible table format**
 
 When using tables, keep in mind how screen readers will read them.   Keep formatting simple when sending emails, use one header per table.  To add alt text to a table, select the full table, right click and select Table Properties.  On Table Properties, navigate to the right, click “Alt Text,” and select your alt text. 
 
@@ -56,7 +56,7 @@ INSERT PIC 3
 
 
 
-**7. Check text for contrast  **
+**7. Check text for contrast**
 
 If you are using multiple font colors, check them for contrast with each other and with the background. 
 
@@ -67,7 +67,7 @@ https://contrastchecker.com/
 But in general, just use black text for email. 
 
 
-**8. Use the Outlook Accessibility Checker **
+**8. Use the Outlook Accessibility Checker**
 
 Finally, before sending your email, use Outlook’s Check Accessibility feature.  Navigate to the Review tab on the top of the page, and select Check Accessibility from there.  
 
