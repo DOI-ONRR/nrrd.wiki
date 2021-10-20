@@ -45,12 +45,9 @@ If you’re using lists, use either a numbered or bulleted list.  This helps scr
 
 **4. Ensure color is not the only option to identify information** 
 
-If color is the only means of identifying information, like in text linking to an external site, some people with color blindness or visual impairments may not be able to see the link.  Underline links as well as indicating the link with color.  
-
-For example, text that is `<span style="color:blue">blue in color</span>` is less accessible than text that is `<span style="color:blue"><u>both blue and underlined</u></span>`.
+If color is the only means of identifying information, like in text linking to an external site, some people with color blindness or visual impairments may not be able to see the link. Text that is blue in color is less accessible than text that is both blue and underlined.  In your email, underline links as well as indicating the link with color. 
 
 
- ``
 <br>
 
 
