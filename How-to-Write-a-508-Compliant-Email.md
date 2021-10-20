@@ -72,7 +72,7 @@ INSERT PIC 4
 
 Check Accessibility will check for accessibility options and provide a list of fixes called Recommended Actions.  These actions provide easy fixes to accessibility issues.  You can also have the Outlook Accessibility Checker run while you work in Outlook by selecting File -> Options -> Ease of Access -> Keep accessibility checker running while I work. 
 
-INSERT PIC 5
+![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Ease_of_Access.png)
 
 
 
