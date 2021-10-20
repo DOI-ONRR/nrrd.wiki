@@ -24,6 +24,7 @@
 * [Content style guide](Content-style-guide)
 * [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
 * [Content audits: a (sort-of) guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide)
+* [How to Write a 508 Compliant Email](How-to-Write-a-508-Compliant-Email)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
