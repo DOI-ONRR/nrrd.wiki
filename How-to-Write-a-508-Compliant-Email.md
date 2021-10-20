@@ -9,20 +9,13 @@ It  covers the basics for sending accessible emails: alternative text, accessibl
 
 If you are adding visuals, like images, charts, or graphics, to your email, assign descriptive alt text (also called alternative text) to the visual.  This text serves as an alternative to images and helps screen readers convey what is contained in the visual. 
 
-| ![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png) | To add alt text to a visual on an Outlook document, right click the image and select “Edit Alt Text”. 
-
-This works for images, SmartArt graphics, and charts. 
-
-When writing alt text, answer the question: How would you describe this object and its context to someone who is blind?  |
-
-
 To add alt text to a visual on an Outlook document, right click the image and select “Edit Alt Text”. 
 
 This works for images, SmartArt graphics, and charts. 
 
 When writing alt text, answer the question: How would you describe this object and its context to someone who is blind? 
 
-![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png)
+![once you have right clicked an image, a menu appears with "Edit Alt Text" as an option](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png)
 
 **2. Utilize meaningful words in link text**
 
@@ -54,9 +47,9 @@ When using headers, follow a logical top to bottom order to organize information
 
 When using tables, keep in mind how screen readers will read them.   Keep formatting simple when sending emails, use one header per table.  To add alt text to a table, select the full table, right click and select Table Properties.  On Table Properties, navigate to the right, click “Alt Text,” and select your alt text. 
 
-![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties.png)
+![Like right clicking an image, right clicking a table brings up a menu that allows you to select "Table Properties"](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties.png)
 
-![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
+![Table properties has five tabs, with "Alt Text" on the far right](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Table_Properties_Tab.png)
 
 
 
@@ -75,11 +68,11 @@ But in general, just use black text for email.
 
 Finally, before sending your email, use Outlook’s Check Accessibility feature.  Navigate to the Review tab on the top of the page, and select Check Accessibility from there.  
 
-![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Outlook_Accessibility_Checker.png)
+!["Check Accessibility" is on the far right of the Review tab](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Outlook_Accessibility_Checker.png)
 
 Check Accessibility will check for accessibility options and provide a list of fixes called Recommended Actions.  These actions provide easy fixes to accessibility issues.  You can also have the Outlook Accessibility Checker run while you work in Outlook by selecting File -> Options -> Ease of Access -> Keep accessibility checker running while I work. 
 
-![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Ease_of_Access.png)
+![Ease of access allows Outlook to run the accessibility checker while you work](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Ease_of_Access.png)
 
 
 
