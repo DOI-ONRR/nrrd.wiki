@@ -9,6 +9,13 @@ It  covers the basics for sending accessible emails: alternative text, accessibl
 
 If you are adding visuals, like images, charts, or graphics, to your email, assign descriptive alt text (also called alternative text) to the visual.  This text serves as an alternative to images and helps screen readers convey what is contained in the visual. 
 
+| ![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png) | To add alt text to a visual on an Outlook document, right click the image and select “Edit Alt Text”. 
+
+This works for images, SmartArt graphics, and charts. 
+
+When writing alt text, answer the question: How would you describe this object and its context to someone who is blind?  |
+
+
 To add alt text to a visual on an Outlook document, right click the image and select “Edit Alt Text”. 
 
 This works for images, SmartArt graphics, and charts. 
