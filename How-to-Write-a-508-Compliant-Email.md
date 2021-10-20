@@ -5,7 +5,8 @@ This guide is intended to support the Department of the Interior’s efforts (an
 It  covers the basics for sending accessible emails: alternative text, accessible links, accessible list formats, fonts, tables, and Outlook’s accessibility checking function. 
 
 
-
+<br>
+<br>
 
 **1. Add alternative text for all visuals**
 
