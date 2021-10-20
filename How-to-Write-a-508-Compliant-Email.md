@@ -15,7 +15,7 @@ This works for images, SmartArt graphics, and charts.
 
 When writing alt text, answer the question: How would you describe this object and its context to someone who is blind? 
 
-!(https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png)
+![](https://github.com/ONRR/nrrd/blob/dev/src/images/508Email/Edit_Alt_Text.png)
 
 **2. Utilize meaningful words in link text**
 
