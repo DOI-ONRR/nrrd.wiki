@@ -15,7 +15,7 @@ This works for images, SmartArt graphics, and charts.
 
 When writing alt text, answer the question: How would you describe this object and its context to someone who is blind? 
 
-![Once an image is right clicked, a menu appears that allows the user to select and edit alt text for the image](https://github.com/nrrd/src/images/508Email/edit_alt_text.png)
+!(https://github.com/nrrd/src/images/508Email/edit_alt_text.png)
 
 **2. Utilize meaningful words in link text**
 
