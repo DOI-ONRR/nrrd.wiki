@@ -55,7 +55,7 @@ If color is the only means of identifying information, like in text linking to a
 
 Section 508 does not contain specific guidance on font settings.  To make your email as accessible as possible, use a font that is clearly defined and easy to read.  Familiar fonts like Arial and Calibri help reduce reading load.  Avoid using all capital letters or italics for more than 10% of a paragraph if it can be avoided. 
 
-When using headers, follow a logical top to bottom order to organize information.  Start with an H1, then use an d H2, and finally an H3.  This helps individuals with impaired vision differentiate between sections and makes it easier for screen readers to read your email. 
+When using headers, follow a logical top to bottom order to organize information.  Start with an H1, then use and H2, and finally an H3.  This helps individuals with impaired vision differentiate between sections and makes it easier for screen readers to read your email. 
 
 
 <br>
