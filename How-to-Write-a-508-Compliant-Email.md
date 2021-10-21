@@ -77,9 +77,7 @@ When using tables, keep in mind how screen readers will read them.   Keep format
 
 If you are using multiple font colors, check them for contrast with each other and with the background. 
 
-You can drag a screenshot into this tool: 
-
-https://contrastchecker.com/ 
+You can drag a screenshot into https://contrastchecker.com/ to check contrast.
 
 But in general, just use black text for email. 
 
