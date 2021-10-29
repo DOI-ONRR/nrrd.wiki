@@ -142,6 +142,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Balance the user benefit of using multiple glossary terms with the overall readability of the text. In other words, multiple glossary terms in a paragraph may make that paragraph more difficult to read, as the pattern adds an underline and icon for each instance.
 - For most terms with associated acronyms or abbreviations, include the full term *and* abbreviation in the term listing (e.g. `Multi-Stakeholder Group (MSG)`).
 - In general, we don't define agency names, but for acronyms commonly used to refer to agencies that may be unfamiliar to users, we do define the acronym. In those cases, use the acronym as the full term listing (e.g. `OSMRE`) but spell out the full agency title within the term definition.
+- For capitalization, glossary items are presented in title case. Glossary definitions are presented in sentence case.
 
 ### Links
 
