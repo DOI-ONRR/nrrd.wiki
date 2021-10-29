@@ -125,9 +125,11 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
   - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
+- Glossary and dictionary items are presented in title case, their definitions are presented in sentence case.
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _federal_, _state_, _county_, or _borough_ unless part of a full proper name.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
+
 
 ### Footnotes
 
