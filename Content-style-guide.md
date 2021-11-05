@@ -124,6 +124,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
   - Generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html) for its [title case guidance](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/CapitalizationTitles/faq0007.html)
   - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
+- Use title case for page titles and h1s.
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Glossary and dictionary items are presented in title case, their definitions are presented in sentence case.
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
