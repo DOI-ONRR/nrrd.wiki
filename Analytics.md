@@ -261,6 +261,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| October 2021|76.04% | 1.09% | 22.87% |  |
 | **FY 2021 Totals**| **68.66%** | **1.84%** | **29.50%** |  |
 | September 2021| 69.59% | 1.32% | 29.09% |  |
 | August 2021| 78.14% | .99% | 20.87% |  |
