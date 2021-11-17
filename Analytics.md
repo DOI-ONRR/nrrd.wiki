@@ -377,6 +377,9 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 
 
+# No longer tracking
+We are no longer updating the following metrics because we are short staffed.
+
 ## Disbursements
 
 **Month**|**Fiscal Year**|**Monthly**|
@@ -516,8 +519,6 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Nov 2018|31|19||
 |Oct 2018|56|31||
 
-# No longer tracking
-We are no longer updating the following metrics because we are short staffed.
 
 ## Behavior
 This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
