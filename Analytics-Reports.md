@@ -44,6 +44,6 @@ Data is in the [NRRD Portal 2 report](https://analytics.google.com/analytics/web
 
 
 ## Downloads
-This one's not in a report.  Add the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ). Then use the left nav to go to Behavior > Events > Overview > Event Category: Download - In the top of the display table, click on Event Label. Add the counts for the files to the appropriate markdown tables.
+This one's not in a report.  Add the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ). Then use the left nav to go to Behavior > Events > Top Events > Event Category - use the value from "Query data download link" for Query Downloads and use the value from "Downloads" for "Downloads from Downloads Page" Add the counts for the files to the appropriate markdown tables.
 
 
