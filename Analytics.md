@@ -332,14 +332,14 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| November 2021 |**Chrome (50.31%)**<br>bitdiscovery(9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
-| October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery(5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
-| October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery(5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
+| November 2021 |**Chrome (50.31%)**<br>bitdiscovery (9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
+| October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
+| October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
 | **FY 2021 Totals** |**Chrome (46.03%)** <br> Safari (6.66%) <br>  Edge (5.86%) <br>bitdiscover (3.34) <br>Firefox (2.81%)<br> Internet Explorer (2.21%)  |**Safari (16.45%)**<br> **Chrome (11.71%)**| |  
-| September 2021 |**Chrome (47.16%)**<br>Edge (6.71%)<br>Safari (6.40%) <br>bitdiscovery(3.43%)<br>Firefox (2.76%) <br>Internet Explorer (1.43%)|**Safari (16.01%)**<br> **Chrome (11.34%)** <br>Safari (in-app) (1.10%)<br>| |  |
-| August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%) <br>bitdiscovery(2.84%)<br>Firefox (1.98%) <br>Internet Explorer (1.49%)|**Safari (11.45%)**<br> Chrome (9.41%) <br>| |  |
-| July 2021 |**Chrome (37.25%)**<br>bitdiscovery(9.79%)<br>Edge (6.98%) <br>Safari (5.45%)<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
-| June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
+| September 2021 |**Chrome (47.16%)**<br>Edge (6.71%)<br>Safari (6.40%) <br>bitdiscovery (3.43%)<br>Firefox (2.76%) <br>Internet Explorer (1.43%)|**Safari (16.01%)**<br> **Chrome (11.34%)** <br>Safari (in-app) (1.10%)<br>| |  |
+| August 2021 |**Chrome (60.37%)**<br>Edge (4.92%)<br>Safari (4.09%) <br>bitdiscovery (2.84%)<br>Firefox (1.98%) <br>Internet Explorer (1.49%)|**Safari (11.45%)**<br> Chrome (9.41%) <br>| |  |
+| July 2021 |**Chrome (37.25%)**<br>bitdiscovery (9.79%)<br>Edge (6.98%) <br>Safari (5.45%)<br>Firefox (2.86%)<br>Internet Explorer (2.22%)|**Safari (16.36%)**<br> **Chrome (13.88%)** <br> UC Browser (1.28%)| |  |
+| June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery (7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
 | June 2021 |**Chrome (41.22%)** <br>Edge (7.60%)<br>bitdiscovery(7.60%)<br> Safari (5.26%) <br>Firefox (3.34%)<br>Internet Explorer (2.47%)|**Safari (14.94%)**<br> **Chrome (13.15%)**| |  |
 | May 2021 |**Chrome (47.61%)** <br>Edge (6.23%)<br> Safari (6.10%) <br>bitdiscovery(3.99%)<br>Firefox (2.53%)<br>Internet Explorer (2.45%)|**Safari (15.15%)**<br> **Chrome (11.37%)**| |  |
 | April 2021 |**Chrome (46.55%)** <br>Edge (7.68%)<br> Safari (7.56%) <br>bitdiscovery(3.17%)<br>Firefox (2.87%)<br>Internet Explorer (2.27%)|**Safari (14.15%)**<br> **Chrome (11.22%)**| |  |
