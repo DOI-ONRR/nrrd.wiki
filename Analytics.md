@@ -268,6 +268,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| November 2021|77.11% | 1.39% | 21.49% |  |
 | October 2021|76.04% | 1.09% | 22.87% |  |
 | **FY 2021 Totals**| **68.66%** | **1.84%** | **29.50%** |  |
 | September 2021| 69.59% | 1.32% | 29.09% |  |
@@ -331,6 +332,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| November 2021 |**Chrome (50.31%)**<br>bitdiscovery(9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
+| October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery(5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
 | October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery(5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
 | **FY 2021 Totals** |**Chrome (46.03%)** <br> Safari (6.66%) <br>  Edge (5.86%) <br>bitdiscover (3.34) <br>Firefox (2.81%)<br> Internet Explorer (2.21%)  |**Safari (16.45%)**<br> **Chrome (11.71%)**| |  
 | September 2021 |**Chrome (47.16%)**<br>Edge (6.71%)<br>Safari (6.40%) <br>bitdiscovery(3.43%)<br>Firefox (2.76%) <br>Internet Explorer (1.43%)|**Safari (16.01%)**<br> **Chrome (11.34%)** <br>Safari (in-app) (1.10%)<br>| |  |
@@ -382,12 +385,13 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Nov 2021|462|316|
 |Oct 2021|309|230|
 
 
 
 # No longer tracking
-We are no longer updating the following metrics because we are short staffed.
+We are no longer updating the following metrics.
 
 ## Downloads by file
 ### Disbursements
