@@ -52,7 +52,7 @@
 
 #### Data - Checklists and Templates
 * [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Checklists-for-Reviewing-Data)
-* [PowerBI Templates]()
+* [PowerBI Templates](https://github.com/ONRR/nrrd/wiki/PowerBI-Templates)
 
 #### Archive
 * [Data catalog](Data-Catalog)
