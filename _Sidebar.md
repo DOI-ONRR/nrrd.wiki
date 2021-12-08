@@ -46,10 +46,13 @@
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
-#### Data
+#### Data - Overview and Uploads
 * [Data overview](Data-Overview)
 * [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
+
+#### Data - Checklists and Templates
 * [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#updating-data-files)
+* [PowerBI Templates](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#PowerBI-Templates)
 
 #### Archive
 * [Data catalog](Data-Catalog)
