@@ -51,8 +51,8 @@
 * [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
 
 #### Data - Checklists and Templates
-* [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#updating-data-files)
-* [PowerBI Templates](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#PowerBI-Templates)
+* [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Checklists-for-Reviewing-Data)
+* [PowerBI Templates]()
 
 #### Archive
 * [Data catalog](Data-Catalog)
