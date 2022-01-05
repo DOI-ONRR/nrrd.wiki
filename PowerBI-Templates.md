@@ -10,5 +10,5 @@ You should see the following:
 
 
 ## 3. Navigating Power BI
-Before we jump into data validation, let's get acquainted with the basics of Power BI. You can use the following [tutorial](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything.
+Before we jump into data validation, let's get acquainted with the basics of Power BI. You can use the following [tutorial](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything. The **Connect to Data** section will be especially useful.
 
