@@ -113,6 +113,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| December 2021|180|3 (5), gross domestic product (gdp) (2), lwcf (2)|
 | November 2021|58|3 (5), forms (2), gomesa (2), projection (2), xc2" (2)|
 | October 2021|50|3 (5), sale year (2)|
 | **FY 2021 Totals**|**526**|**gomesa (12), 3 (12), native american (7), glossary (6)**|  | 
