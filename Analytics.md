@@ -172,6 +172,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,176 (33.37%) <br> 1,446 (22.18%) <br> 233 (3.57%) | |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,883 (36.67%) <br> 1,586 (20.17%) <br> 337 (4.29%) | |
 | October 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-revenue-works/ownership/) | 2,906 (42.75%) <br> 1,076 (15.83%) <br> 260 (3.82%) | |
 | **FY 2021 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 23,218 (34.11%) <br> 12,973 (19.06%) <br> 3,200 (4.70%) | |
