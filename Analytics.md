@@ -273,6 +273,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| December 2021|78.90% | 0.91% | 20.20% |  |
 | November 2021|77.11% | 1.39% | 21.49% |  |
 | October 2021|76.04% | 1.09% | 22.87% |  |
 | **FY 2021 Totals**| **68.66%** | **1.84%** | **29.50%** |  |
@@ -337,6 +338,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| December 2021 |**Chrome (54.17%)**<br>bitdiscovery (18.25%) <br>Safari (5.41%)<br>Edge (5.04%) <br>Firefox (2.62%) |**Safari (10.97%)**<br> Chrome (9.11%) <br>| |  |
 | November 2021 |**Chrome (50.31%)**<br>bitdiscovery (9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
 | October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
 | October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
