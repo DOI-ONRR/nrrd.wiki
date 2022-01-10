@@ -209,6 +209,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,357<br>471<br>437| Direct<br>Direct<br>Direct| |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|2,086<br>447<br>243| Direct<br>Direct<br>Direct| |
 | October 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)|1,770<br>545<br>288| Direct<br>Google<br>Direct| |
 | **FY 2021 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)| 15,169<br>3,206<br>3,111| Direct<br>Google<br>onrr.gov| |
