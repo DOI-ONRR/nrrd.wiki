@@ -173,7 +173,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
-| December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,176 (33.37%) <br> 1,446 (22.18%) <br> 233 (3.57%) | |
+| December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,176 (33.37%) <br> 1,446 (22.18%) <br> 461 (7.07%) | |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,883 (36.67%) <br> 1,586 (20.17%) <br> 337 (4.29%) | |
 | October 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-revenue-works/ownership/) | 2,906 (42.75%) <br> 1,076 (15.83%) <br> 260 (3.82%) | |
 | **FY 2021 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Explore Data](revenuedata.doi.gov/explore/) | 23,218 (34.11%) <br> 12,973 (19.06%) <br> 3,200 (4.70%) | |
@@ -338,7 +338,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| December 2021 |**Chrome (54.17%)**<br>**bitdiscovery (18.25%)** <br>Safari (5.41%)<br>Edge (5.04%) <br>Firefox (2.62%) |**Safari (10.97%)**<br> Chrome (9.11%) <br>| |  |
+| December 2021 |**Chrome (44.71%)**<br>**bitdiscovery (18.25%)** <br>Safari (5.41%)<br>Edge (5.04%) <br>Firefox (2.62%) |**Safari (10.97%)**<br> Chrome (9.11%) <br>| |  |
 | November 2021 |**Chrome (50.31%)**<br>bitdiscovery (9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
 | October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
 | October 2021 |**Chrome (52.93%)**<br>Safari (6.84%)<br>Edge (5.75%) <br>bitdiscovery (5.60%)<br>Firefox (2.11%) <br>Internet Explorer (1.12%)|**Safari (12.73%)**<br> Chrome (9.96%) <br>| |  |
