@@ -69,3 +69,5 @@ You can see what CSV columns you are using by click on the tables. For example, 
 <img src="https://github.com/ONRR/research/blob/ac9734edda3b133136d484fa30567f0d5b4e11b4/assets/img/PowerBI_wiki/Data_validation_template_TableDataSource.png" alt="Table and Field Data Source"/>
 </p>
 
+### 4.3. Viewing and Changing the Data Source
+To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**
