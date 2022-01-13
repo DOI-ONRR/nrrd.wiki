@@ -20,7 +20,16 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 ## 4. Navigating the data validation template
 ### 4.1. Filters
 Filters are found on both the left- and right-hand side 
-* The filters on the left hand side are connected to the downloaded Monthly Revenue (.CSV file)
-* Filters on the right hand side are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the September 2021 (red box in the photo below)
+* The filters on the left hand side (Web Downloaded Data) are connected to the downloaded Monthly Revenue (.CSV file)
+* Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the September 2021 (red box in the photo below)
 
 ![](https://github.com/ONRR/research/blob/7edc11d0c6e3bdc67941fd8ce1f3a005253b63f6/assets/img/PowerBI_wiki/Data_validation_template_RawData.png)
+
+* To compare and validate two datasets, you will need to make sure the dates from **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 9/1/2021 and 9/30/2021 (as in the photo below).
+
+![](https://github.com/ONRR/research/blob/c60d7dd05f69ab692c7db4380b54109b4fc1c768/assets/img/PowerBI_wiki/Webdownloded%20Data%20September.png)
+### 4.2. Tables
+
+### 4.3. Viewing and updating data source
+
+
