@@ -19,7 +19,7 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 
 ## 4. Navigating the data validation template
 ### 4.1. Filters
-* Filters are found on both the left- and right-hand side. The filters on the left hand side are connected to the downloaded Monthly Revenue (.CSV file)
+Filters are found on both the left- and right-hand side 
+* The filters on the left hand side are connected to the downloaded Monthly Revenue (.CSV file)
 * 
-
 
