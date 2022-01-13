@@ -11,8 +11,8 @@ If you need a quick and easy tutorial for installing and running Power BI, you c
 Once you have Power BI desktop downloaded, you can get better acquainted with the basics of Power BI, you can use the general [**tutorial**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything. The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
 
 ## 3. Open a .pbix File 
-You can start viewing any .pbix file by double clicking on the file that you saved within your computer. 
+You can start viewing any .pbix file by double clicking on the file that you saved within your computer. For a data validation template, you should see the following once it opens:
 
-You should see the following:
+![](https://github.com/ONRR/research/blob/d8ce835dcd19a4e6197104a49ceae03c7e015bac/assets/img/PowerBI_wiki/Data_validation_template.png)
 
 
