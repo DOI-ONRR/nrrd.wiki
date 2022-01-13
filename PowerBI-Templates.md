@@ -13,8 +13,11 @@ Once you have Power BI desktop downloaded, you can get better acquainted with th
 The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
 
 ## 3. Open a .pbix File 
-You can start viewing any .pbix file by double clicking on the file that you saved within your computer. For a data validation template, you should see the following once it opens:
+Once you are comfortable with Power BI basics, you can start viewing any .pbix file by double clicking on the file that you saved within your computer. For a data validation template, you should see the following once it opens:
 
 ![](https://github.com/ONRR/research/blob/d8ce835dcd19a4e6197104a49ceae03c7e015bac/assets/img/PowerBI_wiki/Data_validation_template.png)
+
+## 4. Navigating the data validation template
+
 
 
