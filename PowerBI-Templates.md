@@ -22,5 +22,4 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 Filters are found on both the left- and right-hand side 
 * The filters on the left hand side are connected to the downloaded Monthly Revenue (.CSV file)
 * Filters on the right hand side are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the September 2021 (photo below)
-https://github.com/ONRR/research/blob/14361631dc2d17a3999ce2dd521764451911830c/assets/img/PowerBI_wiki/Data_validation_template_RawData.png
-
+![](https://github.com/ONRR/research/blob/14361631dc2d17a3999ce2dd521764451911830c/assets/img/PowerBI_wiki/Data_validation_template_RawData.png)
