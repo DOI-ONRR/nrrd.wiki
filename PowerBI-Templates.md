@@ -32,7 +32,9 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
   <img src="https://github.com/ONRR/research/blob/6a13d48369745ef961e6239925a3b704e7f6980e/assets/img/PowerBI_wiki/Pages%20of%20the%20Template_New%20Page.png" alt="Add Page"/>
 
 
-### 4.1. Filters
+### 4.1. Tables and Filters
+There are two tables within this report example. These will be used to validate raw data (Top Table) with downloaded data (Bottom Table).
+
 Filters are found on both the left- and right-hand side 
 * The filters on the left hand side (Web Downloaded Data) are connected to the downloaded Monthly Revenue (.CSV file)
 * Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the September 2021 (red box in the photo below)
@@ -47,7 +49,7 @@ Filters are found on both the left- and right-hand side
 </p>
 
 ### 4.2. Tables
-There are two tables within the report 
+
 ### 4.3. Viewing and updating data source
 
 
