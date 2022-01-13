@@ -83,3 +83,6 @@ You can change your data source by clicking on the file that you want to change,
 
 <img src="https://github.com/ONRR/research/blob/4f764abcc7301276d835bf818a8272c99f39435a/assets/img/PowerBI_wiki/Data_validation_template_ApplyChanges.png" alt="Apply Changes"/>
 </p>
+
+## 5. Data Validation
+Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist and compare datasets.
