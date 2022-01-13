@@ -1,7 +1,7 @@
 # Instructions for using the PowerBI Templates to check data
 
 ## 1. Access the tools you need to open .pbix files
-To open any .pbix file to cross check data validation, download [**Microsoft Power BI Desktop**](https://www.microsoft.com/en-us/download/details.aspx?id=58494) and download the appropriate version for your computer. Most likely, you will need to download the PBIDesktopSetup for x64 platform (photo below).
+To open any .pbix file to cross check data validation, download [**Microsoft Power BI Desktop**](https://www.microsoft.com/en-us/download/details.aspx?id=58494) and download the appropriate version for your computer. For Windows PC users, you will most likely need to download the PBIDesktopSetup for x64 platform (photo below). Note that Power BI does not run on Mac devices.
 
 ![](https://github.com/ONRR/research/blob/c9e08522c3af0aff65733007f5682c8b1e60df82/assets/img/PowerBI_wiki/PBIDesktopSetup_DownExample.png)
 
