@@ -25,11 +25,13 @@ Filters are found on both the left- and right-hand side
 
 ![](https://github.com/ONRR/research/blob/7edc11d0c6e3bdc67941fd8ce1f3a005253b63f6/assets/img/PowerBI_wiki/Data_validation_template_RawData.png)
 
+
 * To compare and validate two datasets, you will need to make sure the dates from **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 9/1/2021 and 9/30/2021 (as in the photo below).
 
 <p align="center">
   <img src="https://github.com/ONRR/research/blob/c60d7dd05f69ab692c7db4380b54109b4fc1c768/assets/img/PowerBI_wiki/Webdownloded%20Data%20September.png" alt="Example of Date Setting"/>
 </p>
+
 ### 4.2. Tables
 
 ### 4.3. Viewing and updating data source
