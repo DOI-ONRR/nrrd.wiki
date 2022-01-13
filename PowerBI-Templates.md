@@ -8,7 +8,9 @@ To open any .pbix file to cross check data validation, download [**Microsoft Pow
 If you need a quick and easy tutorial for installing and running Power BI, you can follow the following: [**Install and Run Power BI Desktop**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#install-and-run-power-bi-desktop).
 
 ## 2. Navigating Power BI
-Once you have Power BI desktop downloaded, you can get better acquainted with the basics of Power BI, you can use the general [**tutorial**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything. The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
+Once you have Power BI desktop downloaded, you can get better acquainted with the basics of Power BI by using the general [**tutorial**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything.
+
+The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
 
 ## 3. Open a .pbix File 
 You can start viewing any .pbix file by double clicking on the file that you saved within your computer. For a data validation template, you should see the following once it opens:
