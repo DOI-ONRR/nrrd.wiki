@@ -19,13 +19,16 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 
 ![](https://github.com/ONRR/research/blob/c070f5c2b54ac6eff41c37e0f07f40c1b1d6c749/assets/img/PowerBI_wiki/Data_validation_template.png)
 
-This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
+## 4. Navigating the data validation template
+### 4.1 Pages
+* This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
 
 <p align="center">
   <img src="https://github.com/ONRR/research/blob/0f81849842f393371c1bdde60fe377ddab59c9dd/assets/img/PowerBI_wiki/Pages%20of%20the%20Template.png
 " alt="Pages Example"/>
 
-## 4. Navigating the data validation template
+* You can add new pages to your report by selecting "New Page" or the plus sign
+
 ### 4.1. Filters
 Filters are found on both the left- and right-hand side 
 * The filters on the left hand side (Web Downloaded Data) are connected to the downloaded Monthly Revenue (.CSV file)
