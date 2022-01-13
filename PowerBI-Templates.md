@@ -24,10 +24,13 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 * This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
 
 <p align="center">
-  <img src="https://github.com/ONRR/research/blob/0f81849842f393371c1bdde60fe377ddab59c9dd/assets/img/PowerBI_wiki/Pages%20of%20the%20Template.png
-" alt="Pages Example"/>
+  <img src="https://github.com/ONRR/research/blob/0f81849842f393371c1bdde60fe377ddab59c9dd/assets/img/PowerBI_wiki/Pages%20of%20the%20Template.png" alt="Pages Example"/>
 
 * You can add new pages to your report by selecting "New Page" or the plus sign
+
+<p align="center">
+  <img src="https://github.com/ONRR/research/blob/a80d87672ddc286d06c57b3ff7b72f462872945b/assets/img/PowerBI_wiki/Pages%20of%20the%20Template_New%20Page.png" alt="Add Page"/>
+
 
 ### 4.1. Filters
 Filters are found on both the left- and right-hand side 
