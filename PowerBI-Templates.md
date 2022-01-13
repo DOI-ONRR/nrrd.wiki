@@ -78,6 +78,8 @@ To change the source of **Downloaded** and **Raw Data**, you go to **File > Opti
 <p>
 </p>
 The order does not correspond to the order that you see in the Fields pane. For the example report:
+<p>
+</p>
 * Monthly_revenue (1).csv corresponds to the downloaded data file
 * September 2021 Revenue for Portal_CSV DO NOT EDIT.csv corresponds to the raw data file
 
