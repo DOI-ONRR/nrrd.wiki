@@ -79,4 +79,7 @@ The order does not correspond to the order that you see in the Fields pane. For 
 * Monthly_revenue (1).csv corresponds to the downloaded data file
 * September 2021 Revenue for Portal_CSV DO NOT EDIT.csv corresponds to the raw data file
 
-You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. You can choose the file from your computer as needed.
+You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
+
+<img src="https://github.com/ONRR/research/blob/4f764abcc7301276d835bf818a8272c99f39435a/assets/img/PowerBI_wiki/Data_validation_template_ApplyChanges.png" alt="Apply Changes"/>
+</p>
