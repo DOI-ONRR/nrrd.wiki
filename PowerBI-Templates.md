@@ -33,7 +33,7 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 
 
 ### 4.1. Tables and Filters
-There are two tables within this report example. These will be used to validate raw data (Top Table) with downloaded data (Bottom Table).
+There are two tables within this report example. Using filters, you will be able to validate raw data (Top Table) with downloaded data (Bottom Table).
 
 Filters are found on both the left- and right-hand side 
 * The filters on the left hand side (Web Downloaded Data) are connected to the downloaded Monthly Revenue (.CSV file)
@@ -48,8 +48,10 @@ Filters are found on both the left- and right-hand side
   <img src="https://github.com/ONRR/research/blob/c60d7dd05f69ab692c7db4380b54109b4fc1c768/assets/img/PowerBI_wiki/Webdownloded%20Data%20September.png" alt="Example of Date Setting"/>
 </p>
 
-### 4.2. Tables
+### 4.2. Fields
+The **Fields** are found on the right of the page
 
-### 4.3. Viewing and updating data source
-
+<p align="center">
+  <img src="https://github.com/ONRR/research/blob/084122494910fe303740f39783842e7b9a60aebf/assets/img/PowerBI_wiki/Data_validation_template_Fields.png" alt="Fields"/>
+</p>
 
