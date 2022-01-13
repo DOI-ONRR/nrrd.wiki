@@ -29,7 +29,7 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 * You can add new pages to your report by selecting "New Page" or the plus sign
 
 <p align="center">
-  <img src="https://github.com/ONRR/research/blob/a80d87672ddc286d06c57b3ff7b72f462872945b/assets/img/PowerBI_wiki/Pages%20of%20the%20Template_New%20Page.png" alt="Add Page" width="600" height="200"/>
+  <img src="https://github.com/ONRR/research/blob/6a13d48369745ef961e6239925a3b704e7f6980e/assets/img/PowerBI_wiki/Pages%20of%20the%20Template_New%20Page.png" alt="Add Page"/>
 
 
 ### 4.1. Filters
