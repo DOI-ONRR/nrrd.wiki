@@ -3,6 +3,8 @@
 ## 1. Access the tools you need to open .pbix files
 To open any .pbix file to cross check data validation, download [**Microsoft Power BI Desktop**](https://www.microsoft.com/en-us/download/details.aspx?id=58494) and download the appropriate version for your computer. Most likely, you will need to download the PBIDesktopSetup for x64 platform (photo below).
 
+![](https://github.com/ONRR/research/blob/c9e08522c3af0aff65733007f5682c8b1e60df82/assets/img/PowerBI_wiki/PBIDesktopSetup_DownExample.png)
+
 If you need a quick and easy tutorial for installing and running Power BI, you can follow the following: [**Install and Run Power BI Desktop**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#install-and-run-power-bi-desktop).
 
 ## 2. Opening a .pbix File 
