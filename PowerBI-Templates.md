@@ -55,3 +55,12 @@ The **Fields** are found on the right of the page
   <img src="https://github.com/ONRR/research/blob/084122494910fe303740f39783842e7b9a60aebf/assets/img/PowerBI_wiki/Data_validation_template_Fields.png" alt="Fields"/>
 </p>
 
+* You will see that there are 4 items within the **Fields** section. These correspond to the data sources that you have connected to. For this template, we have connected to 4 CSV files.
+* You can further expand to explore each item by clicking on the ">" on the left. This will show each column that the CSV file has
+
+<p align="center">
+  <img src="https://github.com/ONRR/research/blob/67ab35b7dc104bbf759725edefde28beb94cd90c/assets/img/PowerBI_wiki/Data_validation_template_ExpandedField.png
+" alt=" Expanded Fields"/>
+</p>
+
+
