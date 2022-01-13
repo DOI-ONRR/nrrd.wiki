@@ -85,4 +85,4 @@ You can change your data source by clicking on the file that you want to change,
 </p>
 
 ## 5. Data Validation
-Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist and compare datasets.
+Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing. 
