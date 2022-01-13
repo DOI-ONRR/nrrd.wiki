@@ -18,6 +18,8 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 ![](https://github.com/ONRR/research/blob/c070f5c2b54ac6eff41c37e0f07f40c1b1d6c749/assets/img/PowerBI_wiki/Data_validation_template.png)
 
 ## 4. Navigating the data validation template
-
+### 4.1. Filters
+* Filters are found on both the left- and right-hand side. The filters on the left hand side are connected to the downloaded Monthly Revenue (.CSV file)
+* 
 
 
