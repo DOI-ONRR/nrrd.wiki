@@ -75,3 +75,4 @@ To change the source of **Downloaded** and **Raw Data**, you go to **File > Opti
 <img src="https://github.com/ONRR/research/blob/dc957254916dbb12f46a234bd6be1d2ab302ab3e/assets/img/PowerBI_wiki/Data_validation_template_ChangeSourceSettings.png" alt="Change Source Settings"/>
 </p>
 
+The order 
