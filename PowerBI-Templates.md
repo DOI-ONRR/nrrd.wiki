@@ -59,8 +59,13 @@ The **Fields** are found on the right of the page
 * You can further expand to explore each item by clicking on the **>** symbol immediately on the left of the item title. This will show each column that the CSV file has
 
 <p align="center">
-  <img src="https://github.com/ONRR/research/blob/67ab35b7dc104bbf759725edefde28beb94cd90c/assets/img/PowerBI_wiki/Data_validation_template_ExpandedField.png
+<img src="https://github.com/ONRR/research/blob/67ab35b7dc104bbf759725edefde28beb94cd90c/assets/img/PowerBI_wiki/Data_validation_template_ExpandedField.png
 " alt=" Expanded Fields"/>
 </p>
 
+You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
+
+<p align="center">
+<img src="https://github.com/ONRR/research/blob/ac9734edda3b133136d484fa30567f0d5b4e11b4/assets/img/PowerBI_wiki/Data_validation_template_TableDataSource.png" alt="Table and Field Data Source"/>
+</p>
 
