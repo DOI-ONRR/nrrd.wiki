@@ -15,7 +15,7 @@ Once you have Power BI desktop downloaded, you can get better acquainted with th
 The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
 
 ## 3. Open a .pbix File 
-Once you are comfortable with Power BI basics, you can start viewing any .pbix file by double clicking on the file that you saved within your computer. For a data validation template, you should see the following once it opens:
+Once you are comfortable with Power BI basics, you can start viewing any .pbix file by double clicking on the file that you saved within your computer. PowerBI templates are saved within the NRRD - Data folder on Microsoft Teams [here](https://teams.microsoft.com/_#/files/General?groupId=81f624a1-bcde-4f77-ba3b-69c787c88ed3&threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=PowerBI%2520Templates&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates). For a data validation template, you should see the following once it opens:
 
 ![](https://github.com/ONRR/research/blob/c070f5c2b54ac6eff41c37e0f07f40c1b1d6c749/assets/img/PowerBI_wiki/Data_validation_template.png)
 
