@@ -89,7 +89,7 @@ You can change your data source by clicking on the file that you want to change,
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
 ## 5. Trouble-shooting common issues within the Power BI template
-### 5.1. Resetting Filters Using the Erasing Tool
+### 5.1. Resetting Filters Using the Clear Selections Tool
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the the top right-hand side of each filter. 
   
 <p align="center">
@@ -97,6 +97,16 @@ You can change your data source by clicking on the file that you want to change,
 </p>
 
 * Once you click on **Clear Selections** the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
+
+### 5.2. What to do when Refreshing Data Fails Out
+* At times when you refresh your data, it could out and give you the following error:
+<p align="center">
+<img src="https://github.com/ONRR/research/blob/e0bfbe1257c55ab965a47b364ca3fa8867ad7354/assets/img/PowerBI_wiki/Data_validation_template_FailedRefresh.png" alt="Failed Refresh"/>
+</p>
+
+* This usually happens whenever you open a Power BI template and you refresh data (in our case CSV files) that have paths from another user computer. In the photo above, we are missing **one** file that I moved from the original path to simulate this error case. Since we are connected to 4 CSV files that may have relationships with each other, Power BI will automatically show 4 errors. 
+* From the photo above, we see that three of these errors are the same: "Loading blocked by failures with other queries." This refers to the third error "Could not find file...". This specific error refers to a file that is not found within your computer. 
+* This error could easily be resolved by making sure you download the example datasets within the NRRD - Data folder on Microsoft Teams [here](https://teams.microsoft.com/_#/files/General?groupId=81f624a1-bcde-4f77-ba3b-69c787c88ed3&threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=PowerBI%2520Templates&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates).
 
 ## 6. Data Validation
 Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing. 
