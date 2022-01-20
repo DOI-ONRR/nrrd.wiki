@@ -107,7 +107,16 @@ You can change your data source by clicking on the file that you want to change,
 * This usually happens whenever you open a Power BI template and you refresh data (in our case CSV files) that have paths from another user computer. In the photo above, we are missing **one** file that was intentionally moved from the original path to simulate this error case. Since the Power BI template is connected to 4 CSV files that may have relationships with each other, Microsoft Power BI will automatically flag this and show 4 errors. 
 * From the photo above, we see that three of these errors are the same: "Loading blocked by failures with other queries." This is specifically referring to the third error "Could not find file ..[file path]". This third error refers to a file that is not found within your computer. 
 * A failed refresh could easily be resolved by closing the error window and making sure you download the example datasets within the NRRD - Data folder on Microsoft Teams [here](https://teams.microsoft.com/_#/files/General?groupId=81f624a1-bcde-4f77-ba3b-69c787c88ed3&threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=PowerBI%2520Templates&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates) and change the **data source** by following the steps in **Section 4.3**.
-* If you have already downloaded the example datasets and changed the data source, check whether you have moved the file to another location within your computer. For this example error, the file was moved from **Downloads** to **Desktop**. Here, we will need to update the data source settings as in **Section 4.3** by making sure the **file path** to the file routes to the Desktop. Once this is fixed, click on **Apply Changes**.
+* If you have already downloaded the example datasets and changed the data source, check whether you have moved the file to another location within your computer. For this example error, the file was moved from **Downloads** to **Desktop**. 
+
+<p align="center">
+<img src="https://github.com/ONRR/research/blob/0c205991488468fe47a3ea4abbec5cd1d06a56d9/assets/img/PowerBI_wiki/InkedData_validation_template_FileErrorDownload_LI.jpg" alt="Failed Refresh"/>
+</p>
+
+* Here, we will need to update the data source settings as in **Section 4.3** by making sure the **file path** to the file routes to the Desktop. We do this by clicking on **Browse** and searching for the appropriate file. Once this is fixed, click on **Apply Changes**.
+<p align="center">
+<img src="https://github.com/ONRR/research/blob/21d64e6d737d901e4356a564ef195fc1bcd5239a/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop3.png" alt="Failed Refresh" width="600" height="400"/>
+</p>
 
 ## 6. Data Validation
 Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing. 
