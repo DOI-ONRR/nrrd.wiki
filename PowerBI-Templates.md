@@ -115,7 +115,7 @@ You can change your data source by clicking on the file that you want to change,
 
 * Here, we will need to update the data source settings as in **Section 4.3** by making sure the **file path** to the file routes to the Desktop. We do this by clicking on **Browse** and searching for the appropriate file. Once this is fixed, click on **Apply Changes**.
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/21d64e6d737d901e4356a564ef195fc1bcd5239a/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop3.png" alt="Failed Refresh" width="600" height="400"/>
+<img src="https://github.com/ONRR/research/blob/21d64e6d737d901e4356a564ef195fc1bcd5239a/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop3.png" alt="Failed Refresh" width="700" height="500"/>
 </p>
 
 ## 6. Data Validation
