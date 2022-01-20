@@ -99,7 +99,7 @@ You can change your data source by clicking on the file that you want to change,
 * Once you click on **Clear Selections** the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
 
 ### 5.2. What to do when Refreshing Data Fails Out
-* At times when you refresh your data, it could out and give you the following error:
+* At times when you refresh your data, you will get the following error window:
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/e0bfbe1257c55ab965a47b364ca3fa8867ad7354/assets/img/PowerBI_wiki/Data_validation_template_FailedRefresh.png" alt="Failed Refresh"/>
 </p>
