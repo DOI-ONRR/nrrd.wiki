@@ -72,6 +72,7 @@ You can see what CSV columns you are using by click on the tables. For example, 
 ### 4.3. Viewing and Changing the Data Source
 To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**
 
+<p align="center">
 <img src="https://github.com/ONRR/research/blob/dc957254916dbb12f46a234bd6be1d2ab302ab3e/assets/img/PowerBI_wiki/Data_validation_template_ChangeSourceSettings.png" alt="Change Source Settings"/>
 </p>
 
@@ -81,8 +82,21 @@ The order does not correspond to the order that you see in the Fields pane. For 
 
 You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
 
+<p align="center">
 <img src="https://github.com/ONRR/research/blob/4f764abcc7301276d835bf818a8272c99f39435a/assets/img/PowerBI_wiki/Data_validation_template_ApplyChanges.png" alt="Apply Changes"/>
 </p>
 
-## 5. Data Validation
+**User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
+
+## 5. Trouble-shooting common issues within the Power BI template
+### 5.1. Resetting Filters Using the Erasing Tool
+* You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the the top right-hand side of each filter. 
+  
+<p align="center">
+<img src="https://github.com/ONRR/research/blob/6f2cb5a7a3822dad8b2e0c30e8e9f527666fd1d3/assets/img/PowerBI_wiki/Data_validation_template_EraserTool.png" alt="Using the Eraser Tool"/>
+</p>
+
+* Once you click on **Clear Selections** the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
+
+## 6. Data Validation
 Data Validation using this template is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing. 
