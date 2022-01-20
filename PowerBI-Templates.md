@@ -93,7 +93,7 @@ You can change your data source by clicking on the file that you want to change,
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the the top right-hand side of each filter. 
   
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/6f2cb5a7a3822dad8b2e0c30e8e9f527666fd1d3/assets/img/PowerBI_wiki/Data_validation_template_EraserTool.png" alt="Using the Eraser Tool"/>
+<img src="https://github.com/ONRR/research/blob/21f8dc3aa86129a1ab4250feb0b6ce723ff4997a/assets/img/PowerBI_wiki/Data_validation_template_EraserTool.png" alt="Using the Eraser Tool"/>
 </p>
 
 * Once you click on **Clear Selections** the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
