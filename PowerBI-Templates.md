@@ -101,7 +101,7 @@ You can change your data source by clicking on the file that you want to change,
 ### 5.2. What to do when Refreshing Data Fails Out
 * At times when you refresh your data, you will get the following error window:
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/e0bfbe1257c55ab965a47b364ca3fa8867ad7354/assets/img/PowerBI_wiki/Data_validation_template_FailedRefresh.png" alt="Failed Refresh"/>
+<img src="https://github.com/ONRR/research/blob/021b4e0fbc9bc8f72336c196eab98f85136532e2/assets/img/PowerBI_wiki/Data_validation_template_FailedRefresh.png" alt="Failed Refresh"/>
 </p>
 
 * This usually happens whenever you open a Power BI template and you refresh data (in our case CSV files) that have paths from another user computer. In the photo above, we are missing **one** file that was intentionally moved from the original path to simulate this error case. Since the Power BI template is connected to 4 CSV files that may have relationships with each other, Microsoft Power BI will automatically flag this and show 4 errors. 
