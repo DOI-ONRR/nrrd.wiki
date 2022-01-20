@@ -110,12 +110,12 @@ You can change your data source by clicking on the file that you want to change,
 * If you have already downloaded the example datasets and changed the data source, check whether you have moved the file to another location within your computer. For this example error, the file was moved from **Downloads** to **Desktop**. 
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/0c205991488468fe47a3ea4abbec5cd1d06a56d9/assets/img/PowerBI_wiki/InkedData_validation_template_FileErrorDownload_LI.jpg" alt="Failed Refresh"/>
+<img src="https://github.com/ONRR/research/blob/0e3a7b61dd5ffd463d26f974ffd4ed67eab1ac34/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDownload.png" alt="Download Path" width="780" height="500"/>
 </p>
 
 * Here, we will need to update the data source settings as in **Section 4.3** by making sure the **file path** to the file routes to the Desktop. We do this by clicking on **Browse** and searching for the appropriate file. Once this is fixed, click on **Apply Changes**.
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/21d64e6d737d901e4356a564ef195fc1bcd5239a/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop3.png" alt="Failed Refresh" width="780" height="500"/>
+<img src="https://github.com/ONRR/research/blob/21d64e6d737d901e4356a564ef195fc1bcd5239a/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop3.png" alt="File Path Changed" width="780" height="500"/>
 </p>
 
 ## 6. Data Validation
