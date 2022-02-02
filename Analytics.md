@@ -7,6 +7,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Jan 2022 |13,886|5,749|5,894||||||||||
 Dec 2021 |12,859|5,729|4,966||||||||||
 Nov 2021 |16,304|6,887|5,881||||||||||
 Oct 2021 |13,819|6,057|5,216||||||||||
@@ -113,6 +114,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| January 2022|180|3 (5), utah by county (3)|
 | December 2021|180|3 (5), gross domestic product (gdp) (2), lwcf (2)|
 | November 2021|58|3 (5), forms (2), gomesa (2), projection (2), xc2" (2)|
 | October 2021|50|3 (5), sale year (2)|
@@ -173,6 +175,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| January 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,019 (26.92%) <br> 1,527 (20.36%) <br> 408 (5.44%) | |
 | December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,176 (33.37%) <br> 1,446 (22.18%) <br> 461 (7.07%) | |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,883 (36.67%) <br> 1,586 (20.17%) <br> 337 (4.29%) | |
 | October 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Ownership](https://revenuedata.doi.gov/how-revenue-works/ownership/) | 2,906 (42.75%) <br> 1,076 (15.83%) <br> 260 (3.82%) | |
@@ -210,6 +213,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| January 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,384<br>444<br>389| Google<br>Direct<br>Direct| |
 | December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,357<br>471<br>437| Direct<br>Direct<br>Direct| |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|2,086<br>447<br>243| Direct<br>Direct<br>Direct| |
 | October 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)|1,770<br>545<br>288| Direct<br>Google<br>Direct| |
