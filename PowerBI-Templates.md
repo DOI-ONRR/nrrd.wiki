@@ -93,6 +93,15 @@ You can change your data source by clicking on the file that you want to change,
 <img src="https://github.com/ONRR/research/blob/4f764abcc7301276d835bf818a8272c99f39435a/assets/img/PowerBI_wiki/Data_validation_template_ApplyChanges.png" alt="Apply Changes"/>
 </p>
 
+### 4.4. Using CTRL + Click to Activate Buttons or Select Multiple Attributes
+#### 4.4.1 Buttons
+* Within the **Production** Power BI template, there are two buttons (located top-right of the template) that correspond to "Monthly Production" and "Yearly Production", respectively. 
+* To activate these buttons, you can hold down the control (CTRL) and click on the button. Make sure you are holding down the CTRL key.
+
+#### 4.4.2 Rows in Tables + Charts
+* To select more than one row in either a table, you do the same as in 4.4.1. You will need to hold down on the CTRL key and then click on the desired rows.
+* For charts, do the same for each pie slice, line, or bar to highlight it.
+
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
 ## 5. Trouble-shooting common issues within the Power BI template
