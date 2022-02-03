@@ -24,6 +24,8 @@ So far, we have the following Power BI templates available:
 * Revenue -  path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Revenue&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FRevenue) 
 * Production - path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Production&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FProduction)
 
+Each of these templates are located within specific folders and will have the corresponding excel file in it.
+
 ## 4. Navigating the data validation template
 ### 4.1 Pages
 * This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
