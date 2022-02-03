@@ -55,6 +55,8 @@ Filters are found on both the left- and right-hand side
   <img src="https://github.com/ONRR/research/blob/c60d7dd05f69ab692c7db4380b54109b4fc1c768/assets/img/PowerBI_wiki/Webdownloded%20Data%20September.png" alt="Example of Date Setting"/>
 </p>
 
+**User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
+
 ### 4.2. Fields
 The **Fields** are found on the right of the page
 
@@ -101,8 +103,6 @@ You can change your data source by clicking on the file that you want to change,
 #### 4.4.2 Rows in Tables + Charts
 * To select more than one row in either a table, you do the same as in 4.4.1. You will need to hold down on the CTRL key and then click on the desired rows.
 * For charts, do the same for each pie slice, line, or bar to highlight it.
-
-**User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
 ## 5. Trouble-shooting common issues within the Power BI template
 ### 5.1. Resetting Filters Using the Clear Selections Tool
