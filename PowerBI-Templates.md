@@ -19,6 +19,11 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 
 ![](https://github.com/ONRR/research/blob/c070f5c2b54ac6eff41c37e0f07f40c1b1d6c749/assets/img/PowerBI_wiki/Data_validation_template.png)
 
+### 3.1 Types of Power BI Temples
+So far, we have the following Power BI templates available:
+* Revenue -  path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Revenue&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FRevenue) 
+* Production - path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Production&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FProduction)
+
 ## 4. Navigating the data validation template
 ### 4.1 Pages
 * This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
