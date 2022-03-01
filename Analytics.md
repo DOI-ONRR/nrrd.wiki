@@ -2,61 +2,68 @@ This page is to track site analytics.
 ## Users, sessions & page views
 ![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/NRRD_Users.png)
 
-**Month**|**Users**|**Sessions**|**Page Views**
-:-----:|:-----:|:-----:|:-----:
-Jan-22|5,894|6,749|13,886
-Dec-21|4,966|5,729|12,859
-Nov-21|5,881|6,887|16,304
-Oct-21|5,216|6,057|13,819
-Sep-21|4,238|5,021|11,875
-Aug-21|4,542|5,073|10,491
-Jul-21|3,297|3,837|9,280
-Jun-21|3,188|3,814|9,375
-May-21|3,187|4,038|10,027
-Apr-21|3,748|4,773|12,359
-Mar-21|4,934|6,287|15,882
-Feb-21|4,270|5,560|13,551
-Jan-21|4,624|5,778|13,785
-Dec-20|3,561|4,478|11,251
-Nov-20|4,044|4,891|12,781
-Oct-20|4,647|5,630|15,114
-Sep-20|4,496|5,517|14,580
-Aug-20|5,084|6,041|18,137
-Jul-20|5,480|6,475|19,275
-Jun-20|4,653|5,710|18,221
-May-20|6,575|7,696|22,573
-Apr-20|7,937|7,040|22,560
-Mar-20|5,322|6,335|19,487
-Feb-20|5,639|6,628|21,555
-Jan-20|4,825|5,764|18,330
-Dec-19|4,478|5,431|18,131
-Nov-19|6,617|7,718|24,834
-Oct-19|7606|9,395|20,252
-Sep-19|5990|7038|22,684
-Aug-19|4,130|5,016|18,489
-Jul-19|3502|4387|16,977
-Jun-19|3565|4519|17,938
-May-19|8,474|9,814|30,773
-Apr-19|6,935|8,497|29,237
-Mar-19|6,396|7,753|26,107
-Feb-19|5,273|6,344|22,090
-Jan-19|5,389|6,087|19,307
-Dec-18|3,730|4,434|14,867
-Nov-18|4,934|6,079|20,899
-Oct-18|5,278|6,549|21,839
-Sep-18|3,962|4,690|15,774
-Aug-18|2,482|3,158|12,452
-Jul-18|1,910|2,768|14,187
-Jun-18|2,078|2,693|12,211
-May-18|3,571|4,286|17,029
-Apr-18|2,503|3,303|15,260
-Mar-18|2,163|2,882|14,108
-Feb-18|1,773|2,387|12,864
-Jan-18|1,182|1,620|8,786
-Dec-17|961|1,397|4,864
-Nov-17|1,834|2,503|6,753
-Oct-17|802|1,113|2,951
-
+**Month**|**Page Views**|**Sessions**|**Users**
+:-----:|:-----:|:-----:|:-----:|
+Jan 2022 |13,886|6,749|5,894|
+Dec 2021 |12,859|5,729|4,966|
+Nov 2021 |16,304|6,887|5,881|
+Oct 2021 |13,819|6,057|5,216||||||||||
+**FY 2021 Totals** |**145,771**|**59,180**|**58,648**|
+Sep 2021 |11,875|5,021|4,238|
+Aug 2021 |10,491|5,073|4,542|
+Jul 2021 |9,280|3,837|3,297|
+Jun 2021 |9,375|3,814|3,188|
+May 2021 |10,027|4,038|3,187|
+Apr 2021 |12,359|4,773|3,748||||||||||
+Mar 2021 |15,882|6,287|4,934||||||||||
+Feb 2021 |13,551|5,560|4,270||||||||||
+Jan 2021 |13,785|5,778|4,624||||||||||
+Dec 2020 |11,251|4,478|3,561||||||||||
+Nov 2020 |12,781|4,891|4,044||||||||||
+Oct 2020 |15,114|5,630|4,647||||||||||
+**FY 2020 Totals** |**237,935**|**79,750**|**68,712**||||||||||
+Sep 2020 |14,580|5,517|4,496||||||||||
+Aug 2020 (old)|17,340|5,849|4,979||||||||||
+Aug 2020 (beta)|797|192|105||||||||||
+Jul 2020 (old)|18,277|6,226|5,311||||||||||
+Jul 2020 (beta)|998|249|169||||||||||
+Jun 2020 (old)|17,314|5,449|4,531||||||||||
+Jun 2020 (beta)|907|261|122||||||||||
+May 2020|22,573|7,696|6,575||||||||||
+April 2020|22,560|7,040|7,937||||||||||
+March 2020|19,487|6,335|5,322||||||||||
+February 2020|21,555|6,628|5,639|55|13|6|4|4|3|0|1|4|
+January 2020|18,330|5,764|4,825|746|196|122|61|55|24|1|9|59|
+December 2019|18,131|5,431|4,478|684|135|155|78|48|22|3|8|53|
+November 2019|24,834|7,718|6,617|940|158|134|79|81|29|4|15|78|
+October 2019|20,252|9,395|7,606|1,274|239|187|105|94|31|10|19|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/PageViews\_102019.pdf)
+**FY 2019 Totals**|**261,207**|**76,517**|**63,596**|**11,280**|**2,230**|**2,107**|**1,016**|**694**|**432**|**103**|**175**|**1,066**|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_FY2019.pdf)
+September 2019|22,684|7,038|5,990|1,114|160|145|64|78|16|8|18|86|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_092019.pdf)
+August 2019|18,489|5,016|4,130|407|243|106|73|36|21|12|3|84|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_082019.pdf)
+July 2019|16,977|4,387|3,502|148|195|78|101|100|32|10|13|79|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_072019.pdf)
+June 2019|17,938|4,519|3,565|290|201|84|77|74|29|10|6|73|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_062019.pdf)
+May 2019|30,773|9,814|8,474|1,911|224|218|178|72|49|19|13|130|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_052019.pdf)
+April 2019|29,237|8,497|6,935|1,463|246|254|101|76|36|13|7|136|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_042019.pdf)
+March 2019|26,107|7,753|6,396|1,174|208|477|172|56|46|19|12|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_032019.pdf)
+February 2019|22,090|6,344|5,273|1,006|204|153|77|37|50|14|8|83|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_022019.pdf)
+January 2019|19,307|6,087|5,389|1,077|49|220|43|39|45|15|11|93|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_012019.pdf)
+December 2018|14,867|4,434|3,730|714|98|89|36|36|31|11|7|57|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_122018.pdf)
+November 2018|20,899|6,079|4,934|1,031|236|135|35|47|26|24|9|78|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_112018.pdf)
+October 2018|21,839|6,549|5,278|945|166|148|59|43|51|10|6|77|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_102018.pdf)
+**FY 2018 Totals**|**135,963**|**32,144**|**24,739**|**3,519**|**1,776**|**700**|**452**|**369**|**270**|**98**|**61**|**313**| 
+September 2018|15,774|4,690|3,962|671|163|90|48|54|30|12|7|35|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY18/PageViews\_092018.pdf)
+August 2018|12,452|3,158|2,482|281|168|64|46|35|28|10|5|40| 
+July 2018|14,187|2,768|1,910|102|195|32|40|59|12|4|3|25| 
+June 2018|12,211|2,693|2,078|188|141|63|44|38|23|13|4|29| 
+May 2018|17,029|4,286|3,571|776|175|94|26|19|22|4|7|46| 
+April 2018|15,260|3,303|2,503|443|122|77|20|35|26|11|10|38| 
+March 2018|14,108|2,882|2,163|370|185|46|53|35|23|7|7|26| 
+February 2018|12,864|2,387|1,773|239|142|64|46|32|22|9|7|18| 
+January 2018|8,786|1,620|1,182|97|129|70|32|16|19|6|1|14| 
+December 2017|4,864|1,397|961|63|122|28|36|8|18|7|3|9| 
+November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|14|8|2|11| 
+November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20|5|2|11| 
+October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11| 
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
