@@ -17,10 +17,10 @@ DAP access request form: https://docs.google.com/forms/d/e/1FAIpQLSc002Xp2hMjH0K
 # Instructions for updating the analytics page
 We update the analytics page monthly.
 
-## Page Views & Users
+## Users, sessions & page views
 Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal/NRRD%20Metrics/Analytics/Analytics.xlsx?d=w77f704d80e5a4d99acb7177315efe948&csf=1&web=1&e=yD5cMl).
 
-<br>Take a screenshot of the chart and save the file as UsersByType_Metrics.png and upload it to the [user types folder](https://github.com/ONRR/research/tree/master/nrrd-research/00_UserTypes) in the research repo. That will update the chart on the analytics page.
+<br>Take a screenshot of the chart and save the file as NRRD_Users.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
 <br><br>Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
