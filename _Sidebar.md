@@ -17,6 +17,7 @@
 * [Goals and metrics](Goals-and-metrics)
   * [Checking load time performance](Checking-load-time-performance)
 * [Analytics](Analytics)
+  * [Analytics archive](analytics-archive)
 * [DAP templates & instructions](Analytics-Reports)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
 
