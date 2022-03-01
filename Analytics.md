@@ -1,72 +1,61 @@
 This page is to track site analytics.
-# Monthly Reports
-## Page Views & Users
-![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
+## Users, sessions & page views
+![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/NRRD_Users.png)
 
-Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
-
-**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**|**Report**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Jan 2022 |13,886|6,749|5,894||||||||||
-Dec 2021 |12,859|5,729|4,966||||||||||
-Nov 2021 |16,304|6,887|5,881||||||||||
-Oct 2021 |13,819|6,057|5,216||||||||||
-**FY 2021 Totals** |**145,771**|**59,180**|**58,648**||||||||||
-Sep 2021 |11,875|5,021|4,238||||||||||
-Aug 2021 |10,491|5,073|4,542||||||||||
-Jul 2021 |9,280|3,837|3,297||||||||||
-Jun 2021 |9,375|3,814|3,188||||||||||
-May 2021 |10,027|4,038|3,187||||||||||
-Apr 2021 |12,359|4,773|3,748||||||||||
-Mar 2021 |15,882|6,287|4,934||||||||||
-Feb 2021 |13,551|5,560|4,270||||||||||
-Jan 2021 |13,785|5,778|4,624||||||||||
-Dec 2020 |11,251|4,478|3,561||||||||||
-Nov 2020 |12,781|4,891|4,044||||||||||
-Oct 2020 |15,114|5,630|4,647||||||||||
-**FY 2020 Totals** |**237,935**|**79,750**|**68,712**||||||||||
-Sep 2020 |14,580|5,517|4,496||||||||||
-Aug 2020 (old)|17,340|5,849|4,979||||||||||
-Aug 2020 (beta)|797|192|105||||||||||
-Jul 2020 (old)|18,277|6,226|5,311||||||||||
-Jul 2020 (beta)|998|249|169||||||||||
-Jun 2020 (old)|17,314|5,449|4,531||||||||||
-Jun 2020 (beta)|907|261|122||||||||||
-May 2020|22,573|7,696|6,575||||||||||
-April 2020|22,560|7,040|7,937||||||||||
-March 2020|19,487|6,335|5,322||||||||||
-February 2020|21,555|6,628|5,639|55|13|6|4|4|3|0|1|4|
-January 2020|18,330|5,764|4,825|746|196|122|61|55|24|1|9|59|
-December 2019|18,131|5,431|4,478|684|135|155|78|48|22|3|8|53|
-November 2019|24,834|7,718|6,617|940|158|134|79|81|29|4|15|78|
-October 2019|20,252|9,395|7,606|1,274|239|187|105|94|31|10|19|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/PageViews\_102019.pdf)
-**FY 2019 Totals**|**261,207**|**76,517**|**63,596**|**11,280**|**2,230**|**2,107**|**1,016**|**694**|**432**|**103**|**175**|**1,066**|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_FY2019.pdf)
-September 2019|22,684|7,038|5,990|1,114|160|145|64|78|16|8|18|86|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_092019.pdf)
-August 2019|18,489|5,016|4,130|407|243|106|73|36|21|12|3|84|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_082019.pdf)
-July 2019|16,977|4,387|3,502|148|195|78|101|100|32|10|13|79|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_072019.pdf)
-June 2019|17,938|4,519|3,565|290|201|84|77|74|29|10|6|73|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_062019.pdf)
-May 2019|30,773|9,814|8,474|1,911|224|218|178|72|49|19|13|130|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_052019.pdf)
-April 2019|29,237|8,497|6,935|1,463|246|254|101|76|36|13|7|136|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_042019.pdf)
-March 2019|26,107|7,753|6,396|1,174|208|477|172|56|46|19|12|90|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_032019.pdf)
-February 2019|22,090|6,344|5,273|1,006|204|153|77|37|50|14|8|83|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_022019.pdf)
-January 2019|19,307|6,087|5,389|1,077|49|220|43|39|45|15|11|93|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_012019.pdf)
-December 2018|14,867|4,434|3,730|714|98|89|36|36|31|11|7|57|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_122018.pdf)
-November 2018|20,899|6,079|4,934|1,031|236|135|35|47|26|24|9|78|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_112018.pdf)
-October 2018|21,839|6,549|5,278|945|166|148|59|43|51|10|6|77|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/PageViews\_102018.pdf)
-**FY 2018 Totals**|**135,963**|**32,144**|**24,739**|**3,519**|**1,776**|**700**|**452**|**369**|**270**|**98**|**61**|**313**| 
-September 2018|15,774|4,690|3,962|671|163|90|48|54|30|12|7|35|[View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY18/PageViews\_092018.pdf)
-August 2018|12,452|3,158|2,482|281|168|64|46|35|28|10|5|40| 
-July 2018|14,187|2,768|1,910|102|195|32|40|59|12|4|3|25| 
-June 2018|12,211|2,693|2,078|188|141|63|44|38|23|13|4|29| 
-May 2018|17,029|4,286|3,571|776|175|94|26|19|22|4|7|46| 
-April 2018|15,260|3,303|2,503|443|122|77|20|35|26|11|10|38| 
-March 2018|14,108|2,882|2,163|370|185|46|53|35|23|7|7|26| 
-February 2018|12,864|2,387|1,773|239|142|64|46|32|22|9|7|18| 
-January 2018|8,786|1,620|1,182|97|129|70|32|16|19|6|1|14| 
-December 2017|4,864|1,397|961|63|122|28|36|8|18|7|3|9| 
-November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|14|8|2|11| 
-November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20|5|2|11| 
-October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11| 
+**Month**|**Users**|**Sessions**|**Page Views**
+:-----:|:-----:|:-----:|:-----:
+Jan-22|5,894|6,749|13,886
+Dec-21|4,966|5,729|12,859
+Nov-21|5,881|6,887|16,304
+Oct-21|5,216|6,057|13,819
+Sep-21|4,238|5,021|11,875
+Aug-21|4,542|5,073|10,491
+Jul-21|3,297|3,837|9,280
+Jun-21|3,188|3,814|9,375
+May-21|3,187|4,038|10,027
+Apr-21|3,748|4,773|12,359
+Mar-21|4,934|6,287|15,882
+Feb-21|4,270|5,560|13,551
+Jan-21|4,624|5,778|13,785
+Dec-20|3,561|4,478|11,251
+Nov-20|4,044|4,891|12,781
+Oct-20|4,647|5,630|15,114
+Sep-20|4,496|5,517|14,580
+Aug-20|5,084|6,041|18,137
+Jul-20|5,480|6,475|19,275
+Jun-20|4,653|5,710|18,221
+May-20|6,575|7,696|22,573
+Apr-20|7,937|7,040|22,560
+Mar-20|5,322|6,335|19,487
+Feb-20|5,639|6,628|21,555
+Jan-20|4,825|5,764|18,330
+Dec-19|4,478|5,431|18,131
+Nov-19|6,617|7,718|24,834
+Oct-19|7606|9,395|20,252
+Sep-19|5990|7038|22,684
+Aug-19|4,130|5,016|18,489
+Jul-19|3502|4387|16,977
+Jun-19|3565|4519|17,938
+May-19|8,474|9,814|30,773
+Apr-19|6,935|8,497|29,237
+Mar-19|6,396|7,753|26,107
+Feb-19|5,273|6,344|22,090
+Jan-19|5,389|6,087|19,307
+Dec-18|3,730|4,434|14,867
+Nov-18|4,934|6,079|20,899
+Oct-18|5,278|6,549|21,839
+Sep-18|3,962|4,690|15,774
+Aug-18|2,482|3,158|12,452
+Jul-18|1,910|2,768|14,187
+Jun-18|2,078|2,693|12,211
+May-18|3,571|4,286|17,029
+Apr-18|2,503|3,303|15,260
+Mar-18|2,163|2,882|14,108
+Feb-18|1,773|2,387|12,864
+Jan-18|1,182|1,620|8,786
+Dec-17|961|1,397|4,864
+Nov-17|1,834|2,503|6,753
+Oct-17|802|1,113|2,951
 
 ## Monthly Dashboard Report
 **Month**|**Report**|
@@ -403,204 +392,4 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Dec 2021|314|129|
 |Nov 2021|462|316|
 |Oct 2021|309|230|
-
-
-
-# No longer tracking
-We are no longer updating the following metrics.
-
-## Downloads by file
-### Disbursements
-
-**Month**|**Fiscal Year**|**Monthly**|
-:-----:|:-----:|:-----:|
-|**FY 2021 Totals**|xls:109, csv:43|xls:58, csv:23|
-|Sep 2021|xls:1, csv:1|xls:0, csv:0|
-|Aug 2021|xls:2, csv:2|xls:0, csv:1|
-|Jul 2021|xls:7, csv:3|xls:2, csv:1|
-|Jun 2021|xls:12, csv:4|xls:10, csv:4|
-|May 2021|xls:, csv:7|xls:, csv:5|
-|Apr 2021|xls:7, csv:8|xls:2, csv:10|
-|Mar 2021|xls:10, csv:1|xls:5, csv:0|
-|Feb 2021|xls:10, csv:1|xls:6, csv:0|
-|Jan 2021|xls:16, csv:4|xls:5, csv:1|
-|Dec 2020|xls:11, csv:0|xls:4, csv:0|
-|Nov 2020|xls:10, csv:5|xls:3, csv:1|
-|Oct 2020|xls:23, csv:7|xls:17, csv:1|
-|**FY 2020 Totals**|xls:858, csv:85|xls:287, csv:24|
-|Sep 2020|xls:32, csv:2|xls:22, csv:1|
-|Aug 2020 (old)|xls:48, csv:10|xls:17, csv:3|
-|Aug 2020 (beta)|xls:4, csv:1|xls:3, csv:0|
-|Jul 2020 (old)|xls:68, csv:2|xls:18, csv:0|
-|Jul 2020 (beta)|xls:2, csv:0|xls:3, csv:0|
-|Jun 2020 (old)|xls:46, csv:6|xls:24, csv:2|
-|Jun 2020 (beta)|xls:0, csv:0|xls:0, csv:0|
-|May 2020|xls:54, csv:5|xls:24, csv:5|
-|Apr 2020|xls:97, csv:12|xls:17, csv:0|
-|Mar 2020|xls:103, csv:9|xls:35, csv:3|
-|Feb 2020|xls:71, csv:6|xls:34, csv:2|
-|Jan 2020|xls:63, csv:3|xls:16, csv:0|
-|Dec 2019|xls:59, csv:6|xls:16, csv:1|
-|Nov 2019|xls:76, csv:3|xls:16, csv:3|
-|Oct 2019|xls:144, csv:21|xls:48, csv:4|
-|**FY 2019 Totals** |xls:945, csv:32|xls:74, csv:14|
-|Sep 2019|xls:84, csv:7|xls:24, csv:4|
-|Aug 2019|xls:73, csv:10|xls:20, csv:5|
-|Jul 2019|xls:83, csv:7|xls:7, csv:2|
-|Jun 2019|xls:80, csv:8|xls:20, csv:3|
-|May 2019|88|30|
-|Apr 2019|73|11|
-|Mar 2019|104||
-|Feb 2019|68||
-|Jan 2019|37||
-|Dec 2018|33||
-|Nov 2018|67||
-|Oct 2018|117||
-
-### Revenue
-**Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|**FY 2021 Totals**|xls: 28, csv:0|xls:443, csv:144|xls:210, csv:85|xls:78, csv:46|xls:206, csv:69|||||||||
-|Sep 2021|xls:5|csv:14|csv:7|csv:4|xls:27, csv:10|||||||||
-|Aug 2021|xls:4|csv:6|csv:2|csv:7|xls:14, csv:9|||||||||
-|Jul 2021|xls:5|csv:9|csv:4|csv:5|xls:7, csv:9|||||||||
-|Jun 2021|xls:4|csv:10|csv:9|csv:4|xls:14|||||||||
-|May 2021|xls:3|csv:9|csv:7|csv:4|csv:17|||||||||
-|Apr 2021||xls:7, csv:15|xls:4, csv:11|xls:8, csv:7|xls:5, csv:5|||||||||
-|Mar 2021||xls:42, csv:11|xls:25, csv:6|xls:9, csv:4|xls:27, csv:5|||||||||
-|Feb 2021||xls:59, csv:10|xls:47, csv:10|xls:3, csv:0|xls:24, csv:5|||||||||
-|Jan 2021||xls:126, csv:22|xls:52, csv:13|xls:2, csv:0|xls:29, csv:0|||||||||
-|Dec 2020||xls:25, csv:4|xls:13, csv:2|xls:23, csv:0|xls:5, csv:0|||||||||
-|Nov 2020||xls:53, csv:17|xls:16, csv:6|xls:23, csv:0|xls:15, csv:1|||||||||
-|Oct 2020||xls:131, csv:15|xls:53, csv:8|xls:28, csv:4|xls:28, csv:3|||||||||
-|**FY 2020 Totals**||xls:850, csv:113|xls:553, csv:94|xls:323, csv:34|xls:325, csv:91|||||||||
-|Sep 2020||xls:53, csv:8|xls:33, csv:4|xls:25, csv:0|xls:49, csv:5|||||||||
-|Aug 2020 (old)||xls:71, csv:13|xls:35, csv:11|xls:24, csv:1|xls:32, csv:1|||||||||
-|Aug 2020 (beta)||xls:2, csv:0|xls:1, csv:0|xls:1, csv:0||||||||||
-|Jul 2020 (old)||xls:91, csv:12|xls:41, csv:9|xls:41, csv:6|xls:31, csv:3|||||||||
-|Jul 2020 (beta)||xls:1, csv:0|xls:1, csv:0|xls:3, csv:0||||||||||
-|Jun 2020 (old)||xls:66, csv:9|xls:50, csv:6|xls:28, csv:1|xls:27, csv:1|||||||||
-|Jun 2020 (beta)||xls:2, csv:0|xls:1, csv:0|xls:0, csv:0||||||||||
-|May 2020||xls:89, csv:10|xls:38, csv:4|xls:44, csv:7|xls:37, csv:2|||||||||
-|Apr 2020||xls:87, csv:13|xls:48, csv:4|xls:39, csv:4|xls:42, csv:6||xls:2, csv:1|||||||
-|Mar 2020||xls:71, csv:4|xls:37, csv:1|xls:23, csv:1|xls:28, csv:4|||||||||
-|Feb 2020||xls:55, csv:5|xls:45, csv:5|xls:21, csv:2|xls:28, csv:3||xls:0, csv:1|||||||
-|Jan 2020||xls:44, csv:6|xls:43, csv:15|xls:13, csv:4|xls:27, csv:5|||||||||
-|Dec 2019||xls:43, csv:8|xls:40, csv:6|xls:17, csv:2|xls:19, csv:1||xls:5, csv:3|||||||
-|Nov 2019||xls:54, csv:14|xls:54, csv:13|xls:14, csv:2|xls:17, csv:3|||||||||
-|Oct 2019||xls:126, csv:11|xls:89, csv:16|xls:34, csv:4|xls:80, csv:4|xls:1, csv:1||||||||
-|**FY 2019 Totals**||xls:318, csv:38|xls:418, csv:23|xls:196, csv:14|xls:277, csv:11|xls:33, csv:4|x;s:34, csv:6|x;s:312|xls:131|xls:227|xls:112|xls:61|x;s:21|
-|Sep 2019||xls:84, csv:17|xls:50, csv:5|xls:26, csv:3|xls:31, csv:4|||||||||
-|Aug 2019||xls:72, csv:8|xls:35, csv:11|xls:14, csv:4|xls:18, csv:3|xls:2, csv:1|xls:5, csv:3|||||||
-|Jul 2019||xls:69, csv:10|xls:50, csv:2|xls:25, csv:3|xls:16, csv:2|xls:6, csv:1|xls:5, csv:1|||||||
-|Jun 2019||xls:80, csv:3|xls:58, csv:5|xls:50, csv:4|xls:21, csv:2|xls:11, csv:2|xls:10, csv:2|||||||
-|May 2019||13|62|20|39|7|5|32||36||8||
-|Apr 2019|||34|11|45|7|9|22||28||10||
-|Mar 2019|||65|9|21|||52||26||8||
-|Feb 2019|||42|16|23|||58|6|30|6|4||
-|Jan 2019||||5|13|||25|19|19|9|4|4|
-|Dec 2018||||12|11|||26|17|9|10|7|5|
-|Nov 2018||||8|27|||40|49|29|28|4|6|
-|Oct 2018|||||12|||57|40|50|59|16|6|
-
-### Production
-**Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production**|
-:-----:|:-----:|:-----:|:-----:|:-----:|
-|**FY 2021 Totals**|xls:104, csv:38|xls:54, csv:19|xls:181, csv:98|xls:17, csv:0|
-|Sep 2021|xls:0, csv:6|xls:0, csv:3|xls:8, csv:13|xls:5, csv:0|
-|Aug 2021|xls:0, csv:1|xls:0, csv:1|xls:28, csv:27|xls:0, csv:0|
-|Jul 2021|xls:0, csv:3|xls:0, csv:1|xls:10, csv:14|xls:3, csv:0|
-|Jun 2021|xls:0, csv:5|xls:0, csv:2|xls:1, csv:3|xls:3, csv:0|
-|May 2021|xls:0, csv:2|xls:0, csv:2|xls:0, csv:0|xls:0, csv:0|
-|Apr 2021|xls:9, csv:7|xls:16, csv:8|xls:9, csv:9|xls:6, csv:0|
-|Mar 2021|xls:4, csv:0|xls:6, csv:0|xls:7, csv:1|
-|Feb 2021|xls:11, csv:2|xls:5, csv:0|xls:13, csv:1|
-|Jan 2021|xls:8, csv:0|xls:2, csv:0|xls:28, csv:4|
-|Dec 2020|xls:4, csv:1|xls:5, csv:0|xls:6, csv:1|
-|Nov 2020|xls:35, csv:3|xls:7, csv:0|xls:35, csv:5|
-|Oct 2020|xls:34, csv:9|xls:13, csv:2|xls:31, csv:3|
-|**FY 2020 Totals**|xls:458, csv:77|xls:337, csv:47|xls:329, csv:57|
-|Sep 2020|xls:26, csv:0|xls:11, csv:1|xls:29, csv:5|
-|Aug 2020 (old)|xls:43, csv:7|xls:9, csv:4|xls:30, csv:4|
-|Aug 2020 (beta)|xls:5, csv:0|xls:1, csv:0|xls:7, csv:1|
-|Jul 2020 (old)|xls:53, csv:2|xls:25, csv:2|xls:31, csv:9|
-|Jul 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
-|Jun 2020 (old)|xls:24, csv:1|xls:24, csv:2|xls:26, csv:4|
-|Jun 2020 (beta)|xls:2, csv:0|xls:0, csv:0|xls:1, csv:1|
-|May 2020|xls:45, csv:11|xls:38, csv:4|xls:32, csv:5|
-|Apr 2020|xls:29, csv:8|xls:44, csv:6|xls:34, csv:2|
-|Mar 2020|xls:43, csv:11|xls:21, csv:5|xls:19, csv:1|
-|Feb 2020|xls:47, csv:5|xls:18, csv:3|xls:19, csv:3|
-|Jan 2020|xls:49, csv:11|xls:37, csv:5|xls:24, csv:8|
-|Dec 2019|xls:36, csv:12|xls:16, csv:3|xls:17, csv:6|
-|Nov 2019|xls:47, csv:4|xls:25, csv:4|xls:22, csv:6|
-|Oct 2019|xls:115, csv:15|xls:70, csv:8|xls:46, csv:4|
-|**FY 2019 Totals**|xls:578, csv:31|xls:346, csv:21|xls:197, csv:17|
-|Sep 2019|xls:67, csv:7|xls:25, csv:1|xls:30, csv:4|
-|Aug 2019|xls:60, csv:12|xls:33, csv:8|xls:15, csv:7|
-|Jul 2019|xls:61, csv:7|xls:37, csv:7|xls:26, csv:3|
-|Jun 2019|xls:70, csv:5|xls:46, csv:5|xls:30, csv:3|
-|May 2019|66|35|30|
-|Apr 2019|31|28|19|
-|Mar 2019|42|42|19|
-|Feb 2019|47|32|14|
-|Jan 2019|22|7|4|
-|Dec 2018|25|11|10|
-|Nov 2018|31|19||
-|Oct 2018|56|31||
-
-
-## Behavior
-This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
-https://fpdr4c.axshare.com/
-## Locations
-| Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
-| :----- | :------------------ | :------------- | :------ | 
-| January 2021|Washington (6.07%), Denver (4.36%), Houston (3.70%)|Not Set (193), Canada (177), United Kingdom (164) ||
-| December 2020|Denver (5.14%), Washington (3.693%), Not Set (3.06%)|Canada (126), India (84), Not Set (82) ||
-| November 2020|Washington (4.32%), Denver (4.03%), Houston (3.42%)|China (171), Canada (164), India (150) ||
-| October 2020|Not Set (3.52%), Washington (3.39%), Denver (3.28%)|Canada (376), Australia (204), Phillipines (177) ||
-| **FY 2020 Totals**|Washington (5.74%), New York (3.48%), Not Set (3.30%)| ||
-| September 2020|Washington (4.41%), Denver (4.17%), Lowell(2.74%)|Canada (242), India (225), China (142) ||
-| August 2020 (old)|Washington (6.34%), Houston (2.93%), Lowell(2.48%)|India (315), Australia (175), Canada (156) ||
-| August 2020 (beta)|Washington (12.46%), Mount Vernon (9.18), Lakewood (8.52%)|Estonia (42), Norway (22), Peru (14)||
-| July 2020 (old)|Washington (7.98%), Houston (2.44%), Lakewood(2.26%)|India (281), Canada (208), Nigeria (182) ||
-| July 2020 (beta)|Washington (13.67%), Brunswick (11.26%), Lakewood (11.26%)|Norway (64), Vietnam (14), China (12)||
-| June 2020 (old)|Washington (7.36%), Not Set (2.38%), Lakewood(2.18%)|India (304), Australia (252), Canada (208) ||
-| June 2020 (beta)|Lakewood (21.66%), Brunswick (10.83%), Washington (6.55%)|China (11), United Kingdom (4)||
-| May 2020|Not Set (3.67%), Arlington (2.50%), Columbia (2.10%)|India (313), Canada (221), Australia (199) ||
-| April 2020|Not Set (3.43%), Washington (2.45%), New York (2.44%)|India (265), Nigeria (215), Canada (207) ||
-| March 2020| Washington (3.94%), Not Set (3.54%), Lakewood (3.43%) | United Kingdom (199), Canada (164), South Africa (164)||
-| February 2020| Washington (6.31%), New York (4.67%), Denver (4.13%) | Canada (323), India (309), South Africa (191)||
-| January 2020| Washington (7.08%), Lakewood (5.34%), Not Set (4.56%) | India (365), Canada (273), United Kingdom (205)||
-| December 2019| Washington (5.86%), Lakewood (5.53%), New York (4.71%) | India (315), Japan (184), Canada (140)||
-| November 2019| Washington (7.44%), San Antonio (4.59%), Not Set (3.85%) | United Kingdom (343), Canada (258), India (253)||
-| October 2019| New York (8.04%), Washington (7.69%), Lakewood (5.31%) | Canada (284), India (216), United Kingdom (166)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY20/Locations_102019.pdf) |
-| **FY 2019 Totals**| Washington (6.08%), Herndon (4.26%), Lakewood (4.00%) | India (2,744), Canada (2,213), United Kingdom (1,998) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_FY2019.pdf) |
-| September 2019| Washington (6.00%), New York (5.05%), Herndon (3.72%) | India (321), Canada (172), United Kingdom (139)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_092019.pdf) |
-| August 2019| Lakewood (5.48%), Washington (5.07%), New York (4.62%) | Australia (219), India (196), Canada (136)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_082019.pdf) |
-| July 2019| Washington (12.90%), Herndon (6.91%), New York (5.55%) | India (216), Canada (144), United Kingdom (86)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_072019.pdf) |
-| June 2019| Washington (8.79%), Herndon (8.49%), New York (5.40%) | India (176), Australia (140), Canada (126)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_062019.pdf) |
-| May 2019| Washington (5.18%), Herndon (3.89%), New York (3.35%) | India (321), Canada (192), Australia (186)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_052019.pdf) |
-| April 2019| Herndon (6.14%), Lakewood (5.43%), Washington (4.49%) | Canada (266), India (216), United Kingdom (138)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_042019.pdf) |
-| March 2019| Washington (6.94%), New York (4.04%), Lakewood (3.77%) | United Kingdon (272), Canada (234), China (175)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_032019.pdf) |
-| February 2019| Herndon (5.39%), Washington (4.18%), Lakewood (3.07%) | India (331), United Kingdon (237), Russia (195)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_022019.pdf) |
-| January 2019| Washington (5.23%), New York (3.67%), Bloomfield Township (2.34%) | Canada (289), Ukraine (271), India (263)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_012019.pdf) |
-| December 2018| Washington (4.98%), New York (3.91%), Denver (2.87%) | India (268), Pakistan (148), Canada (123)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_122018.pdf) |
-| November 2018| Lakewood (7.75%), Washington (5.28%), Denver (3.53%) | United Kingdom (262), Canada (252), China (177)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_112018.pdf) |
-| October 2018| Washington (6.23%), Denver (5.42%), Lakewood (4.13%) | United Kingdom (141), India (129), Canada (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Locations_102018.pdf) |
-| **FY 2018 Totals** <br> NRRD portal only | Washington (11.37%), Lakewood (6.52%), Herndon (3.41%) | United Kingdom, Canada, India <br> Note: Could only get sampled country data for the whole FY, so don't have accurate numbers. |  |
-| September 2018| Washington (7.97%), Lakewood (5.44%), Denver (3.34%) | India (183), United Kingdom (141), China (111)| [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY18/Locations_092018.pdf) |
-| August 2018| Herndon (7.26%), Lakewood (6.40%), Washington (6.26%) | United Kingdom (203), India (136), Australia (54) | |
-| July 2018| Washington (11.54%), Lakewood (8.38%), Herndon (6.3%) | United Kingdom (140), India (126), Germany (82) | |
-| June 2018| Washington (11.14%), Herndon (7.97%), Lakewood (5.86%) | Canada (158), Ukraine (155), United Kingdom (152) | |
-| May 2018| Washington (9.28%), Lakewood (5.33%), Beavercreek (3.81%) | Canada (213), United Kingdom (172), Lebanon (118) | |
-| April 2018| Washington (11.91%), Lakewood (4.69%), Beavercreek (3.99%) | India (164), Canada (124), United Kingdom (110) | |
-| March 2018| Washington (14.52%), Lakewood (6.74%), Beavercreek (3.39%) | Canada (104), Philippines (92), Senegal (92) | |
-| February 2018| Washington (15.69%), Lakewood (6.94%), San Francisco (3.59%) | China (136), Philippines (127), India (114) | |
-| January 2018| Washington (16.28%), Lakewood (7.29%), Portland (6.07%) | Bulgaria (180), Ukraine (95), United Kingdom (76) | |
-| December 2017| Washington (12.92%), Lakewood (8.78%), Portland (7.14%) | United Kingdom (48), Philippines (39), India (34) | |
-| November 2017 (NRRD)| Washington (13.96%), Portland (9.28%), Lakewood (9.14%) | Germany (32), United Kingdom (26), Canada (24) | |
-| November 2017 (useiti) | Washington (21.78%), Houston (5.17%), Lakewood (4.95%) | United Kingdom (26), Norway (23), Colombia (22) | |
-| October 2017 (useiti) | Washington (12.91%), San Francisco (6.46%), Lakewood (6.27%) | Colombia (59), United Kingdom (55), Germany (51) | |
 
