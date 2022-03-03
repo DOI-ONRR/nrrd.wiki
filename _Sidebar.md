@@ -50,6 +50,7 @@
 #### Data - Overview and Uploads
 * [Data overview](Data-Overview)
 * [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
+* [Troubleshooting for specific datasets](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#Troubleshooting-for-specific-datasets)
 
 #### Data - Checklists and Templates
 * [Checklists for Reviewing Data](https://github.com/ONRR/nrrd/wiki/Checklists-for-Reviewing-Data)
