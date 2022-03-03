@@ -91,6 +91,16 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Remember your Branch Name - you will need it to fill out the Pull Request.
    * Include the appropriate checklist (those listed below on this page in the appendix) in the Pull Request description, or as a comment.
 
+## Troubleshooting for specific datasets
+
+Some datasets, especially ones that we only get yearly, will have unique issues that need resolving. This is where we will compile known issues in hopes that it will help us resolve problems for the next year.
+
+### Production - Fiscal Year
+Here are issues found in the FY 21 Production dataset:
+* This datasets now includes all of OGOR-B. This means that DORC converted their old data system to OGOR-B data and had to create a new pull utilizing SAS. They are working out the bugs of this new pull.
+* When we get the new dataset, we need to make sure that the data is properly 'rolled up'. Meaning, there should only be one line item per commodity per location per year. If for example, you see multiple line items for the Gulf of Mexico in a given year, the data is not properly rolled up. If the data is not rolled up, we need to go back to DORC and request a new dataset.
+* The volumes now include those with 0. When exporting from SAS to excel, these 0s in the volume column turn into " - ". If these " - " are present, you need to format the volume cells to be numbers with no decimal places.
+
 
 ## Appendix: things to check while reviewing changes
 
