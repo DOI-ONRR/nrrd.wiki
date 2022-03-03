@@ -93,7 +93,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 
 ## Troubleshooting for specific datasets
 
-Some datasets, especially ones that we only get yearly, will have unique issues that need resolving. This is where we will compile known issues in hopes that it will help us resolve problems for the next year.
+Some datasets, especially ones that we only get yearly, will have unique issues that need resolving. This is where we compile known issues in hopes that it will help us resolve problems for the next year.
 
 ### Production - Fiscal Year
 Here are issues found in the FY 21 Production dataset:
