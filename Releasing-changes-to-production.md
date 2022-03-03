@@ -102,6 +102,13 @@ Here are issues found in the FY 21 Production dataset:
 * The volumes now include those with 0. When exporting from SAS to excel, these 0s in the volume column turn into " - ". If these " - " are present, you need to format the volume cells to be numbers with no decimal places.
 * Make sure that the 'land class' and 'land category' columns are in the correct location in the dataset given to us by DORC. It should match the order within the CSV file the following location "Repository > Show in explorer > database > Static > csv > production > fiscal_year_production.csv". When you copy+paste the new data to this CSV file, make sure you keep the column order present.
 
+### Revenue - Federal Revenue by Company
+Here are issues found in the CY21 Federal Revenue by Company dataset:
+* We were uploading this dataset at the same time as FY21 Production...
+* All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY2013-CY2019.CSV"
+* This file name needs to be updated to reflect that the most recent data is CY2021, but since we were having so many issues uploading the FY21 Production data, we decided to hold off. We are unsure if changing the file name will affect the data upload.
+* The data tab within the CSV file also needs to be updated to remove "CY20" from it. Again, this needs to be done next year.
+* There is an excel file in the same location as the CSV. This file does not need updating and should be removed for next year.
 
 ## Appendix: things to check while reviewing changes
 
