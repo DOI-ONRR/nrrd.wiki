@@ -30,6 +30,12 @@
 
 - Content in the '[How it works](https://revenuedata.doi.gov/how-it-works/)' section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
 
+### Designing for Cognitive Disabilities
+
+In designing the site for maximum usability, we keep cognitive disabilities in mind.  Users with cognitive impairments can be limited in the way and manner they receive information from the web. 
+
+Stress and anxiety are often intensified when users fill out forms; revenuedata.doi.gov does not ask users to fill out forms.  To ensure accessibility for users with cognitive disabilities, we follow federal plain language guidelines. Specifics are listed below. 
+
 ### Plain Language
  - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
 
