@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Feb 2022 |15,370|7,855|7,148|
 Jan 2022 |13,886|6,749|5,894|
 Dec 2021 |12,859|5,729|4,966|
 Nov 2021 |16,304|6,887|5,881|
@@ -64,10 +65,12 @@ December 2017|4,864|1,397|961|63|122|28|36|8|18|7|3|9|
 November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|14|8|2|11| 
 November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20|5|2|11| 
 October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11| 
+
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
-Jan 2022|[January 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2022_01.pdf)|
+Feb 2022|[February 2022 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2022_02.pdf)|
+Jan 2022|[January 2022 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2022_01.pdf)|
 Dec 2021|[December 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2021_12.pdf)|
 Nov 2021|[November 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2021_11.pdf)|
 Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/master/nrrd-research/Analytics/FY22/nrrd_2021_10.pdf)|
@@ -111,6 +114,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| February 2022|44|3 (5), gomesa (2)|
 | January 2022|180|3 (5), utah by county (3)|
 | December 2021|180|3 (5), gross domestic product (gdp) (2), lwcf (2)|
 | November 2021|58|3 (5), forms (2), gomesa (2), projection (2), xc2" (2)|
@@ -172,6 +176,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| February 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,069 (24.11%) <br> 1,502 (17.50%) <br> 393 (4.58%) | |
 | January 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,019 (26.92%) <br> 1,527 (20.36%) <br> 408 (5.44%) | |
 | December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,176 (33.37%) <br> 1,446 (22.18%) <br> 461 (7.07%) | |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [AML](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,883 (36.67%) <br> 1,586 (20.17%) <br> 337 (4.29%) | |
@@ -210,6 +215,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| February 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)|973<br>655<br>461| Direct<br>Google<br>Direct| |
 | January 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,384<br>444<br>389| Google<br>Direct<br>Direct| |
 | December 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,357<br>471<br>437| Direct<br>Direct<br>Direct| |
 | November 2021 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|2,086<br>447<br>243| Direct<br>Direct<br>Direct| |
@@ -274,6 +280,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| February 2022|83.70% | 0.89% | 15.41% |  |
 | January 2022|80.64% | 1.36% | 18.00% |  |
 | December 2021|78.90% | 0.91% | 20.20% |  |
 | November 2021|77.11% | 1.39% | 21.49% |  |
@@ -340,6 +347,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| February 2022 |**Chrome (57.70%)**<br>**bitdiscovery (12.03%)** <br>Edge (5.06%) <br>Safari (4.09%) <br>Firefox (2.19%) |**Safari (9.02%)**<br> Chrome (6.94%) <br>| |  
 | January 2022 |**Chrome (51.60%)**<br>**bitdiscovery (14.41%)** <br>Edge (4.81%) <br>Safari (4.72%) <br>Firefox (2.15%) |**Safari (10.65%)**<br> Chrome (7.33%) <br>| |  |
 | December 2021 |**Chrome (44.71%)**<br>**bitdiscovery (18.25%)** <br>Safari (5.41%)<br>Edge (5.04%) <br>Firefox (2.62%) |**Safari (10.97%)**<br> Chrome (9.11%) <br>| |  |
 | November 2021 |**Chrome (50.31%)**<br>bitdiscovery (9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
@@ -395,6 +403,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Feb 2022|248|253|
 |Jan 2022|446|238|
 |Dec 2021|314|129|
 |Nov 2021|462|316|
