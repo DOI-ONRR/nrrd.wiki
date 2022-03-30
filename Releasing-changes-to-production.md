@@ -91,7 +91,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Remember your Branch Name - you will need it to fill out the Pull Request.
    * Include the appropriate checklist (those listed below on this page in the appendix) in the Pull Request description, or as a comment.
 
-## How to upload OGOR-B Data
+## How to upload OGOR-B data
 
 
 
