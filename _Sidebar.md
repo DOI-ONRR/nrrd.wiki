@@ -50,6 +50,7 @@
 #### Data - Overview and Uploads
 * [Data overview](Data-Overview)
 * [How to upload data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
+*[How to upload OGOR-B Data](Releasing-changes-to-production#How-to-upload-OGOR-B-Data)
 * [Troubleshooting for specific datasets](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#Troubleshooting-for-specific-datasets)
 
 #### Data - Checklists and Templates
