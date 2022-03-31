@@ -68,7 +68,7 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 
 The Revenue, Disbursement, and Production data are updated on a monthly basis. Below are directions for properly uploading the data.
 
-1. The Data Display Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
+1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
 1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
@@ -93,7 +93,28 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 
 ## How to upload OGOR-B data
 
+This dataset will be updated on a monthly bases. Below are directions for properly uploading the data.
 
+1. The Open Data, Design and Development Team will receive an email from DORC with the new monthly data attached as an Excel document.
+1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
+1. Save the file onto your computer. 
+1. Open up GitHub desktop:
+   * navigate to the NRRD Repository, 
+   * make sure your current branch is "Dev", and 
+   * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information
+1. Create a new branch in Github desktop. * Give the branch a simple but descriptive name like "upload monthly data"
+1. Within GitHub desktop, click:
+   * Repository > Show in explorer > Static > downloads 
+1. Copy and paste only the new data to both the excel version of the file titled 'OGORB" and to the csv version of the file called "OGORBcsv"
+![image](https://user-images.githubusercontent.com/40175688/161137758-9447f7dd-1e87-4117-b454-c8f85278aa73.png)
+ 
+1. Go to atom then go to src > pages > downloads > production-by-disposition.mdx and update the date with the most recent month and go to file > save. 
+![image](https://user-images.githubusercontent.com/40175688/161137235-4a8baddc-8023-46fe-943a-cb530835e796.png)
+
+1. Then, you need to commit. 
+   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded Nov OGOR B data"
+
+1. Hit the commit button and create a Pull Request. 
 
 ## Troubleshooting for specific datasets
 
