@@ -57,7 +57,7 @@
 * [Design learning resources](Design-learning-resources)
 * [Data visualization examples](Data-Visualization-Examples)
 
-## Content resources
+#### Content resources
 * [Content audits: a (sort-of) guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide)
 * [How to Write a 508 Compliant Email](How-to-Write-a-508-Compliant-Email)
 
@@ -80,3 +80,5 @@
 * [Product management training (2018)](Product-management-training)
 * [Information architecture](Sitemap)
 * [NRRD-flavored Markdown (Jekyll site)](NRRD-flavored-markdown)
+
+For information about about our other website see our <a href="https://github.com/ONRR/onrr.gov-site/wiki">ONRR.gov wiki.
