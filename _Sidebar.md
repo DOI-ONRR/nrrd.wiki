@@ -1,5 +1,5 @@
-### Natural Resource Revenue Data
-#### NRRD Product framing
+### Natural Resources Revenue Data
+#### NRRD product framing
 * [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-framing#our-vision)
 * [User scenarios](Product-framing#key-scenarios)
@@ -11,17 +11,17 @@
 * [Technical Overview](Technical-Overview)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [Releasing changes](Releasing-changes-to-production)
-* [Github Labels](Github-Labels)
+* [Github labels](Github-Labels)
 
-#### Data - Overview and Uploads
+#### Data overview and uploads
 * [Data overview](Data-Overview)
 * [How to upload monthly data](Releasing-changes-to-production#how-to-upload-monthly-datasets)
 * [How to upload OGOR-B Data](Releasing-changes-to-production#How-to-upload-OGOR-B-Data)
 * [Troubleshooting for specific datasets](Releasing-changes-to-production#Troubleshooting-for-specific-datasets)
 
-#### Data - Checklists and Templates
-* [Checklists for Reviewing Data](Checklists-for-Reviewing-Data)
-* [PowerBI Templates](PowerBI-Templates)
+#### Data checklists and templates
+* [Checklists for reviewing data](Checklists-for-Reviewing-Data)
+* [PowerBI templates](PowerBI-Templates)
 
 #### Content guidance
 * [Content style guide](Content-style-guide)
@@ -59,7 +59,7 @@
 
 #### Content resources
 * [Content audits: a (sort-of) guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide)
-* [How to Write a 508 Compliant Email](How-to-Write-a-508-Compliant-Email)
+* [How to write a 508 compliant email](How-to-Write-a-508-Compliant-Email)
 
 ### Archive
 * [Data catalog](Data-Catalog)
@@ -80,5 +80,8 @@
 * [Product management training (2018)](Product-management-training)
 * [Information architecture](Sitemap)
 * [NRRD-flavored Markdown (Jekyll site)](NRRD-flavored-markdown)
+
+
+***
 
 For information about about our other website see our <a href="https://github.com/ONRR/onrr.gov-site/wiki">ONRR.gov wiki.
