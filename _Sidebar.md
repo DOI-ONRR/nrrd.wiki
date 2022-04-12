@@ -1,45 +1,11 @@
-#### Product framing
+### Natural Resource Revenue Data
+#### NRRD Product framing
 * [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-framing#our-vision)
 * [User scenarios](Product-framing#key-scenarios)
 * [What we're _not_ trying to do](Product-framing#what-we-are-not-trying-to-do)
 * [Product risks](Product-framing#risks)
 * [Prioritization scale](Prioritization-Scale)
-
-#### How we work
-* [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
-* [Onboarding checklist](Onboarding-checklist)
-* [Working as a distributed team](Basics-for-making-distributed-work-work)
-* [Planning and organizing our work](Planning-and-organizing-our-work)
-* [Sample retro doc](Sample-retro-doc)
-
-#### Measurement and evaluation
-* [Goals and metrics](Goals-and-metrics)
-  * [Checking load time performance](Checking-load-time-performance)
-* [Analytics](Analytics)
-  * [Analytics archive](analytics-archive)
-* [DAP templates & instructions](Analytics-Reports)
-* [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
-
-#### Writing & content management
-* [Content style guide](Content-style-guide)
-* [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
-* [Content audits: a (sort-of) guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide)
-* [How to Write a 508 Compliant Email](How-to-Write-a-508-Compliant-Email)
-
-#### Design & user research processes
-* [User centered design process](User-Centered-Design-Process)
-* [Research norms and processes](Research-norms-and-processes) 
-* [Design Standards](Design-Standards)
-* [Usability testing process](Usability-Testing-Process)
-* [Observing user research](Observing-user-research)
-* [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
-* [Shaping process](Shaping-Process)
-
-#### Design resources
-* [Little rules for designing with data](Little-rules-for-designing-with-data)
-* [Design learning resources](Design-learning-resources)
-* [Data visualization examples](Data-Visualization-Examples)
 
 #### Development
 * [Technical Overview](Technical-Overview)
@@ -57,7 +23,45 @@
 * [Checklists for Reviewing Data](Checklists-for-Reviewing-Data)
 * [PowerBI Templates](PowerBI-Templates)
 
-#### Archive
+#### Content guidance
+* [Content style guide](Content-style-guide)
+* [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
+
+#### Measurement and evaluation
+* [Goals and metrics](Goals-and-metrics)
+  * [Checking load time performance](Checking-load-time-performance)
+* [Analytics](Analytics)
+  * [Analytics archive](analytics-archive)
+* [DAP templates & instructions](Analytics-Reports)
+* [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
+
+### Open Data, Design, and Development (ODDD) Team Processes
+#### How we work
+* [Joining the team](Joining-the-Natural-Resources-Revenue-Data-project-team)
+* [Onboarding checklist](Onboarding-checklist)
+* [Working as a distributed team](Basics-for-making-distributed-work-work)
+* [Planning and organizing our work](Planning-and-organizing-our-work)
+* [Sample retro doc](Sample-retro-doc)
+
+#### Design & user research processes
+* [User centered design process](User-Centered-Design-Process)
+* [Research norms and processes](Research-norms-and-processes) 
+* [Design Standards](Design-Standards)
+* [Usability testing process](Usability-Testing-Process)
+* [Observing user research](Observing-user-research)
+* [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
+* [Shaping process](Shaping-Process)
+
+#### Design resources
+* [Little rules for designing with data](Little-rules-for-designing-with-data)
+* [Design learning resources](Design-learning-resources)
+* [Data visualization examples](Data-Visualization-Examples)
+
+## Content resources
+* [Content audits: a (sort-of) guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide)
+* [How to Write a 508 Compliant Email](How-to-Write-a-508-Compliant-Email)
+
+### Archive
 * [Data catalog](Data-Catalog)
   * [Federal revenue by location](Data-Catalog#federal-revenue)
   * [Federal revenue by company](Data-Catalog#company-revenue)
