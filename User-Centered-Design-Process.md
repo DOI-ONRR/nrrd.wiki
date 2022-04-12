@@ -1,6 +1,6 @@
 # Process Diagram
 This is the high level process to ensure we're designing with our users.  See sections below for details about each step.
-![Following best practices and to be compliant with the 21st IDEA act,  we base our website design for both of our websites on users. The user-centered design process is ongoing, it never ends. It starts by understanding problems based on previous user research, data requests or analytics. We then shape solutions by putting ourselves in the shoes of the users. Then we build and validate products using agile processes. We repeat and iterate as we learn more about users. More details of each step that are conveyed in the diagram are in text form below.](https://github.com/ONRR/research/blob/master/assets/img/UCD%20Process.png)
+![Following best practices and to be compliant with the 21st IDEA act,  we base our website design for both of our websites on users. The user-centered design process is ongoing, it never ends. It starts by understanding problems based on previous user research, data requests or analytics. We then shape solutions by putting ourselves in the shoes of the users. Then we build and validate products using agile processes. We repeat and iterate as we learn more about users. More details of each step that are conveyed in the diagram are in text form below.](https://github.com/ONRR/research/blob/master/assets/img/UCD%20Process.jpg)
 # Understand Problems
 Clearly identify problems to ensure we're solving for real user needs.
 ## Identify problems
