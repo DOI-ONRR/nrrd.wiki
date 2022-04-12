@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png" alt="Bison between two angle brackets"/>
 </p>
 
-<p align="center"><em>This wiki is home to our documentation for <a href="https://revenuedata.doi.gov/">Natural Resources Revenue Data</a>.</em></p>
+<p align="center"><em>This wiki is home to our documentation for <a href="https://revenuedata.doi.gov/">Natural Resources Revenue Data</a> and details about or processes.</em></p>
 
 ## Principles
 
