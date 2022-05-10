@@ -1,7 +1,10 @@
 # DAP templates
 If you have a DAP account, you can use these links to import our NRRD Portal reports. Select DOI Agency Profile when prompted for a profile during the import process.
 
-## Dashboard
+## Analytics Home
+https://analytics.google.com/analytics/web/#/report-home/a33523145w60822123p65366693
+
+## Dashboard Report
 https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw
 
 ## Custom reports
