@@ -1,7 +1,7 @@
 # Instructions for using the PowerBI Templates to check data
 
 ## Revenue
-## 1. Access the tools you need to open .pbix files
+### 1. Access the tools you need to open .pbix files
 To open any .pbix file to cross check data validation, download [**Microsoft Power BI Desktop**](https://www.microsoft.com/en-us/download/details.aspx?id=58494) and download the appropriate version for your computer. For Windows PC users, you will most likely need to download the PBIDesktopSetup for x64 platform (photo below). Currently, Power BI does not run on Mac OS devices.
 
 <p align="center">
@@ -10,25 +10,25 @@ To open any .pbix file to cross check data validation, download [**Microsoft Pow
 
 If you need a quick and easy tutorial for installing and running Power BI, you can follow the following: [**Install and Run Power BI Desktop**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#install-and-run-power-bi-desktop).
 
-## 2. Navigating Power BI
+### 2. Navigating Power BI
 Once you have Power BI desktop downloaded, you can get better acquainted with the basics of Power BI by using the general [**tutorial**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started). This should get you up to speed with everything.
 
 The [**Connect to Data**](https://docs.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started#connect-to-data) section will be especially useful. 
 
-## 3. Open a .pbix File 
+### 3. Open a .pbix File 
 Once you are comfortable with Power BI basics, you can start viewing any .pbix file by double clicking on the file that you saved within your computer. PowerBI templates are saved within the NRRD - Data folder on Microsoft Teams [here](https://teams.microsoft.com/_#/files/General?groupId=81f624a1-bcde-4f77-ba3b-69c787c88ed3&threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=PowerBI%2520Templates&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates). For a data validation template, you should see the following once it opens:
 
 ![](https://github.com/ONRR/research/blob/c070f5c2b54ac6eff41c37e0f07f40c1b1d6c749/assets/img/PowerBI_wiki/Data_validation_template.png)
 
-### 3.1 Types of Power BI Temples
+#### 3.1 Types of Power BI Temples
 So far, we have the following Power BI templates available:
 * Revenue -  path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Revenue&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FRevenue) 
 * Production - path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Production&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FProduction)
 
 Each of these templates are located within specific folders and will have the corresponding excel file in it.
 
-## 4. Navigating the data validation template
-### 4.1 Pages
+### 4. Navigating the data validation template
+#### 4.1 Pages
 * This template has two reports that are viewed as **Pages** at the bottom. For this example, we are viewing the Raw Data vs. Monthly Downloaded:
 
 <p align="center">
@@ -40,7 +40,7 @@ Each of these templates are located within specific folders and will have the co
   <img src="https://github.com/ONRR/research/blob/6a13d48369745ef961e6239925a3b704e7f6980e/assets/img/PowerBI_wiki/Pages%20of%20the%20Template_New%20Page.png" alt="Add Page"/>
 
 
-### 4.1. Tables and Filters
+#### 4.1. Tables and Filters
 There are two tables within this report example. Using filters, you will be able to validate raw data (Top Table) with downloaded data (Bottom Table).
 
 Filters are found on both the left- and right-hand side 
@@ -58,7 +58,7 @@ Filters are found on both the left- and right-hand side
 
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
-### 4.2. Fields
+#### 4.2. Fields
 The **Fields** are found on the right of the page
 
 <p align="center">
@@ -79,7 +79,7 @@ You can see what CSV columns you are using by click on the tables. For example, 
 <img src="https://github.com/ONRR/research/blob/ac9734edda3b133136d484fa30567f0d5b4e11b4/assets/img/PowerBI_wiki/Data_validation_template_TableDataSource.png" alt="Table and Field Data Source"/>
 </p>
 
-### 4.3. Viewing and Changing the Data Source
+#### 4.3. Viewing and Changing the Data Source
 To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**
 
 <p align="center">
@@ -96,17 +96,17 @@ You can change your data source by clicking on the file that you want to change,
 <img src="https://github.com/ONRR/research/blob/4f764abcc7301276d835bf818a8272c99f39435a/assets/img/PowerBI_wiki/Data_validation_template_ApplyChanges.png" alt="Apply Changes"/>
 </p>
 
-### 4.4. Using CTRL + Click to Activate Buttons or Select Multiple Attributes
-#### 4.4.1 Buttons
+#### 4.4. Using CTRL + Click to Activate Buttons or Select Multiple Attributes
+##### 4.4.1 Buttons
 * Within the **Production** Power BI template, there are two buttons (located top-right of the template) that correspond to "Monthly Production" and "Yearly Production", respectively. 
 * To activate these buttons, you can hold down the control (CTRL) and click on the button. Make sure you are holding down the CTRL key.
 
-#### 4.4.2 Rows in Tables + Charts
+##### 4.4.2 Rows in Tables + Charts
 * To select more than one row in either a table, you do the same as in 4.4.1. You will need to hold down on the CTRL key and then click on the desired rows.
 * For charts, do the same for each pie slice, line, or bar to highlight it.
 
-## 5. Trouble-shooting common issues within the Power BI template
-### 5.1. Resetting Filters Using the Clear Selections Tool
+### 5. Trouble-shooting common issues within the Power BI template
+#### 5.1. Resetting Filters Using the Clear Selections Tool
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the the top right-hand side of each filter. 
   
 <p align="center">
@@ -115,7 +115,7 @@ You can change your data source by clicking on the file that you want to change,
 
 * Once you click on **Clear Selections** the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
 
-### 5.2. What to do when Refreshing Data Fails Out
+#### 5.2. What to do when Refreshing Data Fails Out
 * At times when you refresh your data, you will get the following error window:
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/44ff3ba8e933e3a7a94990ec329017a818345927/assets/img/PowerBI_wiki/Data_validation_template_FailedRefresh.png" alt="Failed Refresh"/>
@@ -135,5 +135,5 @@ You can change your data source by clicking on the file that you want to change,
 <img src="https://github.com/ONRR/research/blob/31c64c42e0cf2223736702559bd0c60331a5f72c/assets/img/PowerBI_wiki/Data_validation_template_FileErrorDesktop.png" alt="File Path Changed" width="800" height="500"/>
 </p>
 
-## 6. Data Validation
+### 6. Data Validation
 Data Validation using Power BI templates is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing.
