@@ -24,6 +24,7 @@ Once you are comfortable with Power BI basics, you can start viewing any .pbix f
 So far, we have the following Power BI templates available:
 * Revenue -  path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Revenue&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FRevenue) 
 * Production - path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19%3A34f9f9ee6b0441dbacab56bfd552f819%40thread.skype&ctx=channel&context=Production&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FProduction)
+* Disbursements - path within NRRD Data Folder [here](https://teams.microsoft.com/_#/files/General?threadId=19:34f9f9ee6b0441dbacab56bfd552f819@thread.skype&ctx=channel&context=Disbursements&rootfolder=%252Fsites%252FNRRD%252FShared%2520Documents%252FGeneral%252FNRRD%252FData%252FPowerBI%2520Templates%252FDisbursements)
 
 Each of these templates are located within specific folders and will have the corresponding excel file in it.
 
@@ -73,7 +74,7 @@ The **Fields** are found on the right of the page
 " alt=" Expanded Fields"/>
 </p>
 
-You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
+You can see what CSV columns you are using by clicking on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
 
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/ac9734edda3b133136d484fa30567f0d5b4e11b4/assets/img/PowerBI_wiki/Data_validation_template_TableDataSource.png" alt="Table and Field Data Source"/>
@@ -137,3 +138,10 @@ You can change your data source by clicking on the file that you want to change,
 
 ### 6. Data Validation
 Data Validation using Power BI templates is simple. Update the data source for both **Downloaded** and **Raw** revenue data, respectively. Follow the corresponding checklist for revenue datasets and start comparing.
+
+## Disbursements
+### 1. Follow steps 1 - 3
+You should view a similar display of Power BI as shown below:
+<p align="center">
+***INSERT***
+ 
