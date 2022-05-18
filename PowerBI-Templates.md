@@ -143,5 +143,9 @@ Data Validation using Power BI templates is simple. Update the data source for b
 ### 1. Follow steps 1 - 3
 You should view a similar display of Power BI as shown below:
 <p align="center">
-***INSERT***
+***INSERT 1st pic here***
+
+### 4. Navigating the data validation template
+## 4.1 Pages
+
  
