@@ -149,6 +149,7 @@ You should view a similar display of Power BI as shown below:
 ### 4.1 Pages
 *This template has one report that are viewed as Pages at the bottom. 
 pic 2
+
 *You can add new pages to your report by selecting "New Page" or the plus sign
 pic 3
 
