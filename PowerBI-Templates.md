@@ -162,5 +162,19 @@ Filters are found on both the left- and right-hand side
 * The filters on the left-hand side (Web Downloaded Data) are connected to the downloaded monthly_disbursements (.CSV file) which can be obtained from: https://revenuedata.doi.gov/downloads/disbursements-by-month/
 * Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the January 2022.
 
+<p align="center">
+pic 4
+
+* To compare and validate two datasets, you will need to make sure the **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 1/1/2022 and 1/31/2021 (as in the photo below).
+
+<p align="center">
+pic 5
+
+**User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
+
+### 4.2 Fields
+The **Fields** are found on the right of the page
+<p align="center">
+pic 6
 
 
