@@ -153,13 +153,13 @@ You should view a similar display of Power BI as shown below:
 * This template has one report that are viewed as **Pages** at the bottom. 
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture2.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture2.png" alt="Picture2"/>
 </p>
 
 * You can add new pages to your report by selecting "New Page" or the plus sign.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture3.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture3.png" alt="Picture3"/>
 </p>
 
 #### 4.2 Tables and Filters
@@ -191,7 +191,7 @@ The **Fields** are found on the right of the page:
 * You can further expand to explore each item by clicking on the > symbol immediately on the left of the item title. This will show each column that the CSV file has:
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture7.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture7.png" alt="Picture7"/>
 </p>
 
 You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
@@ -219,7 +219,7 @@ corresponds to the raw data file.
 You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture10.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture10.png" alt="Picture10"/>
 </p>
 
 ### 5. Trouble-shooting common issues within the Power BI template
@@ -227,7 +227,7 @@ You can change your data source by clicking on the file that you want to change,
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the top right-hand side of each filter.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture11.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture11.png" alt="Picture11/>
 </p>
 
 * Once you click on *Clear Selections* the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
