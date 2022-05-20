@@ -196,10 +196,10 @@ pic 9 combo
 
 The order does not correspond to the order that you see in the Fields pane. However, for this example report the file names correspond to the names found in the Field:
 
-*CSV Monthly Revenue = monthly_disbursements_downloaded_data (jan).csv
+* CSV Monthly Revenue = monthly_disbursements_downloaded_data (jan).csv
 corresponds to the downloaded data file.
 
-*CSV Raw Data Monthly = web_upload_disbursements_raw (jan) .csv 
+* CSV Raw Data Monthly = web_upload_disbursements_raw (jan) .csv 
 corresponds to the raw data file.
 
 You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
@@ -213,7 +213,7 @@ pic 10
 <p align="center">
 pic 11
 
-*Once you click on *Clear Selections* the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
+* Once you click on *Clear Selections* the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
 
 ### 5.2 Resetting Filters Using the Reset Button
 * Toggling different the dates or other filters can produce different numbers between the bottom and top tables. A simple quick fix would be to click the yellow reset view button at the top right corner to revert to the original filtered view.
@@ -223,6 +223,7 @@ pic 12
 
 ### 5.3 What to do when Refreshing Data Fails Out
 * Follow steps 5.2 and 6 from the **Revenue** section as needed to resolve any issues. Follow 5.2 while considering the file names mentioned in this section or as applicable in the manner that the user has placed the files’ location/file names in their own pc.
+
 **Note:** You’ll likely see two flags since there are only two CSV files in this Disbursements Power BI template and section.
 
 
