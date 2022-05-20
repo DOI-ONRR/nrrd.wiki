@@ -146,7 +146,7 @@ You should view a similar display of Power BI as shown below:
 ***INSERT 1st pic here***
 
 ### 4. Navigating the data validation template
-### 4.1 Pages
+#### 4.1 Pages
 * This template has one report that are viewed as **Pages** at the bottom. 
 <p align="center">
 pic 2
@@ -155,7 +155,7 @@ pic 2
 <p align="center">
 pic 3
 
-### 4.2 Tables and Filters
+#### 4.2 Tables and Filters
 There are two tables within this report example. Using filters, you will be able to validate downloaded data (Top Table) with raw data (Bottom Table).
 
 Filters are found on both the left- and right-hand side:
@@ -172,7 +172,7 @@ pic 5
 
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
-### 4.2 Fields
+#### 4.3 Fields
 The **Fields** are found on the right of the page:
 <p align="center">
 pic 6
@@ -188,7 +188,7 @@ You can see what CSV columns you are using by click on the tables. For example, 
 <p align="center">
 pic 8 combo
 
-### 4.3 Viewing and Changing the Data Source
+#### 4.4 Viewing and Changing the Data Source
 To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**.
 
 <p align="center">
@@ -207,7 +207,8 @@ You can change your data source by clicking on the file that you want to change,
 <p align="center">
 pic 10
 
-### 5.1 Resetting Filters Using the Clear Selections Tool
+### 5. Trouble-shooting common issues within the Power BI template
+#### 5.1 Resetting Filters Using the Clear Selections Tool
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the top right-hand side of each filter.
 
 <p align="center">
@@ -215,15 +216,15 @@ pic 11
 
 * Once you click on *Clear Selections* the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
 
-### 5.2 Resetting Filters Using the Reset Button
+#### 5.2 Resetting Filters Using the Reset Button
 * Toggling different the dates or other filters can produce different numbers between the bottom and top tables. A simple quick fix would be to click the yellow reset view button at the top right corner to revert to the original filtered view.
 
 <p align="center">
 pic 12
 
-### 5.3 What to do when Refreshing Data Fails Out
+#### 5.3 What to do when Refreshing Data Fails Out
 * Follow steps 5.2 and 6 from the **Revenue** section as needed to resolve any issues. Follow 5.2 while considering the file names mentioned in this section or as applicable in the manner that the user has placed the files’ location/file names in their own pc.
 
 * **Note:** You’ll likely see two flags since there are only two CSV files in this Disbursements Power BI template and section.
-## 6. Data Validation
+### 6. Data Validation
 * Follow step 6 from the **Revenue** section as needed to resolve any issues while considering relevant files/applicable buttons.
