@@ -151,12 +151,16 @@ You should view a similar display of Power BI as shown below:
 ### 4. Navigating the data validation template
 #### 4.1 Pages
 * This template has one report that are viewed as **Pages** at the bottom. 
+
 <p align="center">
-pic 2
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture2.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 * You can add new pages to your report by selecting "New Page" or the plus sign.
+
 <p align="center">
-pic 3
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture3.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 #### 4.2 Tables and Filters
 There are two tables within this report example. Using filters, you will be able to validate downloaded data (Top Table) with raw data (Bottom Table).
@@ -166,36 +170,43 @@ Filters are found on both the left- and right-hand side:
 * Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the January 2022.
 
 <p align="center">
-pic 4
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture4.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 * To compare and validate two datasets, you will need to make sure the **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 1/1/2022 and 1/31/2021 (as in the photo below).
 
 <p align="center">
-pic 5
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture5.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
 #### 4.3 Fields
 The **Fields** are found on the right of the page:
 <p align="center">
-pic 6
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture6.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 * You will see that there are 2 items within the **Fields** section. These correspond to the data sources that you have connected to. For this template, we have connected to 2 CSV files.
 * You can further expand to explore each item by clicking on the > symbol immediately on the left of the item title. This will show each column that the CSV file has:
 
 <p align="center">
-pic 7 combo
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture7.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
 
 <p align="center">
-pic 8 combo
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture8.png" alt="File Path Changed" width="800" height="500"/>
+</p>
+
 
 #### 4.4 Viewing and Changing the Data Source
 To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**.
 
 <p align="center">
-pic 9 combo
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture9.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 The order does not correspond to the order that you see in the Fields pane. However, for this example report the file names correspond to the names found in the Field:
 
@@ -208,14 +219,16 @@ corresponds to the raw data file.
 You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
 
 <p align="center">
-pic 10
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture10.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 ### 5. Trouble-shooting common issues within the Power BI template
 #### 5.1 Resetting Filters Using the Clear Selections Tool
 * You will sometimes run into the issue of not being able to adjust specific **Dates** within the Web Downloaded filters section. This can occur at times when you switch data sources. This issue can be resolved using the **Clear Selections Tool** that is shaped like an eraser and found within the top right-hand side of each filter.
 
 <p align="center">
-pic 11
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture11.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 * Once you click on *Clear Selections* the filter should reset and all dates available from the web-downloaded dataset you have connected to will be seen.
 
@@ -223,7 +236,8 @@ pic 11
 * Toggling different the dates or other filters can produce different numbers between the bottom and top tables. A simple quick fix would be to click the yellow reset view button at the top right corner to revert to the original filtered view.
 
 <p align="center">
-pic 12
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture12.png" alt="File Path Changed" width="800" height="500"/>
+</p>
 
 #### 5.3 What to do when Refreshing Data Fails Out
 * Follow steps 5.2 and 6 from the **Revenue** section as needed to resolve any issues. Follow 5.2 while considering the file names mentioned in this section or as applicable in the manner that the user has placed the files’ location/file names in their own pc.
