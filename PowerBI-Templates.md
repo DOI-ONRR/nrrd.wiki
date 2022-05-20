@@ -224,4 +224,6 @@ pic 12
 ### 5.3 What to do when Refreshing Data Fails Out
 * Follow steps 5.2 and 6 from the **Revenue** section as needed to resolve any issues. Follow 5.2 while considering the file names mentioned in this section or as applicable in the manner that the user has placed the files’ location/file names in their own pc.
 
-**Note:** You’ll likely see two flags since there are only two CSV files in this Disbursements Power BI template and section.
+* **Note:** You’ll likely see two flags since there are only two CSV files in this Disbursements Power BI template and section.
+## 6. Data Validation
+* Follow step 6 from the **Revenue** section as needed to resolve any issues while considering relevant files/applicable buttons.
