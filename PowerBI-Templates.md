@@ -147,17 +147,20 @@ You should view a similar display of Power BI as shown below:
 
 ### 4. Navigating the data validation template
 ### 4.1 Pages
-*This template has one report that are viewed as Pages at the bottom. 
+This template has one report that are viewed as **Pages** at the bottom. 
 
 pic 2
 
-*You can add new pages to your report by selecting "New Page" or the plus sign
+You can add new pages to your report by selecting "New Page" or the plus sign
 
 pic 3
 
 ### 4.2 Tables and Filters
 There are two tables within this report example. Using filters, you will be able to validate downloaded data (Top Table) with raw data (Bottom Table).
 
+Filters are found on both the left- and right-hand side
+* The filters on the left-hand side (Web Downloaded Data) are connected to the downloaded monthly_disbursements (.CSV file) which can be obtained from: https://revenuedata.doi.gov/downloads/disbursements-by-month/
+* Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the January 2022.
 
 
 
