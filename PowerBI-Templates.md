@@ -151,14 +151,14 @@ You should view a similar display of Power BI as shown below:
 <p align="center">
 pic 2
 
-* You can add new pages to your report by selecting "New Page" or the plus sign
+* You can add new pages to your report by selecting "New Page" or the plus sign.
 <p align="center">
 pic 3
 
 ### 4.2 Tables and Filters
 There are two tables within this report example. Using filters, you will be able to validate downloaded data (Top Table) with raw data (Bottom Table).
 
-Filters are found on both the left- and right-hand side
+Filters are found on both the left- and right-hand side:
 * The filters on the left-hand side (Web Downloaded Data) are connected to the downloaded monthly_disbursements (.CSV file) which can be obtained from: https://revenuedata.doi.gov/downloads/disbursements-by-month/
 * Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the January 2022.
 
@@ -173,8 +173,11 @@ pic 5
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
 
 ### 4.2 Fields
-The **Fields** are found on the right of the page
+The **Fields** are found on the right of the page:
 <p align="center">
 pic 6
+
+* You will see that there are 2 items within the Fields section. These correspond to the data sources that you have connected to. For this template, we have connected to 2 CSV files.
+* You can further expand to explore each item by clicking on the > symbol immediately on the left of the item title. This will show each column that the CSV file has:
 
 
