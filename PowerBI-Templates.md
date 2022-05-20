@@ -183,7 +183,7 @@ pic 6
 <p align="center">
 pic 7 combo
 
-You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the "CSV Monthly Revenue - Downloaded Data".
+You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
 
 <p align="center">
 pic 8 combo
