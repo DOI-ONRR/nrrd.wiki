@@ -145,7 +145,7 @@ You should view a similar display of Power BI as shown below:
 <p align="center">
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/761c349c482bfa9f5f7c62670633d00da78e3c5f/assets/img/PowerBI_wiki/Picture1v3.png" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/761c349c482bfa9f5f7c62670633d00da78e3c5f/assets/img/PowerBI_wiki/Picture1v4.png" width="800" height="500"/>
 </p>
 
 ### 4. Navigating the data validation template
