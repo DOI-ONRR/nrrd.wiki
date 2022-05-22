@@ -167,13 +167,13 @@ There are two tables within this report example. Using filters, you will be able
 
 Filters are found on both the left- and right-hand side:
 * The filters on the left-hand side (Web Downloaded Data) are connected to the downloaded monthly_disbursements (.CSV file) which can be obtained from: https://revenuedata.doi.gov/downloads/disbursements-by-month/
-* Filters on the right hand side (Raw Data) are connected to the raw revenue data for a specific month. From the photo below, the revenue data corresponds to the January 2022.
+* Filters on the right hand side (Raw Data) are connected to the raw disbursements data for a specific month. From the photo below, the disbursements data corresponds to the January 2022.
 
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture4.png" alt="File Path Changed" width="800" height="500"/>
 </p>
 
-* To compare and validate two datasets, you will need to make sure the **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 1/1/2022 and 1/31/2021 (as in the photo below).
+* To compare and validate two datasets, you will need to make sure the **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 1/1/2021 and 1/31/2021 (as in the photo below).
 
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture5.png" alt="File Path Changed" width="800" height="500"/>
