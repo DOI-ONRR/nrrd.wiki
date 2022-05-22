@@ -143,7 +143,7 @@ Data Validation using Power BI templates is simple. Update the data source for b
 ### 1. Follow steps 1 - 3
 You should view a similar display of Power BI as shown below:
 <p align="center">
-***INSERT 1st pic here***
+
 <p align="center">
 <img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture1.png" alt="File Path Changed" width="800" height="500"/>
 </p>
