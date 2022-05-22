@@ -153,7 +153,7 @@ You should view a similar display of Power BI as shown below:
 * This template has one report that are viewed as **Pages** at the bottom. 
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture2.png" alt="Picture2"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture2.png" width="466" height="89"/>
 </p>
 
 * You can add new pages to your report by selecting "New Page" or the plus sign.
