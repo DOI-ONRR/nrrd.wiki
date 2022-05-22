@@ -159,7 +159,7 @@ You should view a similar display of Power BI as shown below:
 * You can add new pages to your report by selecting "New Page" or the plus sign.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture3.png" alt="Picture3"/>
+<img src="https://github.com/ONRR/research/blob/fb8932cfa3202ec3bb47a96dc1de79c51919fa4b/assets/img/PowerBI_wiki/Picture3v2.png"/>
 </p>
 
 #### 4.2 Tables and Filters
