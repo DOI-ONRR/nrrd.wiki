@@ -205,7 +205,7 @@ You can see what CSV columns you are using by click on the tables. For example, 
 To change the source of **Downloaded** and **Raw Data**, you go to **File > Options and settings > Data source settings**.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/b9ec0b288db8b383d6a8cc8283d456ce2e644adb/assets/img/PowerBI_wiki/Picture9v3.png"/>
+<img src="https://github.com/ONRR/research/blob/b9ec0b288db8b383d6a8cc8283d456ce2e644adb/assets/img/PowerBI_wiki/Picture9v3.png" width="751" height="160"/>
 </p>
 
 The order does not correspond to the order that you see in the Fields pane. However, for this example report the file names correspond to the names found in the Field:
