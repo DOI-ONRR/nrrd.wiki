@@ -176,7 +176,7 @@ Filters are found on both the left- and right-hand side:
 * To compare and validate two datasets, you will need to make sure the **Date** filter from Web Downloaded Data aligns with the specific raw monthly dataset. For the specific template we have, you need to set the dates to 1/1/2021 and 1/31/2021 (as in the photo below).
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/c038a8e2ed27e458e4b15ad6f2d077aa679a7fef/assets/img/PowerBI_wiki/Picture5v2.png" />
+<img src="https://github.com/ONRR/research/blob/71cd608ef1b579b4824fe65e71d31394ff616ecb/assets/img/PowerBI_wiki/Picture5v3.png" />
 </p>
 
 **User tip:** You will have to make sure that you clear the **Date** filter for web downloaded data as it can cause troubles adjusting dates when the data source is changed. Check **Section 5.1** for information on how to reset these filters.
