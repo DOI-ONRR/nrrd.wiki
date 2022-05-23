@@ -219,7 +219,7 @@ corresponds to the raw data file.
 You can change your data source by clicking on the file that you want to change, and then clicking on **Change Source**. This will prompt you to choose the file from your computer as needed. Following this, click on **Ok** and then **Close**. You will then need to **apply changes** and you will see this notice near the top of the Power BI report.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture10.png" alt="Picture10"/>
+<img src="https://github.com/ONRR/research/blob/d3af1dea97d2ef42b7d51f54780f0b2c3dae9743/assets/img/PowerBI_wiki/Picture10v2.png"/>
 </p>
 
 ### 5. Trouble-shooting common issues within the Power BI template
