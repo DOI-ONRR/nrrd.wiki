@@ -197,7 +197,7 @@ The **Fields** are found on the right of the page:
 You can see what CSV columns you are using by click on the tables. For example, if you click on the top table of this report you can see that it is linked to the second item within the Fields section or the **"CSV Monthly Revenue - Downloaded Data"**.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/c038a8e2ed27e458e4b15ad6f2d077aa679a7fef/assets/img/PowerBI_wiki/Picture8v2.png" alt="File Path Changed" width="800" height="500"/>
+<img src="https://github.com/ONRR/research/blob/c038a8e2ed27e458e4b15ad6f2d077aa679a7fef/assets/img/PowerBI_wiki/Picture8v2.png"/>
 </p>
 
 
