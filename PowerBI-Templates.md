@@ -236,7 +236,7 @@ You can change your data source by clicking on the file that you want to change,
 * Toggling different the dates or other filters can produce different numbers between the bottom and top tables. A simple quick fix would be to click the yellow reset view button at the top right corner to revert to the original filtered view.
 
 <p align="center">
-<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture12.png" alt="Picture12"/>
+<img src="https://github.com/ONRR/research/blob/7afeee46a0809d2547b72447645edf2112027528/assets/img/PowerBI_wiki/Picture12.png" alt="Picture12" width="229" height="139"//>
 </p>
 
 #### 5.3 What to do when Refreshing Data Fails Out
