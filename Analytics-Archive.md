@@ -1,7 +1,7 @@
 This page reflects analytics we are no longer tracking.
 
 ## Page Views & Users by User Type
-![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
+![Users by type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
 
 Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
 
