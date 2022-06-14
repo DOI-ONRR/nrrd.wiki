@@ -8,10 +8,11 @@ Type | Source | Commodities | Geography | Years
 [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/) | ONRR | _all_ | Federal (states & counties), Native American (without geography) | 2003-Most recent month
 [Revenue by Fiscal Year](https://revenuedata.doi.gov/downloads/revenue/) | ONRR | _all_ | Federal (states & counties), Native American (without geography) | 2003-2021
 [Revenue by Calendar Year](https://revenuedata.doi.gov/downloads/revenue/) | ONRR | _all_ | Federal (states & counties), Native American (without geography) | 2003-2021
+[Historical Revenue by Calendar Year](https://revenuedata.doi.gov/downloads/revenue/) | ONRR | _all_ | Federal (states & counties), Native American (without geography) | 1982-2002
 [Federal Revenue by Company](https://revenuedata.doi.gov/downloads/federal-revenue-by-company/) | ONRR | _all_ | _N/A_ | 2013-2021
 [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/) | ONRR | _all_ | States, counties (for geothermal)| October 2018-Most recent month
 [Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | States | 2003-2021
-
+[Historical Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | States | 1982-2002
 ## Features List
 ### Homepage - Revenue
 Feature | Dataset Used | Link 
@@ -19,16 +20,16 @@ Feature | Dataset Used | Link
 Yearly - Fiscal Year | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
 Yearly - Calendar Year | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
 Monthly - Most Recent 12 Months | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
-Monthly - Fiscal Year 202 | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
-Monthly - Calendar Year 2020 | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
+Monthly - Fiscal Year 2022 | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
+Monthly - Calendar Year 2021 | Consolidated Revenue | [Revenue by Month](https://revenuedata.doi.gov/downloads/revenue/)
 
 ### Homepage - Disbursements
 Feature | Dataset Used | Link | Notes
 :--- | :----- | :---------- | :-------- 
 Yearly - Fiscal Year | Monthly Disbursements and Fiscal Year Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/) [Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) | The most recent three years come from the monthly dataset, the remaining years come from the fiscal year dataset.
 Monthly - Most Recent 12 Months | Monthly Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/)
-Monthly - Fiscal Year 2020 | Monthly Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/)
-Monthly - Calendar Year 2020 | Monthly Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/)
+Monthly - Fiscal Year 2022 | Monthly Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/)
+Monthly - Calendar Year 2021 | Monthly Disbursements | [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/)
 
 ### Homepage - Production
 Feature | Dataset Used | Link 
@@ -36,8 +37,8 @@ Feature | Dataset Used | Link
 Yearly - Fiscal Year | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
 Yearly - Calendar Year | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
 Monthly - Most Recent 12 Months | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
-Monthly - Fiscal Year 2020 | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
-Monthly - Calendar Year 2020 | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
+Monthly - Fiscal Year 2022 | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
+Monthly - Calendar Year 2021 | Monthly Production | [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)
 
 ### Explore Data
 Feature | Dataset Used | Link
