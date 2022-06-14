@@ -19,7 +19,7 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![Template for release description in pull request](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-release-description.PNG)
 
-6. Draft [a new release](https://github.com/onrr/doi-extractives-data/releases), drawing heavily from your list of changes/issues in your release PR.
+6. Draft [a new release](https://github.com/ONRR/nrrd/releases), drawing heavily from your list of changes/issues in your release PR.
      - Fill in the box for tag version with a “v” and your release number (no spaces). 
      - Select master for the target branch. This is the branch where the release will be published.
      - Fill in the version number (with a “v”) and the date for the release title.
