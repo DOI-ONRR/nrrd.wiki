@@ -11,7 +11,6 @@
 * [Technical Overview](Technical-Overview)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [Releasing changes](Releasing-changes-to-production)
-* [Github labels](Github-Labels)
 
 #### Data overview and uploads
 * [Data overview](Data-Overview)
