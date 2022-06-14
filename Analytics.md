@@ -365,10 +365,10 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| May 2022 |**Chrome (55.19%)**<br>**bitdiscovery (16.64%)** <br>Edge (4.82%)<br>Safari (3.57%)  <br>Firefox (1.61%) |**Safari (7.96%)**<br> Chrome (7.02%) <br>| | 
-| April 2022 |**Chrome (50.80%)**<br>**bitdiscovery (23.92%)** <br>Edge (4.47%)<br>Safari (3.72%)  <br>Firefox (1.39%) |**Safari (7.35%)**<br> Chrome (5.93%) <br>| | 
-| March 2022 |**Chrome (53.14%)**<br>**bitdiscovery (16.58%)** <br>Safari (3.99%) <br>Edge (3.96%) <br>Firefox (1.73%) |**Safari (9.83%)**<br> Chrome (7.63%) <br>| | 
-| February 2022 |**Chrome (57.70%)**<br>**bitdiscovery (12.03%)** <br>Edge (5.06%) <br>Safari (4.09%) <br>Firefox (2.19%) |**Safari (9.02%)**<br> Chrome (6.94%) <br>| |  
+| May 2022 |**Chrome (55.19%)**<br>**bitdiscovery (16.64%)** <br>Edge (4.82%)<br>Safari (3.57%)  <br>Firefox (1.61%) |Safari (7.96%)<br> Chrome (7.02%) <br>| | 
+| April 2022 |**Chrome (50.80%)**<br>**bitdiscovery (23.92%)** <br>Edge (4.47%)<br>Safari (3.72%)  <br>Firefox (1.39%) |Safari (7.35%)<br> Chrome (5.93%) <br>| | 
+| March 2022 |**Chrome (53.14%)**<br>**bitdiscovery (16.58%)** <br>Safari (3.99%) <br>Edge (3.96%) <br>Firefox (1.73%) |Safari (9.83%)<br> Chrome (7.63%) <br>| | 
+| February 2022 |**Chrome (57.70%)**<br>**bitdiscovery (12.03%)** <br>Edge (5.06%) <br>Safari (4.09%) <br>Firefox (2.19%) |Safari (9.02%)<br> Chrome (6.94%) <br>| |  
 | January 2022 |**Chrome (51.60%)**<br>**bitdiscovery (14.41%)** <br>Edge (4.81%) <br>Safari (4.72%) <br>Firefox (2.15%) |**Safari (10.65%)**<br> Chrome (7.33%) <br>| |  |
 | December 2021 |**Chrome (44.71%)**<br>**bitdiscovery (18.25%)** <br>Safari (5.41%)<br>Edge (5.04%) <br>Firefox (2.62%) |**Safari (10.97%)**<br> Chrome (9.11%) <br>| |  |
 | November 2021 |**Chrome (50.31%)**<br>bitdiscovery (9.95%) <br>Safari (6.40%)<br>Edge (5.16%) <br>Firefox (3.27%) |**Safari (11.70%)**<br> Chrome (8.72%) <br>| |  |
