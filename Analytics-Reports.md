@@ -1,5 +1,5 @@
 # DAP templates
-If you have a DAP account, you can use these links to import our NRRD Portal reports. Select DOI Agency Profile when prompted for a profile during the import process.
+If you have a DAP account, you can use these links to **import** our NRRD Portal reports (these are not direct links to the reports). Select **DOI Agency Profile** when prompted for a profile during the import process.
 
 ## Analytics Home
 https://analytics.google.com/analytics/web/#/report-home/a33523145w60822123p65366693
@@ -9,7 +9,7 @@ https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw
 
 ## Custom reports
 NRRD Portal 1 (Page Views, Locations, Site Searches, Referring Pages, and Devices): https://analytics.google.com/analytics/web/template?uid=ow7Gt5STShCgAxTqkPXj9A
-<br><br>NRRD Portal 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw
+<br>NRRD Portal 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw
 
 ## User segment
 NRRD Users: https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ
@@ -21,13 +21,18 @@ DAP access request form: https://docs.google.com/forms/d/e/1FAIpQLSc002Xp2hMjH0K
 We update the analytics page monthly.
 
 ## Users, sessions & page views
-Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/NRRD/NRRD%20Metrics/Analytics/Analytics.xlsx?d=w973d5a24a1024345b500ce15fe21ecd9&csf=1&web=1&e=ajmjTF).
-
-<br>Take a screenshot of the chart and save the file as NRRD_Users.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
-<br><br>Then update the data in the markdown table on the page.
+* Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Page Views tab.  
+* Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/NRRD/NRRD%20Metrics/Analytics/Analytics.xlsx?d=w973d5a24a1024345b500ce15fe21ecd9&csf=1&web=1&e=ajmjTF).
+* In the excel, add in the month's: Page Views, Sessions, Totals Users.
+* Make sure the chart in the Excel is updated to incorporate the most recent month's data.
+* Take a screenshot of the chart and save the file as NRRD_Users.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
+* Then update the data in the markdown table on the [Analytics wiki page](https://github.com/ONRR/nrrd/wiki/Analytics).
 
 ## Monthly Dashboard Report
-Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw).  Apply the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ) to the report and export it to pdf.  Then upload it to the [Analytics](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo and add a row to the markdown table.
+* Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw).  
+* Apply the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ) to the report and export it to pdf. 
+* Then upload it to the [Analytics](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo.
+* Add a row to the markdown table.
 
 ## Site Searches
 Data is in the [NRRD Portal 1 report](https://analytics.google.com/analytics/web/template?uid=I2CzY8x8TRCzNCspQRjJCw), Site Searches tab. Add the top few search terms where there's a logical cutoff in the number of searches (often those with 2 or more result in fewer than 5 terms).
