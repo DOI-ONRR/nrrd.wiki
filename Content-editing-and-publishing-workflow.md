@@ -182,7 +182,7 @@ Git and GitHub are the foundation of our content publishing workflow, but I'm no
 
 - [GitHub Guide](https://guides.github.com/activities/hello-world/)
 - [Cloning a repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository)
-- [How to prepare and review pull requests](https://github.com/ONRR/doi-extractives-data/wiki/How-to-prepare-and-review-pull-requests)
+- [How to prepare and review pull requests](https://github.com/ONRR/nrrd/wiki/How-to-prepare-and-review-pull-requests)
 
 I'm going to focus on the review process here. Let's assume you're opening a pull request under the following circumstances.
 
