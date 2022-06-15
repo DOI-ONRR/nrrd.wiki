@@ -32,7 +32,7 @@ The point is, if you’re paying attention to current events, your users, and (e
 
 Now for the fun part. 
 
-Before you change anything, be sure to review our [content style guide](https://github.com/ONRR/doi-extractives-data/wiki/Content-style-guide). The guide helps with content consistency, and can also be useful for working with ambiguous words, phrases, and punctuation. 
+Before you change anything, be sure to review our [content style guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide). The guide helps with content consistency, and can also be useful for working with ambiguous words, phrases, and punctuation. 
 
 As I mentioned, our content lives in big, beautiful, _coded_ houses. Or apartments. Or components. Whatever.
 
