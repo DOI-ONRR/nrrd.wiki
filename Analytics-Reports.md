@@ -77,10 +77,11 @@ To request an unsampled report:
 2.	Go to the Export menu in the top right and select Unsampled Report.
 ![Image showing the Export > Unsampled Report menu.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/Export.png) 
 3.	I usually leave the default settings, but you may want to rename it to make it clear which report you’re generating. On multi-tab reports, it will only export the selected tab. Click on Request Unsampled and then wait for an email. It will take a few hours to send.
- 
+![Image of the dialog to request an unsampled report. Includes fields for Report name, Frequency, Report format, Notification, Meta data, Tokens required, Tokens used, and Completion estimate. Has buttons for Request Unsampled and Cancel.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/Request.png) 
 
 You get an allotment of tokens to use, so it’s possible to run out, especially when generating all the reports at the end of the fiscal year. If you run out for a day, it will usually send the report the next day.
 4.	You can check on the status of your unsampled reports on the Customization > Unsampled Reports page.
+![Image of the Unsampled Reports page. Includes a table with columns for Title, Date Created, Status, and Creator.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/Status.png)
  
 
 
