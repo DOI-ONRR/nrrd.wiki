@@ -64,3 +64,23 @@ We update the analytics page monthly.
 * Add the counts for the files to the appropriate markdown tables.
 
 
+# Requesting unsampled reports
+If you need to get more than about 3 months of data (like when you want data for the whole fiscal year), Google Analytics samples the data. You know it’s sampling when the badge by the report title is yellow. If you mouse over the badge, it will tell you what percentage it’s bringing back.
+ ![Image showing a yellow badge next to a report title with a hover dialog showing 37.78% of sessions.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/LowPercentage.png)
+If the percentage is less than 100%, you will need to request an unsampled report.
+Sometimes on behavior reports, the badge is yellow, but the percentage is 100%. I’m not sure why it does this, but you do not need to run an unsampled report if the percentage is 100%.
+![Image showing a yellow badge next to a report title with a hover dialog showing 100% of sessions.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/100Percent.png) 
+
+To request an unsampled report:
+1.	Make sure all of the rows are showing in the report using the drop-down in the bottom right.
+![Image showing the number of rows to display at the bottom of a report. Shows 5000 visible of 2011 records.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/RowVisibility.png)
+2.	Go to the Export menu in the top right and select Unsampled Report.
+![Image showing the Export > Unsampled Report menu.](https://github.com/ONRR/research/blob/main/assets/img/Analytics%20Wiki%20Instructions/Unsampled/Export.png) 
+3.	I usually leave the default settings, but you may want to rename it to make it clear which report you’re generating. On multi-tab reports, it will only export the selected tab. Click on Request Unsampled and then wait for an email. It will take a few hours to send.
+ 
+
+You get an allotment of tokens to use, so it’s possible to run out, especially when generating all the reports at the end of the fiscal year. If you run out for a day, it will usually send the report the next day.
+4.	You can check on the status of your unsampled reports on the Customization > Unsampled Reports page.
+ 
+
+
