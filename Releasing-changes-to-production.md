@@ -50,7 +50,7 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ### Notify DORC
 
-DORC would also like to review the data once it is on the live site. Use the NRRD mailbox (nrrd@onrr.gov) to email DORC (onrrdatarequests@onrr.gov) and let them know that the newest data is on the live site for their review.
+DORC would also like to review the data once it is on the live site. Use the NRRD mailbox (nrrd@onrr.gov) to email DORC (ONRR-DDIDMDATARET@onrr.gov) and let them know that the newest data is on the live site for their review.
 
 ### Celebrate!
 
