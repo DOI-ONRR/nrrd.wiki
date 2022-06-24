@@ -48,6 +48,10 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![Federalist build confirmation panel](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/federalist-build.PNG)
 
+### Notify DORC
+
+DORC would also like to review the data once it is on the live site. Use the NRRD mailbox (nrrd@onrr.gov) to email DORC (onrrdatarequests@onrr.gov) and let them know that the newest data is on the live site for their review.
+
 ### Celebrate!
 
 ![An emoji corgi parade to celebrate](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/corgi-parade.PNG)
