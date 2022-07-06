@@ -111,7 +111,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 
 - [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
 
-- [ ] Get access to the [NRRD Portal One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/NRRD%20Portal?csf=1&web=1&e=HKYqch), [onrr.gov One Drive folder](https://doimspp-my.sharepoint.com/:f:/r/personal/mchargs_mms_gov/Documents/onrr.gov?csf=1&web=1&e=oPun3V), NRRD Teams Group, and Data Display Outlook team calendar. @mcharg is the owner of these.
+- [ ] Get access to the NRRD Teams Group and Data Display Outlook team calendar. @Maroyafaied is the owner of these.
 
 - [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
