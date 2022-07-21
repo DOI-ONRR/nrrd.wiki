@@ -171,7 +171,6 @@ Bar Charts
 
 Check all browsers
 - [ ] Chrome
-- [ ] Internet Explorer
 - [ ] Safari
 - [ ] Firefox
 - [ ] Edge
