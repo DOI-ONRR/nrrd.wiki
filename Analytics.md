@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Jun 2022 |14,071|6,974|6,443|
 May 2022 |17,206|8,863|8,056|
 Apr 2022 |19,706|9,781|8,838|
 Mar 2022 |24,968|12,034|10,854|
@@ -72,6 +73,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+June 2022|[June 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_06.pdf)|
 May 2022|[May 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_05.pdf)|
 Apr 2022|[April 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_04.pdf)|
 Mar 2022|[March 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_03.pdf)|
