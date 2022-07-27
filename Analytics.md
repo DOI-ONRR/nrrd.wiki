@@ -188,7 +188,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
-| Jun 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/) | 1,540 (20.27%) <br> 1,531 (20.15%) <br> 295 (3.88%) | |
+| June 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/) | 1,540 (20.27%) <br> 1,531 (20.15%) <br> 295 (3.88%) | |
 | May 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Archive](archive.revenuedata.doi.gov/) | 2,078 (21.31%) <br> 1,986 (20.37%) <br> 553 (5.67%) | |
 | April 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Archive](archive.revenuedata.doi.gov/) | 2,483 (23.89%) <br> 2,055 (19.77%) <br> 973 (9.36%) | |
 | March 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Query Data](revenuedata.doi.gov/query-data/) | 3,103 (24.15%) <br> 2,013 (15.66%) <br> 855 (6.65%) | |
