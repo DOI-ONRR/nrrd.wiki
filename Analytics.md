@@ -122,6 +122,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| May 2022|53|3 (5), login (2)|
 | May 2022|53|3 (5), gomesa (2)|
 | April 2022|55|3 (5), american indian natural resources (5)|
 | March 2022|66|3 (18), gomesa (2), january 2022 (2)|
