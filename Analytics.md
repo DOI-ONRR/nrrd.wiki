@@ -300,6 +300,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| June 2022|75.797% | 23.33% | 0.89% |  |
 | May 2022|84.17% | 0.99% | 14.84% |  |
 | April 2022|86.65% | 0.83% | 12.53% |  |
 | March 2022|81.37% | 0.99% | 17.65% |  |
@@ -370,6 +371,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| June 2022 |**Chrome (55.82%)** <br>Edge (6.04%)<br>bitdiscovery (5.50%)<br>Safari (3.26%)  <br>Firefox (1.38%) |**Safari (12.65%)**<br> Chrome (7.01%) Android Webview (4.24%)<br>| | 
 | May 2022 |**Chrome (55.19%)**<br>**bitdiscovery (16.64%)** <br>Edge (4.82%)<br>Safari (3.57%)  <br>Firefox (1.61%) |Safari (7.96%)<br> Chrome (7.02%) <br>| | 
 | April 2022 |**Chrome (50.80%)**<br>**bitdiscovery (23.92%)** <br>Edge (4.47%)<br>Safari (3.72%)  <br>Firefox (1.39%) |Safari (7.35%)<br> Chrome (5.93%) <br>| | 
 | March 2022 |**Chrome (53.14%)**<br>**bitdiscovery (16.58%)** <br>Safari (3.99%) <br>Edge (3.96%) <br>Firefox (1.73%) |Safari (9.83%)<br> Chrome (7.63%) <br>| | 
