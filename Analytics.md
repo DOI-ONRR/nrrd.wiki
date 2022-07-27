@@ -231,6 +231,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| June 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/))<br>[Home](https://revenuedata.doi.gov/)<br>[Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)|1,162<br>691<br>258| Direct<br>Direct<br>Google| |
 | May 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/))<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](archive.revenuedata.doi.gov/)|1,185<br>864<br>541| Direct<br>Direct<br>Direct| |
 | April 2022 | [Home](https://revenuedata.doi.gov/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Archive](archive.revenuedata.doi.gov/)|1,035<br>980<br>965| Direct<br>Direct<br>Direct| |
 | March 2022 | [Home](https://revenuedata.doi.gov/)<br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Archive](archive.revenuedata.doi.gov/)|1,493<br>1,450<br>749| Direct<br>Direct<br>Direct| |
