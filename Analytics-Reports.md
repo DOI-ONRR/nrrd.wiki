@@ -25,7 +25,7 @@ We update the analytics page monthly.
 * Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/NRRD/NRRD%20Metrics/Analytics/Analytics.xlsx?d=w973d5a24a1024345b500ce15fe21ecd9&csf=1&web=1&e=ajmjTF).
 * In the excel, add in the month's: Page Views, Sessions, Totals Users.
 * Make sure the chart in the Excel is updated to incorporate the most recent month's data.
-* Take a screenshot of the chart and save the file as NRRD_Users.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
+* Take a screenshot of the chart and save the file as NRRD_Users.png and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/main/nrrd-research/Analytics) in the research repo. That will update the chart on the analytics page.
 * Then update the data in the markdown table on the [Analytics wiki page](https://github.com/ONRR/nrrd/wiki/Analytics).
 
 ## Monthly Dashboard Report
