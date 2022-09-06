@@ -239,6 +239,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov)|1,000<br>448<br>251| Direct<br>Direct<br>Direct| |
 | July 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)|933<br>430<br>224| Direct<br>Direct<br>onrr.gov| |
 | June 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/)|1,162<br>691<br>258| Direct<br>Direct<br>Google| |
 | May 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov/)|1,185<br>864<br>541| Direct<br>Direct<br>Direct| |
@@ -309,6 +310,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| August 2022|74.49% | 0.97% | 24.55% |  |
 | July 2022|67.60% | 1.09% | 31.32% |  |
 | June 2022|75.79% | 0.89% | 23.33% |  |
 | May 2022|84.17% | 0.99% | 14.84% |  |
@@ -381,6 +383,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| August 2022 |**Chrome (48.00%)** <br>(not set) (9.61%)<br>firefox (6.67%)<br>Edge (6.07%)  <br>Safari (5.13%) |**Safari (12.80%)**<br> Chrome (9.50%) <br> | | 
 | July 2022 |**Chrome (41.13%)** <br>Edge (8.79%)<br>bitdiscovery (7.68%)<br>Safari (4.07%)  <br>Firefox (3.12%) |**Safari (16.47%)**<br> **Chrome (13.95%)** <br> | | 
 | June 2022 |**Chrome (55.82%)** <br>Edge (6.04%)<br>bitdiscovery (5.50%)<br>Safari (3.26%)  <br>Firefox (1.74%)<br>Mozilla Compatible Agent (1.38%) |**Safari (12.65%)**<br> Chrome (7.01%) <br>Android Webview (4.24%)<br>| | 
 | May 2022 |**Chrome (55.19%)**<br>**bitdiscovery (16.64%)** <br>Edge (4.82%)<br>Safari (3.57%)  <br>Firefox (1.61%) |Safari (7.96%)<br> Chrome (7.02%) <br>| | 
@@ -442,6 +445,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Aug 2022|260|140|
 |Jul 2022|240|257|
 |Jun 2022|244|367|
 |May 2022|285|213|
