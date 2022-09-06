@@ -31,7 +31,7 @@ We update the analytics page monthly.
 ## Monthly Dashboard Report
 * Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=h-yj6pjxSTGcA5RQjpELuw).  
 * Apply the [NRRD Users Segment](https://analytics.google.com/analytics/web/template?uid=-W5xHZVNSZav4HM1xBw1xQ) to the report and export it to pdf. 
-* Save the file as nrrd_YEAR_MONTH.pdf, and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/nrrd-research/Analytics) in the research repo.
+* Save the file as nrrd_YEAR_MONTH.pdf, and upload it to the [Analytics folder](https://github.com/ONRR/research/tree/main/nrrd-research/Analytics) in the research repo.
 * Add a row to the markdown table.
 
 ## Site Searches
