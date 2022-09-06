@@ -75,8 +75,9 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
-July 2022|[July 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_07.pdf)|
-June 2022|[June 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_06.pdf)|
+Aug 2022|[August 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_08.pdf)|
+Jul 2022|[July 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_07.pdf)|
+Jun 2022|[June 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_06.pdf)|
 May 2022|[May 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_05.pdf)|
 Apr 2022|[April 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_04.pdf)|
 Mar 2022|[March 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_03.pdf)|
