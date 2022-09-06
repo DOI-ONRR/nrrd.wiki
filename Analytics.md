@@ -126,6 +126,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| August 2022|37|3 (5), aml fund for hardrock mines (1), bids (1), cite (1), customer (1)|
 | July 2022|44|3 (5), Navajo Nation (3), eiti (2), tana (2), useiti (2)|
 | June 2022|39|3 (5), login (2)|
 | May 2022|53|3 (5), gomesa (2)|
@@ -193,6 +194,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,378 (19.49%) <br> 1,224 (17.31%) <br> 753 (10.65%) | |
 | July 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/) | 1,244 (26.25%) <br> 1,230 (25.95%) <br> 199 (4.20%) | |
 | June 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/) | 1,540 (20.27%) <br> 1,531 (20.15%) <br> 295 (3.88%) | |
 | May 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Archive](https://archive.revenuedata.doi.gov/) | 2,078 (21.31%) <br> 1,986 (20.37%) <br> 553 (5.67%) | |
