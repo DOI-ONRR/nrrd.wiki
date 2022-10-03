@@ -128,7 +128,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| September 2022|37|3 (5), oil (2)|
+| September 2022|41|3 (5), oil (2)|
 | August 2022|37|3 (5), aml fund for hardrock mines (1), bids (1), cite (1), customer (1)|
 | July 2022|44|3 (5), Navajo Nation (3), eiti (2), tana (2), useiti (2)|
 | June 2022|39|3 (5), login (2)|
@@ -315,6 +315,7 @@ Note: The site search broke when converting to Gatsby, so it went down on 4/15/1
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| September 2022|75.61% | 1.07% | 23.32% |  |
 | August 2022|74.49% | 0.97% | 24.55% |  |
 | July 2022|67.60% | 1.09% | 31.32% |  |
 | June 2022|75.79% | 0.89% | 23.33% |  |
@@ -388,6 +389,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| September 2022 |**Chrome (53.29%)** <br>Edge (6.82%)<br>Safari (5.63%)<br>(not set) (5.48%)  <br>Firefox (2.38%) |**Safari (113.36%)**<br> **Chrome (10.40%)** <br> | | 
 | August 2022 |**Chrome (48.00%)** <br>(not set) (9.61%)<br>firefox (6.67%)<br>Edge (6.07%)  <br>Safari (5.13%) |**Safari (12.80%)**<br> Chrome (9.50%) <br> | | 
 | July 2022 |**Chrome (41.13%)** <br>Edge (8.79%)<br>bitdiscovery (7.68%)<br>Safari (4.07%)  <br>Firefox (3.12%) |**Safari (16.47%)**<br> **Chrome (13.95%)** <br> | | 
 | June 2022 |**Chrome (55.82%)** <br>Edge (6.04%)<br>bitdiscovery (5.50%)<br>Safari (3.26%)  <br>Firefox (1.74%)<br>Mozilla Compatible Agent (1.38%) |**Safari (12.65%)**<br> Chrome (7.01%) <br>Android Webview (4.24%)<br>| | 
