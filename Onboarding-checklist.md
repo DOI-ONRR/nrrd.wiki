@@ -52,6 +52,10 @@ If there is an option, select the “Public Repos Only” option when prompted t
   - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
   - [ ] Review the most recent [Data Display team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
 
+## Familiarize yourself with the new onrr.gov CMS
+- [ ] Read through the [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide)
+- [ ] Read the new method for [releasing changes to production](https://github.com/ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
+
 ## Data Checklist
 
 - [ ] Learn about the different data sets in our NRRD website by visiting the [download page](https://revenuedata.doi.gov/downloads/)
@@ -81,20 +85,23 @@ Our research plans and findings are documented in the open as part of our GitHub
 - [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
 
 ## Development checklist
-- [ ] Get access to:
-* Github repos
-* CircleCi
-* cloud.gov
+Get access to:
+- [ ] Github repos
+- [ ] CircleCi
+- [ ] cloud.gov
+
+Complete the following tasks:
 - [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
 - [ ] Review [Technical Overview](https://github.com/ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
 - [ ] Clone repository locally git clone https://github.com/ONRR/nrrd
 - [ ] Run docker-compose up
-* You should have localhost running on port 8000
-- [ ]  ** Create new branch for developing on **.
-* get issue from issue zenhub.
-* create branch with name that starts with issue number
-* push branch remotely for senior developer to review. 
+  * You should have localhost running on port 8000
+
+Create new branch for developing on
+- [ ] get issue from issue zenhub.
+- [ ] create branch with name that starts with issue number
+- [ ] push branch remotely for senior developer to review. 
 - [ ] Login to Hasura console to review graphql schema and run test queries
 - [ ] Review Database management documentation
 
