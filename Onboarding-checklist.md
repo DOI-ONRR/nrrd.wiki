@@ -101,7 +101,7 @@ Complete the following tasks:
 - [ ] Run docker-compose up
   * You should have localhost running on port 8000
 
-Create new branch for developing on
+Create new branch for developing:
 - [ ] get issue from issue zenhub.
 - [ ] create branch with name that starts with issue number
 - [ ] push branch remotely for senior developer to review. 
