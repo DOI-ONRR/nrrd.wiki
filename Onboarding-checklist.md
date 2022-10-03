@@ -74,17 +74,20 @@ If there is an option, select the “Public Repos Only” option when prompted t
 
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
-  - [ ] Read about our NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
-  - [ ] Learn about our [user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
+  - [ ] Read about NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
+  - [ ] Learn about [NRRD's user types](https://github.com/ONRR/research/blob/master/nrrd-research/00_UserTypes/00_UserTypes.md)
+  - [ ] Learn about [onrr.gov's user types](https://github.com/ONRR/onrr.gov-site/wiki/Product-framing#key-scenarios)
   - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
     * [Research and findings](https://github.com/ONRR/research/tree/master/nrrd-research)
     * Read through the rest at your own pace
 
 - [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
 
-- [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)** to get a sense of how to write and talk about NRRD content
+- [ ] **Review the [NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) and [onrr.gov content guide](https://github.com/ONRR/onrr.gov-site/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
 
 - [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
+
+- [ ] **Read about [onrr.gov's accessibility policy](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility-Policy) and [accessibility resources](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility)**  
 
 
 ## Development checklist
