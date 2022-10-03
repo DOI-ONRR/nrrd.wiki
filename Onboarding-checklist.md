@@ -53,6 +53,11 @@ If there is an option, select the “Public Repos Only” option when prompted t
   - [ ] Review the most recent [Data Display team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
 
 
+## Familiarize yourself with the new onrr.gov CMS
+- [ ] Read through the [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide)
+- [ ] Read the new method for [releasing changes to production](https://github.com/ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
+
+
 ## Data Checklist
 
 - [ ] Learn about the different data sets in our NRRD website by visiting the [download page](https://revenuedata.doi.gov/downloads/)
@@ -80,11 +85,6 @@ Our research plans and findings are documented in the open as part of our GitHub
 - [ ] **Review the [content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide)** to get a sense of how to write and talk about NRRD content
 
 - [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
-
-
-## Familiarize yourself with the new onrr.gov CMS
-- [ ] Read through the [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide)
-- [ ] Read the new method for [releasing changes to production](https://github.com/ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
 
 
 ## Development checklist
