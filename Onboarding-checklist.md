@@ -83,7 +83,7 @@ Our research plans and findings are documented in the open as part of our GitHub
 
 - [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**   
 
-- [ ] **Review the [NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) and [onrr.gov content guide](https://github.com/ONRR/onrr.gov-site/wiki/Content-guide)** to get a sense of how to write and talk about NRRD content
+- [ ] **Review the [NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) and [onrr.gov content guide](https://github.com/ONRR/onrr.gov-site/wiki/Content-guide) to get a sense of how to write and talk about content**
 
 - [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
 
