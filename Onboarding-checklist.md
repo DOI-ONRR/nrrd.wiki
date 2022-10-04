@@ -92,12 +92,12 @@ Our research plans and findings are documented in the open as part of our GitHub
 
 
 ## Development checklist
-Get access to:
+**Get access to:**
 - [ ] Github repos
 - [ ] CircleCi
 - [ ] cloud.gov
 
-Complete the following tasks:
+**Complete the following tasks:**
 - [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
 - [ ] Review [Technical Overview](https://github.com/ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
@@ -105,10 +105,10 @@ Complete the following tasks:
 - [ ] Run docker-compose up
   * You should have localhost running on port 8000
 
-Create new branch for developing:
-- [ ] get issue from issue zenhub.
+**Create a new branch for developing:**
+- [ ] get issue from issue zenhub
 - [ ] create branch with name that starts with issue number
-- [ ] push branch remotely for senior developer to review. 
+- [ ] push branch remotely for senior developer to review 
 - [ ] Login to Hasura console to review graphql schema and run test queries
 - [ ] Review Database management documentation
 
