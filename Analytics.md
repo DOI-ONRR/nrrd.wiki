@@ -59,7 +59,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 | **FY 2021 Totals**|**526**|**gomesa (12), 3 (12), native american (7), glossary (6)**|  | 
 | **FY 2020 Totals**|**791**|**gomesa (32), alaska(10), lwcf(9), wyoming(9)**|  |  
 | **FY 2019 Totals**| **1,087** | **gomesa (47), oil (26), energy (19), coal (14), natural resources (13)** | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Searches_FY2019.pdf) | 
-| **FY 2018 Totals** | 933 | gomesa (53), oil (9), royalties (6) |  |
+| **FY 2018 Totals** | **933** | **gomesa (53), oil (9), royalties (6)** |  |
 
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
@@ -117,7 +117,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 | October 2021|76.04% | 1.09% | 22.87% |  |
 | **FY 2021 Totals**| **68.66%** | **1.84%** | **29.50%** |  |
 | **FY 2020 Totals**| **66.69%** | **3.24%** | **30.08%** |  |
-| **FY 2019 Totals**| 70.42% | 6.28% | 23.30% | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_082019.pdf) |
+| **FY 2019 Totals**| **70.42%** | **6.28%** | **23.30%** | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Devices_082019.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | **74.66%** | **6.02%** | **19.33%** |  |
 
 
