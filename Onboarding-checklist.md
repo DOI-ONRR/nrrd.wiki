@@ -86,7 +86,7 @@ Our research plans and findings are documented in the open as part of our GitHub
 
 - [ ] **Browse the [onrr.gov design folder](https://doimspp.sharepoint.com/sites/NRRD/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=KVSp1z&cid=4eb1a5b0%2Dcb90%2D487d%2Da5ff%2D485bb99cbeb2&FolderCTID=0x01200044BDC74607AB0342BAC14F3B92EB1E28&id=%2Fsites%2FNRRD%2FShared%20Documents%2FGeneral%2FONRR%2Egov%2FDesign&viewid=144f35a1%2D90d4%2D4ed2%2D9f31%2D521ec6887304) to get a feel for the work involved in the website redesign**  
 
-- [ ] **Link to the [Axure cloud folder](hhttps://app.axure.cloud/app/fs/manage/60e31095-504c-4ed4-9cf8-d4613c9075d7/5d339fef-2e4b-4d7e-a470-25041f66cadd) where redesign prototypes and widget libraries are stored**
+- [ ] **Link to the [Axure cloud folder](https://app.axure.cloud/app/fs/manage/60e31095-504c-4ed4-9cf8-d4613c9075d7/5d339fef-2e4b-4d7e-a470-25041f66cadd) where redesign prototypes and widget libraries are stored**
 
 - [ ] **Review the [NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) and [onrr.gov content guide](https://github.com/ONRR/onrr.gov-site/wiki/Content-guide) to get a sense of how to write and talk about content**
 
