@@ -1,6 +1,6 @@
-This page reflects analytics we are no longer tracking.
+## Analytics we are no longer tracking:
 
-## Page Views & Users by User Type
+### Page Views & Users by User Type
 ![Users by type on a bar graph](https://github.com/ONRR/research/blob/main/nrrd-research/00_UserTypes/UsersByType_Metrics.png)
 
 Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
@@ -68,8 +68,8 @@ November 2017 (NRRD)|4,201|1,191|870|44|45|39|27|20|14|8|2|11|
 November 2017 (useiti)|1,276|656|482|43|58|12|13|5|20|5|2|11| 
 October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11| 
 
-## Downloads by file
-### Disbursements
+### Downloads by file
+#### Disbursements
 
 **Month**|**Fiscal Year**|**Monthly**|
 :-----:|:-----:|:-----:|
@@ -116,7 +116,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 |Nov 2018|67||
 |Oct 2018|117||
 
-### Revenue
+#### Revenue
 **Month**|**All Revenue**|**CY**|**FY**|**Monthly**|**By Company**|**Native American, CY**|**Native American, FY**|**Onshore, CY**|**Onshore, FY**|**Offshore, CY**|**Offshore, FY**|**Other, CY**|**Other, FY**|**All Revenue**|
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |**FY 2021 Totals**|xls: 28, csv:0|xls:443, csv:144|xls:210, csv:85|xls:78, csv:46|xls:206, csv:69|||||||||
@@ -162,7 +162,7 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 |Nov 2018||||8|27|||40|49|29|28|4|6|
 |Oct 2018|||||12|||57|40|50|59|16|6|
 
-### Production
+#### Production
 **Month**|**Calendar Year**|**Fiscal Year**|**Monthly**|**All Production**|
 :-----:|:-----:|:-----:|:-----:|:-----:|
 |**FY 2021 Totals**|xls:104, csv:38|xls:54, csv:19|xls:181, csv:98|xls:17, csv:0|
@@ -209,10 +209,10 @@ October 2017 (useiti)|2,951|1,113|802|162|81|21|21|13|13|2|3|11|
 |Oct 2018|56|31||
 
 
-## Behavior
+### Behavior
 This mockup shows the scroll depth and next pages from the homepage, Explore Data page, and How It Works page.
 https://fpdr4c.axshare.com/
-## Locations
+### Locations
 | Month | Top U.S. Locations (unique page views) | Top Countries (page views) | Report |
 | :----- | :------------------ | :------------- | :------ | 
 | January 2021|Washington (6.07%), Denver (4.36%), Houston (3.70%)|Not Set (193), Canada (177), United Kingdom (164) ||
