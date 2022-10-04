@@ -1,6 +1,6 @@
 This page is to track site analytics. 
 
-Monthly analytics from October 2021 - Present are here. Please check the [analytics archive](https://github.com/ONRR/onrr.gov-site/wiki/analytics-archive) for monthly analytics from October 2017 - September 2021.
+Monthly analytics from October 2021 - Present are here. Please check the [analytics archive](https://github.com/ONRR/nrrd/wiki/analytics-archive) for monthly analytics from October 2017 - September 2021.
 
 ## Users, sessions & page views
 ![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/NRRD_Users.PNG)
