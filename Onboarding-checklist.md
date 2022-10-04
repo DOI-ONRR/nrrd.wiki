@@ -77,7 +77,7 @@ Our research plans and findings are documented in the open as part of our GitHub
   - [ ] Read about NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
   - [ ] Learn about [NRRD's user types](https://github.com/ONRR/research/blob/main/nrrd-research/00_UserTypes/00_UserTypes.md)
   - [ ] Learn about [onrr.gov's user types](https://github.com/ONRR/onrr.gov-site/wiki/Product-framing#key-scenarios)
-  - [ ] Read through the research work from a few recent sprints. Each sprint has its own folder that contains a plan and the results:
+  - [ ] Read through the research work:
     * [NRRD research and findings](https://github.com/ONRR/research/tree/main/nrrd-research)
     * [onrr.gov research and findings](https://github.com/ONRR/research/tree/main/onnr-dot-gov-research)
     * Read through the rest at your own pace
