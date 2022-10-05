@@ -10,7 +10,7 @@ When someone new joins the team:
 * Assign the issue to the person who volunteered to be the new person's Onboarding Buddy.
 
 ___
-In order to get `NewPerson` productively contributing to the NRRD website team, `Buddy` should help `NewPerson` complete a prescribed set of tasks that will bring them up to speed.
+In order to get `NewPerson` productively contributing to the Open Data, Design, & Development (ODDD) website team, `Buddy` should help `NewPerson` complete a prescribed set of tasks that will bring them up to speed.
 
 # Directions
 
@@ -26,11 +26,11 @@ GitHub is a platform for collaborative web development.
 
   - [ ] Let the Product Manager (or anyone who is an admin) know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
-  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) and/or [ONRR.gov repository](https://github.com/ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/ONRR/research) and the [blog](https://github.com/ONRR/blog-nrrd), that you may want to subscribe to.
+  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) and [ONRR.gov repository](https://github.com/ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/ONRR/research) and the [blog](https://github.com/ONRR/blog-nrrd), that you should subscribe to.
 
 ## Get access to other project tools and services that the team uses to communicate
 
-- [ ] `Buddy`: **Invite `NewPerson` to the nrrd-workspace**</strike>
+- [ ] `Buddy`: **Invite `NewPerson` to the oddd-workspace**</strike>
   - [ ] `NewPerson`: Accept the invitation via email, and set up your account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.</strike>
 
 - [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
@@ -49,8 +49,8 @@ If there is an option, select the “Public Repos Only” option when prompted t
 - [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
-  - [ ] Discuss [NRRD project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
-  - [ ] Review the most recent [Data Display team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
+  - [ ] Discuss [project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
+  - [ ] Review the most recent [ODDD team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
 
 
 ## Familiarize yourself with the new onrr.gov CMS
