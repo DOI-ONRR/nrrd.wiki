@@ -1,5 +1,5 @@
 When someone new joins the team:
-* Create a new GitHub issue in this repository called `Onboard [NewPerson] to NRRD website project team`.
+* Create a new GitHub issue in this repository called `Onboard [NewPerson] to ODDD website project team`.
 * View the raw source of this file.
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
