@@ -16,7 +16,7 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 
 **`Buddy`:** If you can’t complete any of the items on your checklist personally, you are responsible for ensuring that someone with the correct access completes that item.
 
-**`NewPerson`:** Take judicious notes on what about this onboarding process or the NRRD website is confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
+**`NewPerson`:** Take judicious notes on what about this onboarding process or the websites are confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
 
 ## Get access to GitHub so that you can complete this checklist
 - [ ] **Create a GitHub account that you can use for government work**  
