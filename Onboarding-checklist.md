@@ -1,5 +1,5 @@
 When someone new joins the team:
-* Create a new GitHub issue in this repository called `Onboard [NewPerson] to ODDD website project team`.
+* Create a new GitHub issue in this repository called `Onboard [NewPerson] to ODDD project team`.
 * View the raw source of this file.
 * Copy everything below the line into the new issue's body.
 * Replace `NewPerson` with the new person's name.
@@ -10,7 +10,7 @@ When someone new joins the team:
 * Assign the issue to the person who volunteered to be the new person's Onboarding Buddy.
 
 ___
-In order to get `NewPerson` productively contributing to the Open Data, Design, & Development (ODDD) website team, `Buddy` should help `NewPerson` complete a prescribed set of tasks that will bring them up to speed.
+In order to get `NewPerson` productively contributing to the Open Data, Design, & Development (ODDD) team, `Buddy` should help `NewPerson` complete a prescribed set of tasks that will bring them up to speed.
 
 # Directions
 
