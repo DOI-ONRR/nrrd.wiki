@@ -86,6 +86,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| **FY 2022 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/) <br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)| 14,483<br>7,406<br>5,066| Direct<br>Direct<br>Google| |
 | September 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)|1,720<br>389<br>197| Direct<br>Direct<br>Google| |
 | August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov)|1,000<br>448<br>251| Direct<br>Direct<br>Direct| |
 | July 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Home](https://revenuedata.doi.gov/)|933<br>430<br>224| Direct<br>Direct<br>onrr.gov| |
