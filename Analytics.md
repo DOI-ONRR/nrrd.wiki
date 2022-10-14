@@ -7,6 +7,7 @@ Monthly analytics from October 2021 - Present are here. Please check the [analyt
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+**FY 2022 Totals** |**180,996**|**85,299**|**73,656**|
 Sep 2022 |12,586|5,494|4,784|
 Aug 2022 |10,429|4,720|4,126|
 Jul 2022 |9,792|4,156|3,589|
@@ -44,6 +45,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| **FY 2022 Totals**|**526**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|  | 
 | September 2022|41|3 (5), oil (2)|
 | August 2022|37|3 (5), aml fund for hardrock mines (1), bids (1), cite (1), customer (1)|
 | July 2022|44|3 (5), Navajo Nation (3), eiti (2), tana (2), useiti (2)|
@@ -64,6 +66,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| **FY 2022 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Archive](https://archive.revenuedata.doi.gov/) | 24,477 (25.51%) <br> 19,912 (20.75%) <br> 4,544 (4.74%) | |
 | September 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,208 (35.07%) <br> 1,126 (17.88%) <br> 297 (4.72%) | |
 | August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,378 (19.49%) <br> 1,224 (17.31%) <br> 753 (10.65%) | |
 | July 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [Production by Month](https://revenuedata.doi.gov/downloads/production-by-month/) | 1,244 (26.25%) <br> 1,230 (25.95%) <br> 199 (4.20%) | |
@@ -103,6 +106,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| **FY 2022 Totals**| **79.33%** | **1.03%** | **19.64%** |  |
 | September 2022|75.61% | 1.07% | 23.32% |  |
 | August 2022|74.49% | 0.97% | 24.55% |  |
 | July 2022|67.60% | 1.09% | 31.32% |  |
@@ -126,6 +130,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| **FY 2022 Totals** |**Chrome (51.49%)** <br> **bitdiscovery (12.34%)** <br>  Edge (4.97%) <br> Safari (4.65%) <br> Firefox (2.44) <br> not set (1.14%)  |**Safari (11.00%)** <br> Chrome (8.34%)| |  
 | September 2022 |**Chrome (53.29%)** <br>Edge (6.82%)<br>Safari (5.63%)<br>(not set) (5.48%)  <br>Firefox (2.38%) |**Safari (13.36%)**<br> **Chrome (10.40%)** <br> | | 
 | August 2022 |**Chrome (48.00%)** <br>(not set) (9.61%)<br>firefox (6.67%)<br>Edge (6.07%)  <br>Safari (5.13%) |**Safari (12.80%)**<br> Chrome (9.50%) <br> | | 
 | July 2022 |**Chrome (41.13%)** <br>Edge (8.79%)<br>bitdiscovery (7.68%)<br>Safari (4.07%)  <br>Firefox (3.12%) |**Safari (16.47%)**<br> **Chrome (13.95%)** <br> | | 
@@ -149,6 +154,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|**FY 22 Totals**|**4,133**|**3,265**|
 |Sep 2022|323|201|
 |Aug 2022|260|140|
 |Jul 2022|240|257|
