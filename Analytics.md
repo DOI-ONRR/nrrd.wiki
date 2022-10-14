@@ -45,7 +45,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| **FY 2022 Totals**|**526**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|  | 
+| **FY 2022 Totals**|**701**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|  | 
 | September 2022|41|3 (5), oil (2)|
 | August 2022|37|3 (5), aml fund for hardrock mines (1), bids (1), cite (1), customer (1)|
 | July 2022|44|3 (5), Navajo Nation (3), eiti (2), tana (2), useiti (2)|
