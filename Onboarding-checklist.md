@@ -30,11 +30,11 @@ GitHub is a platform for collaborative web development.
 
 ## Get access to other project tools and services that the team uses to communicate
 
-- [ ] `Buddy`: **Invite `NewPerson` to the oddd-workspace**</strike>
+- [ ] `Buddy`: **Invite `NewPerson` to the Slack nrrd-workspace using government email**</strike>
   - [ ] `NewPerson`: Accept the invitation via email, and set up your account with 2-factor authentication. Set up your profile with your name, location, and any other information you wish to provide.</strike>
 
-- [ ] **Log in to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) with your GitHub account so that you can view the project planning board**  
-If there is an option, select the “Public Repos Only” option when prompted to log in. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
+- [ ] `Buddy`: **Invite `NewPerson` to [ZenHub](https://app.zenhub.com/workspaces/nrrd-portal-5464fa79c3cc8d7f4c384eaf/board?repos=21627244&showPRs=false&showPipelineDescriptions=false) after they have accepted the GitHub invite**
+  - [ ] `NewPerson`: Once you have access, have someone show you how we use the project planning board. We use ZenHub as a project management tool to track tasks. ZenHub connects to GitHub and displays the issues from the the project’s repository in columns that show its progress—Unprioritized, Product Backlog, Sprint Backlog, In Progress, Awaiting Review, or Done.
 
 ## Learn about the project background and how the team works
 
@@ -130,6 +130,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
      * Try this [Markdown tutorial](https://www.markdowntutorial.com/)
 
 - [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
+    Check that the IT Non-Core Software request form lists the most recent version of a software. If it does not, double check with an ODDD team member which software version we use before placing the request.  
 
 - [ ] Get access to the NRRD Teams Group and Data Display Outlook team calendar. @Maroyafaied is the owner of these.
 
