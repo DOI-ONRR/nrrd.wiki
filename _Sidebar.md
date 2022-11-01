@@ -8,7 +8,8 @@
 * [Prioritization scale](Prioritization-Scale)
 
 #### Development
-* [Technical Overview](Technical-Overview)
+* [Technical overview](Technical-Overview)
+* [Contributing to Code](Contributing-to-code)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [Releasing changes](Releasing-changes-to-production)
 
