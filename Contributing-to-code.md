@@ -32,7 +32,7 @@ We welcome all friendly contributions, and we welcome your ideas about how to ma
 
 * [Public domain](#public-domain) 
 
-  
+
 
 ## Running and testing the site 
 
@@ -122,13 +122,7 @@ docker-machine regenerate-certs default
 
 ##### Docker Development Environment Setup 
 
-Instead of installing dependencies yourself and running different commands 
-
-in separate terminal sessions, you should use Docker, which 
-
-only requires installing [Docker Community Edition][docker] 
-
-and running one command in one terminal window. 
+Instead of installing dependencies yourself and running different commands in separate terminal sessions, you should use Docker, which only requires installing [Docker Community Edition][docker] and running one command in one terminal window. 
 
   
 
@@ -136,9 +130,7 @@ Start by installing [Docker Community Edition][docker].
 
   
 
-If you are on Windows, you'll also need `bash`, which you can probably 
-
-get most easily by installing [git for Windows][]. 
+If you are on Windows, you'll also need `bash`, which you can probably get most easily by installing [git for Windows][]. 
 
   
 
@@ -162,9 +154,7 @@ Then visit http://localhost:4000/ in your browser. On Windows machines the URL i
 
   
 
-Whenever you make changes to any files, the proper static assets 
-
-will be rebuilt, and your changes will show up on the site. 
+Whenever you make changes to any files, the proper static assets will be rebuilt, and your changes will show up on the site. 
 
   
 
@@ -252,9 +242,7 @@ We have a difference in the process between local/development builds and product
 
   
 
-If you want to run commands like `npm`, `make`, or `sqlite3`, the easiest 
-
-way to do this is by running a shell inside the main container: 
+If you want to run commands like `npm`, `make`, or `sqlite3`, the easiest way to do this is by running a shell inside the main container: 
 
   
 
@@ -266,9 +254,7 @@ docker-compose run jekyll bash
 
   
 
-Once you do this, you'll be in an interactive shell within the main 
-
-container, and can run any commands you need. 
+Once you do this, you'll be in an interactive shell within the main container, and can run any commands you need. 
 
   
 
@@ -276,11 +262,7 @@ container, and can run any commands you need.
 
   
 
-Whenever you update the repository using e.g. `git pull`, run 
-
-`docker-compose build jekyll` again to rebuild the Docker container and 
-
-fetch any new dependencies. Building a single `-compose.yml` service at first caches all of the build steps and makes it faster to build the remaining services. 
+Whenever you update the repository using e.g. `git pull`, run `docker-compose build jekyll` again to rebuild the Docker container and fetch any new dependencies. Building a single `-compose.yml` service at first caches all of the build steps and makes it faster to build the remaining services. 
 
   
 
@@ -288,11 +270,7 @@ fetch any new dependencies. Building a single `-compose.yml` service at first ca
 
   
 
-If you decide that Docker isn't for you, or if your Docker setup somehow 
-
-becomes broken and you're not sure how to fix it, run 
-
-`docker-compose down -v`. 
+If you decide that Docker isn't for you, or if your Docker setup somehow becomes broken and you're not sure how to fix it, run `docker-compose down -v`. 
 
   
 
@@ -336,27 +314,13 @@ To update site data, run `make site-data`.
 
   
 
-[Gatsby](https://www.gatsbyjs.org/) is a JavaScript framework for building 
-
-static websites. We're currently migrating from Jekyll to Gatsby. The migration 
-
-is over a long time span, and there are some gotchas about making Jekyll and 
-
-Gatsby work together. 
+[Gatsby](https://www.gatsbyjs.org/) is a JavaScript framework for building static websites. We're currently migrating from Jekyll to Gatsby. The migration is over a long time span, and there are some gotchas about making Jekyll and Gatsby work together. 
 
   
 
-Our approach is to replace Jekyll pages with Gatsby pages in batches. Since 
+Our approach is to replace Jekyll pages with Gatsby pages in batches. Since Jekyll is happy to take static pages and assets and copy them over to the 
 
-Jekyll is happy to take static pages and assets and copy them over to the 
-
-`_site` build directory, Gatsby can output compiled pages and then we just drop 
-
-them in the right location in the Jekyll source. E.g. for the about page, after 
-
-Gatsby builds it, we copy the about.html to the Jekyll source directory and then 
-
-the Jekyll build will pick it up. 
+`_site` build directory, Gatsby can output compiled pages and then we just drop them in the right location in the Jekyll source. E.g. for the about page, after Gatsby builds it, we copy the about.html to the Jekyll source directory and then the Jekyll build will pick it up. 
 
   
 
@@ -370,11 +334,7 @@ Gatsby expects to own the entire website, so ...
 
   
 
-Gatsby supports a [path prefix](https://www.gatsbyjs.org/docs/path-prefix/) 
-
-which we use for the Federalist build previews. Gatsby expects to be the entire 
-
-site. 
+Gatsby supports a [path prefix](https://www.gatsbyjs.org/docs/path-prefix/) which we use for the Federalist build previews. Gatsby expects to be the entire site. 
 
   
 
@@ -412,9 +372,7 @@ a [Gatsby-based](https://www.gatsbyjs.org/) Pattern Library._
 
   
 
-Any new components should be implemented in the Pattern Library. The Fractal 
-
-Styleguide should be considered read-only and removed once content is migrated. 
+Any new components should be implemented in the Pattern Library. The Fractal Styleguide should be considered read-only and removed once content is migrated. 
 
   
 
@@ -424,9 +382,7 @@ Styleguide should be considered read-only and removed once content is migrated.
 
   
 
-Setup the docker environment with the steps from above. Then run the styleguide 
-
-container to start the styleguide server. 
+Setup the docker environment with the steps from above. Then run the styleguide container to start the styleguide server. 
 
   
 
@@ -448,9 +404,7 @@ Open your web browser to [localhost:3000](http://localhost:3000).
 
   
 
-Setup the docker environment with the steps from above. Then run the styleguide 
-
-container to start the styleguide server. 
+Setup the docker environment with the steps from above. Then run the styleguide container to start the styleguide server. 
 
   
 
@@ -472,9 +426,7 @@ Open your web browser to [localhost:8000](http://localhost:8000).
 
   
 
-The pattern library lives in `/pattern-library`, but the project-level 
-
-`package.json` contains npm scripts to run the pattern library. 
+The pattern library lives in `/pattern-library`, but the project-level `package.json` contains npm scripts to run the pattern library. 
 
   
 
@@ -608,9 +560,7 @@ As specified in our [circle.yml](circle.yml) configuration file, we are running 
 
   
 
-We use [Hound CI](https://houndci.com/) to enforce SCSS and JavaScript 
-
-formatting conventions on new commits. You can run both of the linters with: 
+We use [Hound CI](https://houndci.com/) to enforce SCSS and JavaScript formatting conventions on new commits. You can run both of the linters with: 
 
   
 
@@ -630,9 +580,7 @@ This runs both of the linters below in series.
 
   
 
-Hound uses [jshint](http://jshint.com/), which you can install as part of the 
-
-npm package's `devDependencies` with: 
+Hound uses [jshint](http://jshint.com/), which you can install as part of the npm package's `devDependencies` with: 
 
   
 
@@ -644,9 +592,7 @@ npm install --dev
 
   
 
-Or you can install it globally with `npm i -g jshint`. Then, to lint the 
-
-JavaScript, run: 
+Or you can install it globally with `npm i -g jshint`. Then, to lint the JavaScript, run: 
 
   
 
@@ -662,9 +608,7 @@ npm run lint-js
 
   
 
-Hound uses [scss-lint](https://github.com/brigade/scss-lint), which you can 
-
-install with `gem install scss_lint` if you haven't already run `bundle install` to get Jekyll and its dependencies. To lint the SCSS files, run: 
+Hound uses [scss-lint](https://github.com/brigade/scss-lint), which you can install with `gem install scss_lint` if you haven't already run `bundle install` to get Jekyll and its dependencies. To lint the SCSS files, run: 
 
   
 
