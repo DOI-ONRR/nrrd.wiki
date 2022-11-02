@@ -318,9 +318,7 @@ To update site data, run `make site-data`.
 
   
 
-Our approach is to replace Jekyll pages with Gatsby pages in batches. Since Jekyll is happy to take static pages and assets and copy them over to the 
-
-`_site` build directory, Gatsby can output compiled pages and then we just drop them in the right location in the Jekyll source. E.g. for the about page, after Gatsby builds it, we copy the about.html to the Jekyll source directory and then the Jekyll build will pick it up. 
+Our approach is to replace Jekyll pages with Gatsby pages in batches. Since Jekyll is happy to take static pages and assets and copy them over to the `_site` build directory, Gatsby can output compiled pages and then we just drop them in the right location in the Jekyll source. E.g. for the about page, after Gatsby builds it, we copy the about.html to the Jekyll source directory and then the Jekyll build will pick it up. 
 
   
 
