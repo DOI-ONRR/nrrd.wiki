@@ -674,7 +674,7 @@ We welcome contributions from the open source community! If you would like to co
 
 - Anyone may informally review a pull request and make comments or suggestions. 
 
-- For more about how to responsibly review pull requests, see [How to review a PR](https://github.com/onrr/doi-extractives-data/wiki/How-to-review-a-pull-request) 
+- For more about how to responsibly review pull requests, see [How to review a PR](https://github.com/ONRR/nrrd/wiki/How-to-prepare-and-review-pull-requests#reviewing-a-pr) 
 
   
 
