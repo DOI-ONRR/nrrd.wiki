@@ -364,9 +364,7 @@ If deploying the site to a production environment, make sure to minify the JS fi
 
   
 
-_We are currently moving our [Fractal](https://fractal.build/) Styleguide to 
-
-a [Gatsby-based](https://www.gatsbyjs.org/) Pattern Library._ 
+We are currently moving our [Fractal](https://fractal.build/) Styleguide to a [Gatsby-based](https://www.gatsbyjs.org/) Pattern Library.
 
   
 
