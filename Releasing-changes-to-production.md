@@ -115,7 +115,7 @@ This dataset will be updated on a monthly bases. Below are directions for proper
 ![image](https://user-images.githubusercontent.com/40175688/200330277-865def38-9657-446f-afc3-0fa8d90630a5.png)
 
 8. Go to atom then go to src > pages > downloads > production-by-disposition.mdx and update the date with the most recent month and go to file > save. 
-![image](https://user-images.githubusercontent.com/40175688/161137235-4a8baddc-8023-46fe-943a-cb530835e796.png)
+![image](https://user-images.githubusercontent.com/40175688/200331342-38a0b88c-016b-41ff-bca6-06706253e55d.png)
 
 9. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded Nov OGOR B data"
