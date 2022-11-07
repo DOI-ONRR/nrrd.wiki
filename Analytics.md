@@ -137,6 +137,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| October 2022 |**Chrome (80.38%)** <br>Safari (3.69%)<br>Edge (2.09%)<br>(Internet Explorer) (1.86%) <br> not set (1.34%) <br> Firefox (1.33%) |Safari (4.47%)<br> Chrome (3.41%) <br> | | 
 | **FY 2022 Totals** |**Chrome (51.49%)** <br> **bitdiscovery (12.34%)** <br>  Edge (4.97%) <br> Safari (4.65%) <br> Firefox (2.44%) <br> not set (1.14%)  |**Safari (11.00%)** <br> Chrome (8.34%)| |  
 | September 2022 |**Chrome (53.29%)** <br>Edge (6.82%)<br>Safari (5.63%)<br>(not set) (5.48%)  <br>Firefox (2.38%) |**Safari (13.36%)**<br> **Chrome (10.40%)** <br> | | 
 | August 2022 |**Chrome (48.00%)** <br>(not set) (9.61%)<br>firefox (6.67%)<br>Edge (6.07%)  <br>Safari (5.13%) |**Safari (12.80%)**<br> Chrome (9.50%) <br> | | 
@@ -161,6 +162,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Oct 2022|4,008|497|
 |**FY 22 Totals**|**4,133**|**3,265**|
 |Sep 2022|323|201|
 |Aug 2022|260|140|
