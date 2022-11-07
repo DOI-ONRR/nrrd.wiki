@@ -69,6 +69,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| October 2022 | [Home](https://revenuedata.doi.gov/)  <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)  <br> [Query Data](https://revenuedata.doi.gov/query-data//) | 15,801 (60.05%) <br> 2,771 (10.53%) <br> 986 (3.75%) | |
 | **FY 2022 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Archive](https://archive.revenuedata.doi.gov/) | 24,477 (25.51%) <br> 19,912 (20.75%) <br> 4,544 (4.74%) | |
 | September 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,208 (35.07%) <br> 1,126 (17.88%) <br> 297 (4.72%) | |
 | August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 1,378 (19.49%) <br> 1,224 (17.31%) <br> 753 (10.65%) | |
@@ -89,6 +90,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| October 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)|13,914<br>1,560<br>761| Direct<br>Google<br>Direct| |
 | **FY 2022 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/) <br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)| 14,483<br>7,406<br>5,066| Direct<br>Direct<br>Google| |
 | September 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/)|1,720<br>389<br>197| Direct<br>Direct<br>Google| |
 | August 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/)<br>[Archive](https://archive.revenuedata.doi.gov)|1,000<br>448<br>251| Direct<br>Direct<br>Direct| |
@@ -110,6 +112,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| September 2022|75.61% | 1.07% | 23.32% |  |
 | **FY 2022 Totals**| **79.33%** | **1.03%** | **19.64%** |  |
 | September 2022|75.61% | 1.07% | 23.32% |  |
 | August 2022|74.49% | 0.97% | 24.55% |  |
