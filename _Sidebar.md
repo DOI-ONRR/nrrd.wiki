@@ -12,6 +12,7 @@
 * [Contributing to code](Contributing-to-code)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [Releasing changes](Releasing-changes-to-production)
+* [Tech Solutions](Tech-Solutions)
 
 #### Data overview and uploads
 * [Data overview](Data-Overview)
