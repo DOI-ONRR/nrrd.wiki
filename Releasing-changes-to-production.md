@@ -122,6 +122,8 @@ This dataset will be updated on a monthly bases. Below are directions for proper
 
 10. Hit the commit button and create a Pull Request. 
 
+**NOTE: The OGOR-B hyperlink in the Download Data section will give you a 404 error in your preview. The updates must be in dev before you can check the hyperlink and download the data.**
+
 ## Troubleshooting for specific datasets
 
 Some datasets, especially ones that we only get yearly, will have unique issues that need resolving. This is where we compile known issues in hopes that it will help us resolve problems for the next year.
