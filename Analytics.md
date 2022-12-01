@@ -6,7 +6,7 @@ Monthly analytics from October 2021 - Present are here. Please check the [analyt
 ![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/NRRD_Users.PNG)
 
 NOTE:
-*The major spike in pageviews, sessions and users in October 2022 are due to: 1) the release of ONRR's new [vulnerability disclosure policy](https://onrr.gov/vulnerability-disclosure-policy) and [Bugcrowd page](https://bugcrowd.com/onrr-vdp) on October 21-22. NRRD also got an increase due to this release. ; and 2) the [FY22 disbursements press release](https://onrr.gov/press-releases/FY2022.Disbursements.Press.Release.pdf) was initially supposed to be released on October 28 and there was a flurry of activity associated with this press release. This press release was published on November 4.
+* The major spike in pageviews, sessions and users in October 2022 are due to: 1) the release of ONRR's new [vulnerability disclosure policy](https://onrr.gov/vulnerability-disclosure-policy) and [Bugcrowd page](https://bugcrowd.com/onrr-vdp) on October 21-22. NRRD also got an increase due to this release. ; and 2) the [FY22 disbursements press release](https://onrr.gov/press-releases/FY2022.Disbursements.Press.Release.pdf) was initially supposed to be released on October 28 and there was a flurry of activity associated with this press release. This press release was published on November 4.
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
