@@ -120,6 +120,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| November 2022|73.87% | 1.20% | 24.94% |  |
 | October 2022|91.80% | 0.37% | 7.82% |  |
 | **FY 2022 Totals**| **79.33%** | **1.03%** | **19.64%** |  |
 | September 2022|75.61% | 1.07% | 23.32% |  |
@@ -145,6 +146,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| November 2022 |**Chrome (58.12%)** <br> Edge (6.02%) <br> Safari (5.83%) <br> (not set) (4.20%) <br> Firefox (1.79%) |**Safari (12.05%)** <br> Chrome (8.74%) | | 
 | October 2022 |**Chrome (80.38%)** <br>Safari (3.69%)<br>Edge (2.09%)<br>Internet Explorer (1.86%) <br> not set (1.34%) <br> Firefox (1.33%) |Safari (4.47%)<br> Chrome (3.41%) <br> | | 
 | **FY 2022 Totals** |**Chrome (51.49%)** <br> **bitdiscovery (12.34%)** <br>  Edge (4.97%) <br> Safari (4.65%) <br> Firefox (2.44%) <br> not set (1.14%)  |**Safari (11.00%)** <br> Chrome (8.34%)| |  
 | September 2022 |**Chrome (53.29%)** <br>Edge (6.82%)<br>Safari (5.63%)<br>(not set) (5.48%)  <br>Firefox (2.38%) |**Safari (13.36%)**<br> **Chrome (10.40%)** <br> | | 
