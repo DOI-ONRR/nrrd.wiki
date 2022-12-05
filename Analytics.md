@@ -10,6 +10,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Nov 2022 |17,316|7,364|6,275|
 Oct 2022 |53,740|23,379|19,644|
 **FY 2022 Totals** |**180,996**|**85,299**|**73,656**|
 Sep 2022 |12,586|5,494|4,784|
@@ -33,6 +34,7 @@ Oct 2021 |13,819|6,057|5,216||||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Nov 2022|[November 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_11.pdf)
 Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_10.pdf)
 Sep 2022|[September 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_09.pdf)|
 Aug 2022|[August 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_08.pdf)|
