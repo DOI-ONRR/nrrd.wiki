@@ -52,6 +52,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| November 2022|58|3 (5), disbursement (2)|
 | October 2022|169|276994 (29), 3 (5), 999004 (3)|
 | **FY 2022 Totals**|**701**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|  | 
 | September 2022|41|3 (5), oil (2)|
@@ -74,6 +75,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| November 2022 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> not set | 3,061 (31.56%) <br> 2,268 (23.38%) <br> 402 (4.14%) | |
 | October 2022 | [Home](https://revenuedata.doi.gov/)  <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)  <br> [Query Data](https://revenuedata.doi.gov/query-data//) | 15,801 (60.05%) <br> 2,771 (10.53%) <br> 986 (3.75%) | |
 | **FY 2022 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Archive](https://archive.revenuedata.doi.gov/) | 24,477 (25.51%) <br> 19,912 (20.75%) <br> 4,544 (4.74%) | |
 | September 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br> [Home](https://revenuedata.doi.gov/)  <br> [AML Reclamation Program](https://revenuedata.doi.gov/how-revenue-works/aml-reclamation-program/) | 2,208 (35.07%) <br> 1,126 (17.88%) <br> 297 (4.72%) | |
