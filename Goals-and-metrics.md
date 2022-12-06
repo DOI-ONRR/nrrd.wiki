@@ -50,43 +50,44 @@ _Goals and metrics_
 * Monitor GitHub work tasks to improve efficiency 
     * Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?  
         * Action: Track velocity categorization on spreadsheet  
-	* Action: Track if any data issues identified after release 
-b.	Streamline data update process
-i.	Action: Enhance data updates by consolidating monthly and annual files. 
-ii.	Action: Goal for fiscal year 23 – consolidate production file into 1 file that contains all data
-c.	Load time (Technical/User experience)
-i.	Action: Track performance metric in Lighthouse report and address if there’s low performance at release.
-d.	Vulnerability Disclosure Policy
-i.	Action: Add webpage on the website and link to Bugcrowd
-ii.	Action: Monitor Bugcrowd submissions
-iii.	Action: Respond to any vulnerability submissions within 3 business days. 
-e.	Code coverage
-i.	Action: Test code coverage once a quarter. Have integration unit tests that test for code at 2%. Get up to 80%. 
-Data / Content 
+        * Action: Track if any data issues identified after release  
+* Streamline data update process  
+    * Action: Enhance data updates by consolidating monthly and annual files.  
+    * Action: Goal for fiscal year 23 – consolidate production file into 1 file that contains all data.  
+* Load time (Technical/User experience)  
+    * Action: Track performance metric in Lighthouse report and address if there’s low performance at release.  
+* Vulnerability Disclosure Policy  
+    * Action: Add webpage on the website and link to Bugcrowd  
+    * Action: Monitor Bugcrowd submissions  
+    * Action: Respond to any vulnerability submissions within 3 business days. 
+* Code coverage  
+    * Action: Test code coverage once a quarter. Have integration unit tests that test for code at 2%. Get up to 80%. 
 
-8.	The site has a proper scope and amount of DOI public data available to reduce the number of data requests fielded by DORC or DOI public affairs on this data. (Business/user experience)
-a.	Action: DORC forwards emails/inquires and ODDD tracks data requests – quarterly
-b.	Action: Track # of FOIA Requests related to NRRD – annually
-9.	Efficient, documented, replicable processes to update and maintain data and content on the website. 
-a.	Perform data set audits
-i.	Action: Audit at least 1 data set to ensure fields in files match fields in query tool and explore data
-b.	Perform annual content audits
-ii.	Action: Identify outdated content
-iii.	Action: Identify content with a reading level greater than 10
-iv.	Action: Identify any manually curated content that can be automated.
+### Data/Content 
 
-c.	Action: Update content calendar with approximate time frames for data 
-i.	Examples:
-1.	Coal Excise Tax
-2.	GoMESA Disbursements
-3.	Fiscal year data
+**1. The site has a proper scope and amount of DOI public data available to reduce the number of data requests fielded by DORC or DOI public affairs on this data. (Business/user experience)**  
+* Action: DORC forwards emails/inquires and ODDD tracks data requests – quarterly  
+* Action: Track # of FOIA Requests related to NRRD – annually
 
-2.	Proactive Disclosure
-a.	Action: Identify data sets or information that can be made publicly available to avoid FOIA requests.  
-i.	OGOR B Data
-ii.	Historical production data
-iii.	Historical monthly disbursements by commodity
-iv.	New renewable fact sheets by fiscal year
+**2. Efficient, documented, replicable processes to update and maintain data and content on the website.**  
+* Perform data set audits
+    * Action: Audit at least 1 data set to ensure fields in files match fields in query tool and explore data
+* Perform annual content audits  
+    * Action: Identify outdated content  
+    * Action: Identify content with a reading level greater than 10  
+    * Action: Identify any manually curated content that can be automated.  
+* Action: Update content calendar with approximate time frames for data  
+    * Examples:  
+        * Coal Excise Tax  
+        * GoMESA Disbursements  
+        * Fiscal year data
+
+**3. Proactive Disclosure**  
+* Action: Identify data sets or information that can be made publicly available to avoid FOIA requests.  
+    * OGOR B Data  
+    * Historical production data  
+    * Historical monthly disbursements by commodity  
+    * New renewable fact sheets by fiscal year
 
 
 
