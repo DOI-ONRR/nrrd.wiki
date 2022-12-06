@@ -5,24 +5,24 @@
 _Goals and metrics_
 
 ### Access/visibility
-**1. Users come to the site when looking for federal or Indian energy and mineral resource and revenue information.**
-    * Action: Track number of NRRD users 
+**1. Users come to the site when looking for federal or Indian energy and mineral resource and revenue information.**  
+* Action: Track number of NRRD users 
  	
-**2. Follow Section 508 Accessibility Requirements and Best Practices**
-    * Manuel Accessibility test
-        * Action:  Test webpages using lighthouse audits and screen reader annually
-            * Alt text on images (explore data and graphics)
-            * Menu navigation
-	    * Contrast
-            * Run accessibility tests on all attached documents
-	    * Historical data sets 
-	    * Fact Sheets
+**2. Follow Section 508 Accessibility Requirements and Best Practices**  
+* Manuel Accessibility test
+    * Action: Test webpages using lighthouse audits and screen reader annually  
+        * Alt text on images (explore data and graphics)
+        * Menu navigation  
+        * Contrast  
+        * Run accessibility tests on all attached documents  
+        * Historical data sets  
+        * Fact Sheets
    * Automatic Accessibility Test
-       * Action: Track lighthouse report at every release
-       * Action: Run automatic accessibility reports on documents 
+        * Action: Track lighthouse report at every release
+        * Action: Run automatic accessibility reports on documents 
    * Action: Fix at least one accessibility issue identified
        * Monthly Fact Sheets have accessibility issues
-   * Increase contrast on unselected homepage tabs
+       * Increase contrast on unselected homepage tabs
    * User testing
        * Action: Test 3 screen reader users per year
 
