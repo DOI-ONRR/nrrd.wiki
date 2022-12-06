@@ -20,7 +20,7 @@ _Goals and metrics_
    * Automatic Accessibility Test
        * Action: Track lighthouse report at every release
        * Action: Run automatic accessibility reports on documents 
-       * Action: Fix at least one accessibility issue identified
+   * Action: Fix at least one accessibility issue identified
        * Monthly Fact Sheets have accessibility issues
    * Increase contrast on unselected homepage tabs
    * User testing
