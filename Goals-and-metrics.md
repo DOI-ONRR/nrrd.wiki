@@ -26,31 +26,31 @@ _Goals and metrics_
    * User testing
        * Action: Test 3 screen reader users per year
 
-User Experience/Customer Service
+### User Experience/Customer Service
+**1. Users can find the data or information on the site that they are looking for. (User experience)**  
+* Usability testing/User interviews  
+    * Action: Track number of user interviews in each study. Recruit diverse users such as screen reader users for interviews. Track number of users contacted and possible users identified from inquiries.  
+* Track ODDD inquiries  
+    * Action: Track emails or reports  
 
-3.	Users can find the data or information on the site that they are looking for. (User experience)
-a.	Usability testing/User interviews
-i.	Action: Track number of user interviews in each study. Recruit diverse users such as screen reader users for interviews. Track number of users contacted and possible users identified from inquiries.
-b.	Track ODDD inquiries
-i.	Action: Track emails or reports
-4.	Users can understand the data and information presented on site (comprehension)
-a.	Target reading grade level - 10  
-i.	Action: Write site content to level 10 or lower. Tracked in the annual content audit.
-5.	Decisions based on Analytics
-a.	Action: Track monthly analytics
-b.	Action: What does NRRD use for search? Can we implement search.gov
+**2. Users can understand the data and information presented on site (comprehension)**  
+* Target reading grade level - 10  
+    * Action: Write site content to level 10 or lower. Tracked in the annual content audit. 
+ 
+**3. Decisions based on Analytics**  
+* Action: Track monthly analytics  
+* Action: What does NRRD use for search? Can we implement search.gov  
 
-6.	Outreach
-a.	Action: Track opportunities via content calendar 
-b.	Action: Publish 2 informative/knowledge sharing blogs each year 
+**4. Outreach**  
+* Action: Track opportunities via content calendar  
+* Action: Publish 2 informative/knowledge sharing blogs each year 
 
-Timely/Efficient Business and Technical Processes
-
-7.	Efficient, documented, replicable processes to update and maintain data and content on the website. (Business/technical)
-a.	Monitor GitHub work tasks to improve efficiency 
-i.	Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
-1.	Action: Track velocity categorization on spreadsheet
-2.	Action: Track if any data issues identified after release 
+### Timely/Efficient Business and Technical Processes  
+**1. Efficient, documented, replicable processes to update and maintain data and content on the website. (Business/technical)**  
+* Monitor GitHub work tasks to improve efficiency 
+    * Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?  
+        * Action: Track velocity categorization on spreadsheet  
+	* Action: Track if any data issues identified after release 
 b.	Streamline data update process
 i.	Action: Enhance data updates by consolidating monthly and annual files. 
 ii.	Action: Goal for fiscal year 23 – consolidate production file into 1 file that contains all data
@@ -90,39 +90,6 @@ iv.	New renewable fact sheets by fiscal year
 
 
 
-### Access/visibility
-**1. The site has a proper scope and amount of DOI public data available to **reduce the number of data requests fielded** by Data Optimization, Retrieval, and Coordination (DORC) or DOI public affairs on this data. (Business/user experience)**
-  - Number of DORC requests
-  - Track # of FOIA requests
-
-**2. Users come to the site when looking for federal or Native American energy and mineral resources and revenue information.**
-  - Number of NRRD users
-
-**3. Zero section 508 (accessibility) errors (Technical/user experience)**
-  - Accessibility tests
-  - User interviews
-
-### User experience/customer service
-**4. Users can find the data or information on the site that they are looking for. (User experience)**
-  - Usability testing/user interviews
-  - General user feelings about website
-  - Number of confused emails to Data Display or DORC
-
-**5. Users can understand the data and information presented on site (comprehension)**
-  - Target reading grade level - grade 10
-
-### Timely/efficient business and technical processes
-
-**6. Efficient, documented, replicable processes to update and maintain data and content on the website. (Business/technical)**
-  - Amount of Data Display/DORC time used to update data and perform routine maintenance on the site
-    - Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements
-    - Time DORC spends compiling data for us
-  - Number of updates that are made on schedule—timeline from when data is available to when data makes it on the website
-  - Ability for more than one member of the NRRD team to update data (with ONRR-furnished equipment)
-  - Number of manual steps in data update process
-  - Decrease amount of manually curated data content that could be data-driven on the site
-  - [Load time](https://github.com/ONRR/nrrd/wiki/Checking-load-time-performance) (Technical/user experience) 
-  - Code coverage
 
 ## What does success look like for our blog?
 
