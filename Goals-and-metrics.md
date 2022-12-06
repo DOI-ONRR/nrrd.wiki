@@ -5,6 +5,92 @@
 _Goals and metrics_
 
 ### Access/visibility
+**1. Users come to the site when looking for federal or Indian energy and mineral resource and revenue information.**
+    * Action: Track number of NRRD users 
+ 	
+**2. Follow Section 508 Accessibility Requirements and Best Practices**
+    * Manuel Accessibility test
+        * Action:  Test webpages using lighthouse audits and screen reader annually
+            * Alt text on images (explore data and graphics)
+            * Menu navigation
+	    * Contrast
+            * Run accessibility tests on all attached documents
+	    * Historical data sets 
+	    * Fact Sheets
+   * Automatic Accessibility Test
+       * Action: Track lighthouse report at every release
+       * Action: Run automatic accessibility reports on documents 
+       * Action: Fix at least one accessibility issue identified
+       * Monthly Fact Sheets have accessibility issues
+   * Increase contrast on unselected homepage tabs
+   * User testing
+       * Action: Test 3 screen reader users per year
+
+User Experience/Customer Service
+
+3.	Users can find the data or information on the site that they are looking for. (User experience)
+a.	Usability testing/User interviews
+i.	Action: Track number of user interviews in each study. Recruit diverse users such as screen reader users for interviews. Track number of users contacted and possible users identified from inquiries.
+b.	Track ODDD inquiries
+i.	Action: Track emails or reports
+4.	Users can understand the data and information presented on site (comprehension)
+a.	Target reading grade level - 10  
+i.	Action: Write site content to level 10 or lower. Tracked in the annual content audit.
+5.	Decisions based on Analytics
+a.	Action: Track monthly analytics
+b.	Action: What does NRRD use for search? Can we implement search.gov
+
+6.	Outreach
+a.	Action: Track opportunities via content calendar 
+b.	Action: Publish 2 informative/knowledge sharing blogs each year 
+
+Timely/Efficient Business and Technical Processes
+
+7.	Efficient, documented, replicable processes to update and maintain data and content on the website. (Business/technical)
+a.	Monitor GitHub work tasks to improve efficiency 
+i.	Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
+1.	Action: Track velocity categorization on spreadsheet
+2.	Action: Track if any data issues identified after release 
+b.	Streamline data update process
+i.	Action: Enhance data updates by consolidating monthly and annual files. 
+ii.	Action: Goal for fiscal year 23 – consolidate production file into 1 file that contains all data
+c.	Load time (Technical/User experience)
+i.	Action: Track performance metric in Lighthouse report and address if there’s low performance at release.
+d.	Vulnerability Disclosure Policy
+i.	Action: Add webpage on the website and link to Bugcrowd
+ii.	Action: Monitor Bugcrowd submissions
+iii.	Action: Respond to any vulnerability submissions within 3 business days. 
+e.	Code coverage
+i.	Action: Test code coverage once a quarter. Have integration unit tests that test for code at 2%. Get up to 80%. 
+Data / Content 
+
+8.	The site has a proper scope and amount of DOI public data available to reduce the number of data requests fielded by DORC or DOI public affairs on this data. (Business/user experience)
+a.	Action: DORC forwards emails/inquires and ODDD tracks data requests – quarterly
+b.	Action: Track # of FOIA Requests related to NRRD – annually
+9.	Efficient, documented, replicable processes to update and maintain data and content on the website. 
+a.	Perform data set audits
+i.	Action: Audit at least 1 data set to ensure fields in files match fields in query tool and explore data
+b.	Perform annual content audits
+ii.	Action: Identify outdated content
+iii.	Action: Identify content with a reading level greater than 10
+iv.	Action: Identify any manually curated content that can be automated.
+
+c.	Action: Update content calendar with approximate time frames for data 
+i.	Examples:
+1.	Coal Excise Tax
+2.	GoMESA Disbursements
+3.	Fiscal year data
+
+2.	Proactive Disclosure
+a.	Action: Identify data sets or information that can be made publicly available to avoid FOIA requests.  
+i.	OGOR B Data
+ii.	Historical production data
+iii.	Historical monthly disbursements by commodity
+iv.	New renewable fact sheets by fiscal year
+
+
+
+### Access/visibility
 **1. The site has a proper scope and amount of DOI public data available to **reduce the number of data requests fielded** by Data Optimization, Retrieval, and Coordination (DORC) or DOI public affairs on this data. (Business/user experience)**
   - Number of DORC requests
   - Track # of FOIA requests
