@@ -34,6 +34,7 @@ Oct 2021 |13,819|6,057|5,216||||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Dec 2022|[December 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_12.pdf)
 Nov 2022|[November 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_11.pdf)
 Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_10.pdf)
 Sep 2022|[September 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY22/nrrd_2022_09.pdf)|
