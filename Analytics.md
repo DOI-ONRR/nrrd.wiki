@@ -10,6 +10,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Dec 2022 |12,638|5,553|4,856|
 Nov 2022 |17,316|7,346|6,275|
 Oct 2022 |53,740|23,379|19,644|
 **FY 2022 Totals** |**180,996**|**85,299**|**73,656**|
@@ -53,6 +54,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| December 2022|69|3 (5), accounting date (3), gomesa (2), lh operating (2), nymex (2)|
 | November 2022|58|3 (5), disbursement (2)|
 | October 2022|169|276994 (29), 3 (5), 999004 (3)|
 | **FY 2022 Totals**|**701**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|  | 
@@ -76,6 +78,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| December 2022 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> not set | 2,438 (36.58%) <br> 1,140 (17.11%) <br> 331 (4.97%) | |
 | November 2022 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> not set | 3,061 (31.56%) <br> 2,268 (23.38%) <br> 402 (4.14%) | |
 | October 2022 | [Home](https://revenuedata.doi.gov/)  <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)  <br> [Query Data](https://revenuedata.doi.gov/query-data//) | 15,801 (60.05%) <br> 2,771 (10.53%) <br> 986 (3.75%) | |
 | **FY 2022 Totals** | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>[Archive](https://archive.revenuedata.doi.gov/) | 24,477 (25.51%) <br> 19,912 (20.75%) <br> 4,544 (4.74%) | |
@@ -98,6 +101,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| December 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Home](https://revenuedata.doi.gov/)  |1,835<br>422<br>241| Google<br>Direct<br>onrr.gov| |
 | November 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Home](https://revenuedata.doi.gov/)  |2,377<br>652<br>248| Google<br>Direct<br>onrr.gov| |
 | October 2022 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)|13,914<br>1,560<br>761| Direct<br>Google<br>Direct| |
 | **FY 2022 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)<br>[Home](https://revenuedata.doi.gov/) <br>[Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)| 14,483<br>7,406<br>5,066| Direct<br>Direct<br>Google| |
@@ -121,6 +125,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| December 2022|68.56% | 1.11% | 30.33% |  |
 | November 2022|73.87% | 1.20% | 24.94% |  |
 | October 2022|91.80% | 0.37% | 7.82% |  |
 | **FY 2022 Totals**| **79.33%** | **1.03%** | **19.64%** |  |
@@ -147,6 +152,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| December 2022 |**Chrome (45.04%)** <br> Safari (9.38%) <br> Edge (7.00%) <br> (not set) (4.39%) <br> Firefox (2.02%) |**Safari (16.90%)** <br> **Chrome (12.02%)** | | 
 | November 2022 |**Chrome (58.12%)** <br> Edge (6.02%) <br> Safari (5.83%) <br> (not set) (4.20%) <br> Firefox (1.79%) |**Safari (12.05%)** <br> Chrome (8.74%) | | 
 | October 2022 |**Chrome (80.38%)** <br>Safari (3.69%)<br>Edge (2.09%)<br>Internet Explorer (1.86%) <br> not set (1.34%) <br> Firefox (1.33%) |Safari (4.47%)<br> Chrome (3.41%) <br> | | 
 | **FY 2022 Totals** |**Chrome (51.49%)** <br> **bitdiscovery (12.34%)** <br>  Edge (4.97%) <br> Safari (4.65%) <br> Firefox (2.44%) <br> not set (1.14%)  |**Safari (11.00%)** <br> Chrome (8.34%)| |  
