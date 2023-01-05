@@ -5,9 +5,9 @@ Branches are where we make changes to a specific part of the website before comm
 
 2. Set the current branch to dev. 
 3. Pull origin. You can do this by either hitting the Pull Origin button or clicking the down arrow next to Pull Origin. The button and the down arrow will only display if there are commits in dev that you don’t currently have on your machine. If there is anything available for you to click on that says pull origin – do it before proceeding.
-4. Create a new branch in by opening the current branch menu and hitting ‘New branch.’ 
+4. Create a new branch by opening the current branch menu and hitting ‘New branch.’ 
 ![Screenshot of Github desktop with new branch button highlighted](https://github.com/DOI-ONRR/research/blob/cf6247ee53c36f872f8c35773101a9e59c763c2c/assets/img/branch-newbranch.png)
-5. Enter a branch name into the text box that says ‘name’, then hit Create branch. Make sure your branch name is brief and explains what it’s for. The name is case sensitive and is what will go into the preview URL for the pull request.  
+5. Enter a branch name into the text box, then hit Create branch. Make sure your branch name is brief and explains what it’s for. The name is case sensitive and is what will go into the preview URL for the pull request.  
 ![Screenshot of Github desktop with create branch name text entry box highlighted](https://github.com/DOI-ONRR/research/blob/cf6247ee53c36f872f8c35773101a9e59c763c2c/assets/img/branch-create%20copy.png)
 6. With the new branch open in Github Desktop, open Atom on your machine. Go to File-Open Folder and Select the repository you are working with. 
 ![Screenshot of Atom with Open Folder command highlighted](https://github.com/DOI-ONRR/research/blob/cf6247ee53c36f872f8c35773101a9e59c763c2c/assets/img/branch-atom1.png)
