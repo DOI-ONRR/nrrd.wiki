@@ -53,7 +53,7 @@ More details about our team can be found [here](https://github.com/ONRR/nrrd/wik
 * **2019**: Our team continued to work in the open to make our data publicly available and design with users and training career government team members in digital skills. 
 * **January 2019**: The OPEN Government Data Act was signed into law requiring government data to be open, machine-readable, user-centered and tracked using analytics and metrics.
 * **2020**: We took on a second website, [onrr.gov](https://onrr.gov), and commenced work on redesigning this site. 
-* **Fall 2022**: The new redesign of [onrr.gov](https://onrr.gov) went live.
+* **Fall 2022**: The new redesign of [onrr.gov](https://onrr.gov) launched.
 * **2023 forward**: We continue to train our career government team members and have augmented our team with interns and contractors.
 
 ## Current status
