@@ -15,6 +15,14 @@ We're in the process of migrating the style guide from Fractal to a React-based 
 
 - [Current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
+**Role**|**Responsibilities**|**Currently Filled By**
+:-----:|:-----:|:-----:
+Product Owner|Defines the product vision and makes sure what we’re working on carries out that vision.|Maroya Faied
+Developer|Writes the code, develops the technical strategy, and decides on technical tool sets.|Jeff Schwartz (volunteering through Open Opportunities)
+UX Designer|onducts user research to understand user needs and designs the site to meet those needs.|Erin Elzi and Alexandra McNally
+Program Analyst|Makes sure we have current and accurate data and interfaces with other groups within ONRR.|Lindsay Goldstein
+Content Strategist|Develops strategy for and maintains all content on the site.|Christine Thomas
+
 ## Meetings
 The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
 
