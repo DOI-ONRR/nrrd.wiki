@@ -7,9 +7,11 @@ Follow the instructions in the [onboarding checklist](Onboarding-checklist) to c
 ### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
 This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
 
-### Styleguide for the Natural Resources Revenue Data website
+### [Office of Natural Resources Revenue website](https://onrr.gov)
+This site is the public, front-facing site for the Office of Natural Resources Revenue (ONRR). ONRR collects, accounts for, and verifies energy and mineral revenues. We then distribute the funds to States, American Indians, and the U.S. Treasury.
 
-We're in the process of migrating the style guide from Fractal to a React-based pattern library.
+### [Open Data, Design, and Development blog](https://blog-nrrd.doi.gov/)
+This site is our team's blog. We write share thoughts about our current learnings and projects here.
 
 ## Project team
 
