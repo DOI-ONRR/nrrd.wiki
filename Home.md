@@ -25,7 +25,7 @@ We work for the people of the United States, and thus believe [our product and w
 Our team is comprised of:
 
 - product manager (1)
-- developers (2)
+- developers (1)
 - user experience designer (2)
 - content strategist (1)
 - program analyst (1)
