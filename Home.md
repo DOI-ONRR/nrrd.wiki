@@ -45,7 +45,7 @@ Our larger team includes data governance and data management specialists.
 
 We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
-More details about our team can be found [here](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#project-team).
+More details about our team can be found [here](https://github.com/ONRR/nrrd/wiki/Joining-the-Open-Data,-Design,-and-Development-(ODDD)-project-team#project-team).
 
 ## Project background
 
