@@ -20,6 +20,17 @@ We work in the open, with open-source tools. We believe this approach is a good 
 
 We work for the people of the United States, and thus believe [our product and work processes must be accessible and inclusive to everyone]( https://revenuedata.doi.gov/blog/our-duty-design-for-accessibility/). As a result, accessibility is among our core success metrics.
 
+## Products we maintain
+
+### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
+This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
+
+### [Office of Natural Resources Revenue website](https://onrr.gov)
+This site is the public, front-facing site for the Office of Natural Resources Revenue (ONRR). ONRR collects, accounts for, and verifies energy and mineral revenues. We then distribute the funds to States, American Indians, and the U.S. Treasury. The onrr.gov wiki and repo can be found [here](https://github.com/ONRR/onrr.gov-site/wiki).
+
+### [Open Data, Design, and Development blog](https://blog-nrrd.doi.gov/)
+This site is our team's blog. We share thoughts about our current learnings and projects here. The blog wiki and repo can be found [here](https://github.com/DOI-ONRR/blog-nrrd/wiki).
+
 ## Team
 
 Our team is comprised of:
