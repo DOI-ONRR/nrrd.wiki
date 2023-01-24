@@ -26,7 +26,16 @@ This site is our team's blog. We share thoughts about our current learnings and 
 **Content Strategist**|Develops strategy for and maintains all content on the site.|Christine Thomas
 
 # Meetings
-The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
+
+Our team works in Agile, which is a development framework that encourages:
+* iterative development
+* disciplined project management
+* frequent inspection and adaptation
+* teamwork, self-organization and accountability
+* rapid delivery of high-quality product
+* a business approach that aligns development with customer needs and company goals
+
+The table below outlines the regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
 
 Meeting             | Description | Regularity | Duration
 ------------------- | ----------- | ---------- | --- 
