@@ -11,7 +11,7 @@ This site provides open data about natural resource management on federal lands 
 This site is the public, front-facing site for the Office of Natural Resources Revenue (ONRR). ONRR collects, accounts for, and verifies energy and mineral revenues. We then distribute the funds to States, American Indians, and the U.S. Treasury.
 
 ### [Open Data, Design, and Development blog](https://blog-nrrd.doi.gov/)
-This site is our team's blog. We write share thoughts about our current learnings and projects here.
+This site is our team's blog. We share thoughts about our current learnings and projects here.
 
 ## Project team
 
