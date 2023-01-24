@@ -2,7 +2,7 @@
 
 Follow the instructions in the [onboarding checklist](Onboarding-checklist) to create an issue that will guide you through tasks that will lead you through the product orientation and get you up to speed and contributing in no time. Track your progress by checking the boxes as you complete tasks.
 
-## Products we maintain
+# Products we maintain
 
 ### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
 This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
@@ -13,7 +13,7 @@ This site is the public, front-facing site for the Office of Natural Resources R
 ### [Open Data, Design, and Development blog](https://blog-nrrd.doi.gov/)
 This site is our team's blog. We share thoughts about our current learnings and projects here. The blog wiki and repo can be found [here](https://github.com/DOI-ONRR/blog-nrrd/wiki).
 
-## Project team
+# Project team
 
 - [Current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
@@ -25,7 +25,7 @@ This site is our team's blog. We share thoughts about our current learnings and 
 **Program Analyst**|Makes sure we have current and accurate data and interfaces with other groups within ONRR.|Lindsay Goldstein
 **Content Strategist**|Develops strategy for and maintains all content on the site.|Christine Thomas
 
-## Meetings
+# Meetings
 The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
 
 Meeting             | Description | Regularity | Duration
