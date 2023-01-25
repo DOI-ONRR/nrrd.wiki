@@ -31,7 +31,7 @@ Our team works in Agile, which is a development framework that encourages:
 * iterative development
 * disciplined project management
 * frequent inspection and adaptation
-* teamwork, self-organization and accountability
+* teamwork, self-organization, and accountability
 * rapid delivery of high-quality product
 * a business approach that aligns development with customer needs and company goals
 
@@ -48,7 +48,7 @@ Meeting             | Description | Regularity | Duration
 
 ### Our 2-week sprints (DevOps)
 
-* Each 2-week sprint includes daily standups, sprint planning, weekly synch up, sprint demo, and sprint review/retro.
+* Each 2-week sprint includes: daily standups, weekly synch up, bi-weekly sprint planning, bi-weekly sprint review/retro, and bi-weekly sprint demo.
 * We decide what individuals are working on at the beginning of each sprint. We define sprint goals based on previous velocity estimates. 
 * Everything goes into the two-weeks sprints. This includes user research, design, content strategy, development, analysis, and quality reviews.  
 
@@ -57,7 +57,7 @@ Meeting             | Description | Regularity | Duration
 ### Long-term planning (DevOps, product management)
 * Epics are every 6 weeks. We plan epics in a road mapping session (one-hour meeting) at the beginning of the epic to decide what goes into the epic.
 * We refine the backlog once a month. We remove old issues and prioritize and estimate ones we want to keep.  
-* We conduct ad hoc design studios, as needed, to shape solutions for larger projects. 
+* We conduct ad hoc design studios, as needed, to shape solutions for larger projects. Ad hoc design studios occur when there is a request for a new product or we see an area to improve upon. Design studios usually include group brainstorming, individual prototyping, sharing and hole-poking of prototypes, and coming to a decision on a prototype. User testing and user research can also be involved.
 
 ![Image showing a breakdown of long-term planning.](https://github.com/DOI-ONRR/research/blob/master/assets/img/LongTermPlanning.PNG)
 
