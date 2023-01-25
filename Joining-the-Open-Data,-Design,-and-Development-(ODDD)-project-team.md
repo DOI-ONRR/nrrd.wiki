@@ -20,7 +20,7 @@ This site is our team's blog. We share thoughts about our current learnings and 
 **Role**|**Responsibilities**|**Currently Filled By**
 :-----:|:-----:|:-----:
 **Product Owner**|Defines the product vision and makes sure what we’re working on carries out that vision.| Maroya Faied
-**Developer**|Writes the code, develops the technical strategy, and decides on technical tool sets.| Jeff Schwartz (volunteering part-time through Open Opportunities)
+**Developer**|Writes the code, develops the technical strategy, and decides on technical tool sets.| Jeff Schwartz (volunteering part-time through [Open Opportunities](https://openopps.usajobs.gov/))
 **UX Designer**|Conducts user research to understand user needs and designs the site to meet those needs.| Erin Elzi and Alexandra McNally
 **Program Analyst**|Makes sure we have current and accurate data and interfaces with other groups within ONRR.| Lindsay Goldstein
 **Content Strategist**|Develops strategy for and maintains all content on the site.| Christine Thomas
