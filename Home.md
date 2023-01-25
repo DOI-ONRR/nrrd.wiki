@@ -50,7 +50,7 @@ More details about our team can be found in the [joining our team](https://githu
 ## Project background
 
 * **2011**: The U.S. Department of the Interior (DOI) entered into the international [Extractives Industry Transparency Initiative](https://eiti.org/) (EITI). 
-* **December 2012**: Planning work started to get the U.S. involved with the Extractive Industries Transparency Initiative (USEITI).
+* **December 2012**: Planning work started to get the U.S. involved with the Extractive Industries Transparency Initiative.
 * **May 2013**: The OMB issued an [Open Data Policy (M 13-13)](https://digital.gov/open-data-policy-m-13-13/) requiring government agencies to make datasets open and available to the public and to engage with customers when doing so.
 * **December 2013**: The U.S. submitted an application to participate to the EITI International Board, which was developed by the MSG after engaging with stakeholders across the country.
 * **July 2014**: Kicked off the project with [18F](https://18f.gsa.gov/) after initial research done by a [Presidential Innovation Fellow](https://presidentialinnovationfellows.gov/).
