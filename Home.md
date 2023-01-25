@@ -26,10 +26,10 @@ We work for the people of the United States, and thus believe [our product and w
 This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
 
 ### [Office of Natural Resources Revenue website](https://onrr.gov)
-This site is the public, front-facing site for the Office of Natural Resources Revenue (ONRR). ONRR collects, accounts for, and verifies energy and mineral revenues. We then distribute the funds to States, American Indians, and the U.S. Treasury. The onrr.gov wiki and repo can be found [here](https://github.com/ONRR/onrr.gov-site/wiki).
+This site is the public, front-facing site for the Office of Natural Resources Revenue (ONRR). ONRR collects, accounts for, and verifies energy and mineral revenues. We then distribute the funds to States, American Indians, and the U.S. Treasury. The [onrr.gov wiki and repo](https://github.com/ONRR/onrr.gov-site/wiki) contains more information about our work.
 
 ### [Open Data, Design, and Development blog](https://blog-nrrd.doi.gov/)
-This site is our team's blog. We share thoughts about our current learnings and projects here. The blog wiki and repo can be found [here](https://github.com/DOI-ONRR/blog-nrrd/wiki).
+This site is our team's blog. We share thoughts about our current learnings and projects here. The [blog wiki and repo](https://github.com/DOI-ONRR/blog-nrrd/wiki) contains more information about our work.
 
 ## Team
 
@@ -45,7 +45,7 @@ Our larger team includes data governance and data management specialists.
 
 We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
-More details about our team can be found [here](https://github.com/ONRR/nrrd/wiki/Joining-the-Open-Data,-Design,-and-Development-(ODDD)-project-team#project-team).
+More details about our team can be found in the [joining our team](https://github.com/ONRR/nrrd/wiki/Joining-the-Open-Data,-Design,-and-Development-(ODDD)-project-team#project-team) section of this wiki.
 
 ## Project background
 
