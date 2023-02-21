@@ -15,17 +15,10 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![interface to select a release from dev into master](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-dev-master.PNG)
 
-5. Fill in the PR description with a list of major changes in that release as well as a preview link. 
+5. Fill in the PR description with a list of major changes in that release as well as a checklist for the new datasets. Provide a preview link to the development site. 
 
-![Template for release description in pull request](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-release-description.PNG)
+![image](https://user-images.githubusercontent.com/40175688/220364638-10369c79-73fd-42b1-ad25-df7108912402.png)
 
-6. Draft [a new release](https://github.com/ONRR/nrrd/releases), drawing heavily from your list of changes/issues in your release PR.
-     - Fill in the box for tag version with a “v” and your release number (no spaces). 
-     - Select master for the target branch. This is the branch where the release will be published.
-     - Fill in the version number (with a “v”) and the date for the release title.
-     - Save the release as a draft.
-
-![Tab layout showing placement and number of releases](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release-tab.PNG)
 
 7. Use the [Preview link for the dev branch](https://dev-nrrd.app.cloud.gov/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
@@ -36,17 +29,26 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 9. The assigned team members should review changes, commits, and the preview to make sure everything looks as expected.
 
-10. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
+10. Draft [a new release](https://github.com/ONRR/nrrd/releases), drawing heavily from your list of changes/issues in your release PR.
+     - Fill in the box for tag version with a “v” and your release number (no spaces). 
+     - Select master for the target branch. This is the branch where the release will be published.
+     - Fill in the version number (with a “v”) and the date for the release title.
+     - Save the release as a draft.
+
+![image](https://user-images.githubusercontent.com/40175688/220366602-6d94d14e-7a27-4825-b008-b90d85d21d42.png)
+
+
+11. Once the assigned team members have reviewed and approved the PR, the product manager – or the team member acting in that capacity – will review and merge the PRs to the live site.
 
 ![Pull request merge button](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/merge-button.PNG)
 
-11. Publish the draft GitHub release that you set up in step 5.
+12. Publish the draft GitHub release that you set up in step 10.
 
 ![Release interface to describe this release](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/release.PNG)
 
-12. Make sure Federalist successfully built the site and verify that the changes are live as expected (can take 5-10 minutes).
+13. Make sure ![Circle Ci](https://app.circleci.com/pipelines/github/DOI-ONRR/nrrd) successfully built the site and verify that the changes are live as expected (can take 20-30 minutes).
 
-![Federalist build confirmation panel](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/federalist-build.PNG)
+![image](https://user-images.githubusercontent.com/40175688/220367186-ab15ee82-083c-46b3-a5ab-4113782d8eb4.png)
 
 ### Notify DORC
 
