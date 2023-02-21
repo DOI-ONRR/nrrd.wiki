@@ -44,7 +44,7 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 12. Publish the draft GitHub release that you set up in step 10.
 
-13. Make sure ![Circle Ci](https://app.circleci.com/pipelines/github/DOI-ONRR/nrrd) successfully built the site and verify that the changes are live as expected (can take 20-30 minutes).
+13. Make sure [Circle Ci](https://app.circleci.com/pipelines/github/DOI-ONRR/nrrd) successfully built the site and verify that the changes are live as expected (can take 20-30 minutes).
 
 ![image](https://user-images.githubusercontent.com/40175688/220367186-ab15ee82-083c-46b3-a5ab-4113782d8eb4.png)
 
