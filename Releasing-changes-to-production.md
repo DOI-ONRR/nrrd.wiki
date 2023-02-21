@@ -11,7 +11,7 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
      - A routine data update would be a minor version.
      - Re-branding the website from USEITI to NRRD was a major version.
 3. Open a PR with the release changes branch and assign a team member to review it. Once it has been reviewed, merge this PR to `dev`.
-4. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role).
+4. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role). If you are releasing a new blog, this step will need to be done in the blog-nrrd repository as well.
 
 ![interface to select a release from dev into master](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-dev-master.PNG)
 
