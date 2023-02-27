@@ -147,7 +147,7 @@ Here are issues found in the CY21 Federal Revenue by Company dataset:
 
 Every year, DORC sends us a revenue true-up file from the previous several years.
 * Create and publish a new branch for this revenue true-up.
-* At GitHub\nrrd\database\static\csv\revenue, be sure to remove any individual monthly revenue that the true-up is replacing first.
+* At GitHub\nrrd\database\static\csv\revenue, be sure to remove any individual monthly revenue files that this true-up is replacing first.
 * After those individual files are removed, open the "Jan 2005-Oct 2022 Revenues for NRRD_CSV" file.
 * Within this file, delete out the months that the new true-up is updating.
 * Then, add in the new data to this file. Check to make sure all data is present before saving the file.
