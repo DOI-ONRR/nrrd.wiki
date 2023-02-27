@@ -32,6 +32,7 @@
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
   * [Checking load time performance](Checking-load-time-performance)
+  * [Blog metrics](https://github.com/DOI-ONRR/nrrd/wiki/Goals-and-metrics#what-does-success-look-like-for-our-blog)
 * [Analytics](Analytics)
   * [Analytics archive](analytics-archive)
 * [DAP templates & instructions](Analytics-Reports)
