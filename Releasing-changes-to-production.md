@@ -153,7 +153,7 @@ Every year, DORC sends us a revenue true-up file from the previous several years
 * Then, add in the new data to this file. 
 * Make sure the entire revenue column is formatted as a number, NOT as a currency (this was an issue with the 2023 dataset).
 * Check to make sure all data is present before saving the file.
-* Save the file.
+* Save the file, then rename the file to have the most recent month in the file name. (Jan 2005-MONTH YEAR Revenues for NRRD_CSV)
 * Create the PR.
 
 ## Appendix: things to check while reviewing changes
