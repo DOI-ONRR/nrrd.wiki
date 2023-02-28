@@ -150,7 +150,9 @@ Every year, DORC sends us a revenue true-up file from the previous several years
 * At GitHub\nrrd\database\static\csv\revenue, be sure to remove any individual monthly revenue files that this true-up is replacing first.
 * After those individual files are removed, open the "Jan 2005-Oct 2022 Revenues for NRRD_CSV" file.
 * Within this file, delete out the months that the new true-up is updating.
-* Then, add in the new data to this file. Check to make sure all data is present before saving the file.
+* Then, add in the new data to this file. 
+* Make sure the entire revenue column is formatted as a number, NOT as a currency (this was an issue with the 2023 dataset).
+* Check to make sure all data is present before saving the file.
 * Save the file.
 * Create the PR.
 
