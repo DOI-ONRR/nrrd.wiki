@@ -10,6 +10,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Feb 2023 |17,013|7,079|6,235|
 Jan 2023 |14,456|6,216|5,504|
 Dec 2022 |12,638|5,553|4,856|
 Nov 2022 |17,316|7,346|6,275|
@@ -36,6 +37,7 @@ Oct 2021 |13,819|6,057|5,216||||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Feb 2023|[January 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_02.pdf)
 Jan 2023|[January 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_01.pdf)
 Dec 2022|[December 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_12.pdf)
 Nov 2022|[November 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2022_11.pdf)
@@ -56,6 +58,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| February 2023|100|3 (5), nymex (3), anderson (2), disbursements (2), land distrobution (2), spring tx (2), turo (2)|
 | January 2023|69|3 (5), nymex (3), gomesa (2), leases (2), style guide (2)|
 | December 2022|69|3 (5), accounting date (3), gomesa (2), lh operating (2), nymex (2)|
 | November 2022|58|3 (5), disbursement (2)|
@@ -81,6 +84,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| February 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> [Archive](https://archive.revenuedata.doi.gov/)| 2,731 (34.27%) <br> 1,434 (17.99%) <br> 528 (6.62%) | |
 | January 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> [Archive](https://archive.revenuedata.doi.gov/)| 2,495 (35.54%) <br> 1,276 (18.18%) <br> 316 (4.50%) | |
 | December 2022 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> not set | 2,438 (36.58%) <br> 1,140 (17.11%) <br> 331 (4.97%) | |
 | November 2022 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  <br> not set | 3,061 (31.56%) <br> 2,268 (23.38%) <br> 402 (4.14%) | |
@@ -105,6 +109,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| February 2023 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/)  |1,982<br>788<br>523| Google<br>Direct<br>Direct| |
 | January 2023 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive](https://archive.revenuedata.doi.gov/)  |1,798<br>594<br>314| Google<br>Direct<br>Direct| |
 | December 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Home](https://revenuedata.doi.gov/)  |1,835<br>422<br>241| Google<br>Direct<br>onrr.gov| |
 | November 2022 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> [Home](https://revenuedata.doi.gov/)  |2,377<br>652<br>248| Google<br>Direct<br>onrr.gov| |
@@ -130,6 +135,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| February 2023|76.17% | 0.94% | 22.89% |  |
 | January 2023|72.93% | 0.82% | 26.25% |  |
 | December 2022|68.56% | 1.11% | 30.33% |  |
 | November 2022|73.87% | 1.20% | 24.94% |  |
@@ -158,6 +164,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| February 2023 |**Chrome (45.82%)** <br> **(not set) (13.51%)** <br> Edge (6.56%) <br> Safari (6.19%) <br> Firefox (2.14%) |**Safari (13.41%)** <br> Chrome (9.96%) | | 
 | January 2023 |**Chrome (47.33%)** <br> (not set) (8.13%) <br> Edge (7.17%) <br> Safari (5.84%) <br> Firefox (2.05%) |**Safari (14.70%)** <br> **Chrome (11.74%)** | | 
 | December 2022 |**Chrome (45.04%)** <br> Safari (9.38%) <br> Edge (7.00%) <br> (not set) (4.39%) <br> Firefox (2.02%) |**Safari (16.90%)** <br> **Chrome (12.02%)** | | 
 | November 2022 |**Chrome (58.12%)** <br> Edge (6.02%) <br> Safari (5.83%) <br> (not set) (4.20%) <br> Firefox (1.79%) |**Safari (12.05%)** <br> Chrome (8.74%) | | 
@@ -186,6 +193,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Feb 2023|409|269|
 |Jan 2023|393|142|
 |Dec 2022|285|154|
 |Nov 2022|671|231|
