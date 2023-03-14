@@ -87,6 +87,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
 1. Copy and paste only the new data (from the new .CSV file you previously saved to your computer) (don't upload the row headers) to existing .CSV file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
    * Note: For monthly revenue data, you just need to copy the entire .CSV file over to the folder. There is no need to copy+paste new data into an existing .CSV file.
+   * Note: For monthly revenue data, make sure the revenue is formatted to only have 2 decimal places. Recently, we received the file with revenue formatted as "general" with more than 2 decimal places present. You need to make sure it's formatted with only 2 decimal places before uploading the file.
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements"
 1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
