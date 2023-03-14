@@ -51,7 +51,7 @@
 * [Research norms and processes](Research-norms-and-processes) 
 * [Design Standards](Design-Standards)
 * [Usability testing process](Usability-Testing-Process)
-* [Consent agreement](Consent-agreement)
+* [User research agreement](User-research-agreement)
 * [Observing user research](Observing-user-research)
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Shaping process](Shaping-Process)
