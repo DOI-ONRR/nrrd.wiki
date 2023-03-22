@@ -140,7 +140,7 @@ Here are issues found in previous FY Production datasets:
 ### Revenue - Federal Revenue by Company
 Here are issues found in the CY21 Federal Revenue by Company dataset:
 * All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY2013-CY2019.CSV"
-* Before adding in the new data, make sure the dataset DORC sent does not have any $0.00 in the revenue column. If it does, confirm with DORC that it is ok to delete the $0.00 line items.
+* Before adding in the new data, make sure the dataset DORC sent does not have any $0.00 OR blank cells in the revenue column. If it does, confirm with DORC that it is ok to delete these line items.
 * This file name needs to be updated to reflect that the most recent data is CY2021, but since we were having so many issues uploading the FY21 Production data, we decided to hold off. We are unsure if changing the file name will affect the data upload.
 * The data tab within the CSV file also needs to be updated to remove "CY20" from it. Again, this needs to be done next year.
 * There is an excel file in the same location as the CSV. This file does not need updating and should be removed for next year.
