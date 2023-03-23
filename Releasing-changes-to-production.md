@@ -142,7 +142,7 @@ Here are issues found in the CY21 Federal Revenue by Company dataset:
 * All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY2013-CY2019.CSV"
 * Before adding in the new data, make sure the dataset DORC sent does not have any $0.00 or blank cells in the revenue column. If it does, confirm with DORC that it is ok to delete these line items.
 * In the new dataset, also make sure that the revenue agency types all have spaces between the dashes. For example, it should be "ONRR - Royalties" and NOT "ONRR-Royalties". If there are no spaces in between the dashes, use Excel's find and replace to make sure all agency type names are corrected.
-* This file name (ederal_revenue_by_company_CY2013-CY2019.CSV) needs to be updated to reflect that the most recent data CY.
+* This file name (federal_revenue_by_company_CY2013-CY2019.CSV) needs to be updated to reflect that the most recent CY.
 * The data tab within the CSV file also needs to be updated to remove "CY20" from it.
 * There is an excel file in the same location as the CSV. This file does not need updating and should be removed.
 
