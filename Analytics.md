@@ -62,7 +62,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| April 2023|63|discovery (7), 3 (5), leases (4)|
+| April 2023|65|discovery (7), 3 (5), leases (4)|
 | March 2023|63|3 (5), gomesa (3), nymex (2)|
 | February 2023|100|3 (5), nymex (3), anderson (2), disbursements (2), land distrobution (2), spring tx (2), turo (2)|
 | January 2023|69|3 (5), nymex (3), gomesa (2), leases (2), style guide (2)|
