@@ -47,7 +47,7 @@
 * [Sample retro doc](Sample-retro-doc)
 
 #### GitHub
-* [How to join DOI-ONRR GitHub](How-to-join-DOI-ONRR-GitHub
+* [How to join DOI-ONRR GitHub](How-to-join-DOI-ONRR-GitHub)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
