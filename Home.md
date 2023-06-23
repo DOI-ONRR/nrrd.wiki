@@ -65,7 +65,7 @@ More details about our team can be found in the [joining our team](https://githu
 * **January 2019**: The [OPEN Government Data Act](https://www.congress.gov/bill/115th-congress/house-bill/1770) was signed into law requiring government data to be open, machine-readable, user-centered and tracked using analytics and metrics.
 * **2020**: We took on a second website, [onrr.gov](https://onrr.gov), and commenced work on redesigning this site. 
 * **Fall 2022**: The new redesign of [onrr.gov](https://onrr.gov) launched.
-* **2023 forward**: We continue to train our career government team members and have augmented our team with interns and contractors.
+* **2023 forward**: We continue to train our career government team members and have augmented our team with interns and contractors (as appropriate).
 
 ## Current status
 
