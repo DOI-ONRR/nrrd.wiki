@@ -1,5 +1,5 @@
 Our GitHub repositories are part of the DOI GitHub organization and we adhere to the departmental GitHub guidelines. To join our GitHub organization, please follow the steps listed below. 
 
-1. Take the required GitHub training through [DOI Talent](https://doitalent.ibc.doi.gov/course/view.php?id=2014) and follow the steps within the training to request a GitHub license. 
+1. Take the required GitHub training through [DOI Talent](https://doitalent.ibc.doi.gov/course/view.php?id=20144) and follow the steps within the training to request a GitHub license. 
 2. The license request will be routed to your supervisor for a signature, then to the DOI-ONRR GitHub Administrators for signature and then to the DOI-ONRR license manager. Your license will be issued after these 3 steps are complete. 
 3. Once your license is issued, a DOI-ONRR Administrator will coordinate with the DOI Enterprise Administrator to invite you to join the DOI-ONRR GitHub organization. You will receive an email invitation to join the organization. 
