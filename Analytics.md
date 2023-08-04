@@ -68,6 +68,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| July 2023|105|discovery (21), 3 (5), cite (2), indian (2), nothing (2)|
 | June 2023|54|discovery (14), 3 (6), oil and gas pre-production (2)|
 | May 2023|65|discovery (28), 3 (5), california (2), commodity (2), georgia (2)|
 | April 2023|65|discovery (7), 3 (5), leases (4)|
@@ -98,6 +99,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| July 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> (not set)| 1,873 (23.70%) <br> 1,304 (16.50%) <br> 853 (10.79%) | |
 | June 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> (not set)| 1,758 (23.15%) <br> 1,293 (17.03%) <br> 919 (12.10%) | |
 | May 2023 | (not set)  <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)| 2,527 (21.27%) <br> 2,465 (20.75%) <br> 1,272 (10.71%) | |
 | April 2023 | (not set)  <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)| 5,196 (33.48%) <br> 2,561 (16.50%) <br> 1,313 (8.46%) | |
@@ -127,6 +129,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| July 2023 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set) <br> [Home](https://revenuedata.doi.gov/) |1,335<br>706<br>563| Google<br>Direct<br>Direct| |
 | June 2023 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set) <br> [Home](https://revenuedata.doi.gov/) |1,275<br>757<br>645| Google<br>Direct<br>Direct| |
 | May 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/)  |2,330<br>1,739<br>690| Direct<br>Google<br>Direct| |
 | April 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Archive](https://archive.revenuedata.doi.gov/)  |4,996<br>1,818<br>733| Direct<br>Google<br>Direct| |
@@ -157,6 +160,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| July 2023|75.16% | 0.83% | 24.01% |  |
 | June 2023|79.60% | 0.62% | 19.78% |  |
 | May 2023|84.50% | 0.55% | 14.96% |  |
 | April 2023|89.02% | 0.37% | 10.61% |  |
@@ -190,6 +194,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| July 2023 |**Chrome (36.87%)** <br> **Safari (22.97%)** <br> (not set) (8.61%) <br> Edge (5.26%) <br> Firefox (1.83%) |**Safari (11.74%)** <br> **Chrome (10.51%)** | | 
 | June 2023 |**Chrome (32.19%)** <br> **Safari (24.57%)** <br> **(not set) (11.52%)** <br> Edge (6.13%) <br> Firefox (1.78%) |**Safari (11.73%)** <br> Chrome (9.86%) | | 
 | May 2023 |**Safari (39.46%)** <br> **Chrome (30.44%)** <br> (not set) (7.38%) <br> Edge (4.06%) <br> Firefox (1.18%) |Safari (8.89%) <br> Chrome (6.97%) | | 
 | April 2023 |**Safari (54.54%)** <br> **Chrome (20.31%)** <br> (not set) (7.99%) <br> Edge (3.36%) <br> Firefox (1.36%) |Safari (6.35%) <br> Chrome (4.98%) | | 
@@ -223,7 +228,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
-|June 2023|389|125|
+|Jul 2023|327|171|
+|Jun 2023|389|125|
 |May 2023|327|178|
 |Apr 2023|500|149|
 |Mar 2023|460|250|
