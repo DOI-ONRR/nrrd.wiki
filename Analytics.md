@@ -10,7 +10,8 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
-June 2023 |14,558|6,759|5,960|
+Jul 2023 |13,880|6,580|5,890|
+Jun 2023 |14,558|6,759|5,960|
 May 2023 |18,671|10,974|9,987|
 Apr 2023 |21,428|14,798|13,752|
 Mar 2023 |19,443|8,190|7,067|
@@ -41,7 +42,8 @@ Oct 2021 |13,819|6,057|5,216||||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
-June 2023|[June 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_06.pdf)
+Jul 2023|[July 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_07.pdf)
+Jun 2023|[June 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_06.pdf)
 May 2023|[May 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_05.pdf)
 Apr 2023|[April 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_04.pdf)
 Mar 2023|[March 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_03.pdf)
