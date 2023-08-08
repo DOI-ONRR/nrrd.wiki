@@ -164,3 +164,16 @@ The exception is referring to items or content as “below.” This is acceptabl
 * Words to avoid: see, click, view, read, talk, speak, display
 * Acceptable words: learn, find, review, access, contact, open
 
+## Tables
+Tables take extra work to make accessible, but it is possible! 
+
+There are two kinds of tables: data tables and layout tables. 
+
+Layout tables are used to organize pieces of information visually and do not need row or column headers. Layout tables must be tagged as such – they must not be tagged as data tables.
+
+Data tables require column and/or row headers to make sense of the information in each cell. 
+* Header rows and columns must be coded as header rows and columns.
+* As a keyboard or screen reader moves through the table, the output for each cell must include the column and/or row heading as necessary, followed by the cell content.
+* Every data table needs a programmatically associated title. An unassociated title added as a heading or text might provide a visual cue but does not qualify as the programmatic table title.
+
+
