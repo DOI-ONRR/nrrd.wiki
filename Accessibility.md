@@ -25,3 +25,25 @@ For non-meaningful, decorative images, enter “” as the alt-text.
 
 Avoid using the word “decorative” or using Aria labels to indicate the image is decorative. These two methods can be compliant but are not compatible with all assistive technology.
 
+### Images with text
+The alt text will need to duplicate all of the text and information found in the image only if the text in the image is not anywhere else on the page and all the text is needed for the user. 
+
+However, many images either duplicate text found elsewhere on the page or provide more information than the user needs. In this case, there are options for simpler alt-text.
+
+
+If the image duplicates text or information found elsewhere on the page, use the alt text to refer to the text instead of duplicating it. 
+Example: “Refer to the text for more detailed information.”
+
+### Charts and Graphs
+
+Many of our charts, graphs, and data visualizations are interactive and updated regularly as we get updated data. Here’s how to format the alt-text for these visualizations: 
+
+“Chart type of type of data where reason for including chart” 
+
+You also need to include a link to the data on the page, preferably in the chart caption or nearby text.
+
+And make sure the linked data set meets accessibility requirements. 
+
+Resources: 
+* [Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81)
+
