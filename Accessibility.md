@@ -156,7 +156,8 @@ More details about how we use Plain Language can be found in the [Content Style 
 ### Relative position
 
 Do not use language that refers to relative position on the page. For example, do not use statements such as: “Use the navigation on the left.” This means nothing to users with screen readers. 
-The exception is referring to items or content as “below.” This is acceptable only when what "below” is referring to is the very next thing on the page, as in this case “below” is considered synonymous with “next.” **Acceptable example:** “To learn more, review the list of articles below:”
+The exception is referring to items or content as “below.” This is acceptable only when what "below” is referring to is the very next thing on the page, as in this case “below” is considered synonymous with “next.” 
+**Acceptable example:** “To learn more, review the list of articles below:”
 
 ### Link Labels
 
