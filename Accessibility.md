@@ -16,3 +16,12 @@ Resources:
 Alt-text (aka alternative text) is text equivalent for a static image that is read aloud by screen readers.  
 
 A common misconception is that all images need thorough alt-text that includes all words that are in the image. Unfortunately, it’s not that simple.
+
+### Meaningful versus decorative images
+
+The majority or image on onrr.gov and revenuedata.doi.gov are decorative. They do not provide the user with any information or context – they only add to the aesthetics of the page or provide visual cues that are duplicated with text (such as icons or the use of color in a chart key). Adding descriptive alt-text for non-meaningful (decorative) images does not just make more work for those using screen readers, but it actually violates Section 508. 
+
+For non-meaningful, decorative images, enter “” as the alt-text. 
+
+Avoid using the word “decorative” or using Aria labels to indicate the image is decorative. These two methods can be compliant but are not compatible with all assistive technology.
+
