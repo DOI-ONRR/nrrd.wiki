@@ -137,7 +137,7 @@ Acceptable example:
 ### H3 – Section 3.2
 
 ## Keyboard access
-* Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
+Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
 
 Resources
 * [Keyboard accessibility guidelines](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation.html)
