@@ -7,7 +7,7 @@ We also follow the five design principles of [USWDS](https://designsystem.digita
 To test our designs, content, and code, we use a combination of automated and manual testing tools and methods.
 Note that we have only included the rules and best practices for accessible design and development that apply to the work of ODDD. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
 
-Resources:
+Resources
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
 
@@ -44,7 +44,7 @@ You also need to include a link to the data on the page, preferably in the chart
 
 And make sure the linked data set meets accessibility requirements. 
 
-Resources: 
+Resources
 * [Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81)
 
 ### Logos
@@ -59,7 +59,7 @@ U.S. Department of the Interior logo. March 3, 1849
 
 Not all screen reading software read all signs and symbols correctly, so it is important to write out the word for symbols used in an image (eg. equals, squared, divided by).
 
-Resources:
+Resources
 * [Accessible Text and Math](https://sps.northwestern.edu/distance-learning/how-do-i/course-accessible/writing-and-math-accessible.php) - includes an example of alt text for an equation and for a graph
 * [Why Don’t Screen Readers Always Read What’s on the Screen? Part 1: Punctuation and Typographic Symbols](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/) 
 
@@ -83,15 +83,14 @@ While WCAG 2.0 doesn't prohibit specific color combinations, it requires that co
 
 In certain cases, such as user interface components, the contrast ratio requirements may be more strict. For example, icons and other essential graphics should have a contrast ratio of at least 3:1 against adjacent colors or backgrounds.
 
-Resources:
-
+Resources
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
 * [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
 
 ## Data visualizations
 Creating accessible data visualizations means designing charts, graphs, and other visual representations of information in a way that is easy for everyone to understand. Accessibility ensures that data can be conveyed effectively to all users, regardless of their abilities or assistive technologies they may use. To achieve this, we consider factors like color contrast and object contrast and convey meaning not using only color. We use readable font size and descriptive labels. We add data table or source data for an alternate format. We provide alternative text descriptions for images because for people using screen readers, these descriptions are essential for comprehending the visual content. Additionally, interactive elements should be operable using a keyboard, making it accessible to those who cannot use a mouse. 
 
-Resources:
+Resources
 * [Accessible data visualizations](https://it.wisc.edu/learn/make-it-accessible/accessible-data-visualizations/)
 * [Data visualizations, charts, and graphs](https://accessibility.huit.harvard.edu/data-viz-charts-graphs)
 
@@ -102,7 +101,6 @@ Try not to publish content in the form of PDF files if there's an alternative. T
 If you are submitting electronic documents (PDFs, Word documents, Excel spreadsheets, or PowerPoint presentations, etc.) to be posted on ONRR.gov, they must be accessible, or we will not post them online. These resources can help you create accessible documents and audit your documents for accessibility errors.
 
 Training and guidance
-
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
 * [Department of the Interior training on creating Section 508 compliant electronic documents](https://www.doi.gov/ocio/508compliancetraining)
@@ -138,6 +136,12 @@ Acceptable example:
 ### H3 – Section 3.1
 ### H3 – Section 3.2
 
+## Keyboard access
+* Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
+
+Resources
+* [Keyboard accessibility guidelines](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation.html)
+* [Keyboard accessibility techniques](https://webaim.org/techniques/keyboard/)
 
 ## Language
 ### Plain Language
