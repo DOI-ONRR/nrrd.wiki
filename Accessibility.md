@@ -7,7 +7,7 @@ We also follow the five design principles of [USWDS](https://designsystem.digita
 To test our designs, content, and code, we use a combination of automated and manual testing tools and methods.
 In this wiki, we only include the rules and best practices for accessible design and development that apply to ODDD's work. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
 
-Resources
+#### Resources
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
 
@@ -81,7 +81,7 @@ For regular text and images of text, the minimum contrast ratio should be at lea
 
 There are exceptions for certain types of text, like pure decoration, logos, or text not visible to anyone, which don't need to meet contrast requirements. 
 
-Resources
+#### Resources
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
 * [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
 
@@ -115,7 +115,7 @@ Acceptable example:
 * Ordered lists are used for sequential information and are automatically enumerated by the browser.
 * Description lists are groups of related terms and descriptions which are connected programmatically.
 * Individual list items can contain a variety of HTML elements, including paragraphs, headings, form elements, and other (nested) lists.
-Resources
+#### Resources
 * [Lists](https://www.w3.org/WAI/tutorials/page-structure/content/#lists)
 
 ### Tables
@@ -134,7 +134,7 @@ Data tables require column and/or row headers to make sense of the information i
 ## Data visualizations
 Creating accessible data visualizations means designing charts, graphs, and other visual representations of information in a way that is easy for everyone to understand. Accessibility ensures that data can be conveyed effectively to all users, regardless of their abilities or assistive technologies they may use. To achieve this, we consider factors like color contrast and object contrast and convey meaning not using only color. We use readable font size and descriptive labels. We add data table or source data for an alternate format. We provide alternative text descriptions for images because for people using screen readers, these descriptions are essential for comprehending the visual content. Additionally, interactive elements should be operable using a keyboard, making it accessible to those who cannot use a mouse. 
 
-Resources
+#### Resources
 * [Accessible data visualizations](https://it.wisc.edu/learn/make-it-accessible/accessible-data-visualizations/)
 * [Data visualizations, charts, and graphs](https://accessibility.huit.harvard.edu/data-viz-charts-graphs)
 
@@ -183,7 +183,7 @@ The exception is referring to items or content as “below.” This is acceptabl
 ### Keyboard access
 Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
 
-Resources
+#### Resources
 * [Keyboard accessibility guidelines](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation.html)
 * [Keyboard accessibility techniques](https://webaim.org/techniques/keyboard/)
 
