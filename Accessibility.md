@@ -36,7 +36,7 @@ Example: “Refer to the text for more detailed information.”
 
 ### Charts and Graphs
 
-Many of our charts, graphs, and data visualizations are interactive and updated regularly as we get updated data. Here’s how to format the alt-text for these visualizations: 
+Many of our charts, graphs, and data visualizations are interactive and change regularly as we get updated data. Here’s how to format the alt-text for these visualizations: 
 
 “_Chart type_ of _type of data_ where _reason for including chart_” 
 
