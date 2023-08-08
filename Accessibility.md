@@ -38,7 +38,7 @@ Example: “Refer to the text for more detailed information.”
 
 Many of our charts, graphs, and data visualizations are interactive and updated regularly as we get updated data. Here’s how to format the alt-text for these visualizations: 
 
-“Chart type of type of data where reason for including chart” 
+“_Chart type_ of _type of data_ where _reason for including chart_” 
 
 You also need to include a link to the data on the page, preferably in the chart caption or nearby text.
 
@@ -94,7 +94,7 @@ Headings are used to separate parts of the web page into sections that logically
 
 Headings can also be indicated using Aria labels, but best practice is to use heading tags.
 
-Headings must be nested in order. All pages should have at least an H1. Subsections then go in sequence: H2, H3, H4, etc. While it is okay to skip heading levels, it is best practice to avoid doing so when possible. For example: H1, H2, H4 is okay since it maintains the proper sequential order, but H1, H2, H3 is better. H1, H4, H3 is not complaint. The exception to this is when returning to a lower numbered heading/subsection, because the previous section at that level ended.  
+Headings must be nested in order. All pages should have at least an H1. Subsections then go in sequence: H2, H3, H4, etc. While it is okay to skip heading levels, it is best practice to avoid doing so when possible. For example: H1, H2, H4 is okay since it maintains the proper sequential order, but H1, H2, H3 is better. H1, H4, H3 is not compliant. 
 
 Heading levels must also provide visual cues to the user. As the heading level increases, the size or weight of the font must decrease. Headings must also look visually distinct from non-headings. Expansion panels (accordion menus) and tab titles must be tagged as headings. For tables, cards, and other types of content, consider if a heading or a programmatic title is more appropriate.
 
