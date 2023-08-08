@@ -98,16 +98,7 @@ Heading levels must also provide visual cues to the user. As the heading level i
 
 **Acceptable example:** 
 
-# H1 – Page Title
-## H2 – Section 1
-## H2 – Section 2
-### H3 – Section 2.1
-#### H4 – Section 2.1.1
-#### H4 – Section 2.1.2
-
-## H2 – Section 3
-### H3 – Section 3.1
-### H3 – Section 3.2
+![Example of correctly nested headings showing H1, H2, H2, H3, H4, H4, H2, H3, H3](https://github.com/DOI-ONRR/research/blob/2a7799998399f8f0e567539f604cde3804eca919/assets/img/headings_example.png)
 
 ### Lists
 * Use different types of lists to group information according to its nature to provide orientation for users.
