@@ -115,3 +115,29 @@ Checking your documents
 * [Microsoft Excel testing checklist (Word document)](https://assets.section508.gov/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
 * [Microsoft PowerPoint testing checklist (Word document)](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
 
+## Headings
+
+Headings are used to separate parts of the web page into sections that logically and visually make sense to the user. Headings must be tagged correctly in the code – this is done using the headings option in the CMS for onrr.gov or markdown for NRRD and the blog. Do not use regular text with bolded or increased font size to represent headings. And vice versa – do not use headings for aesthetic reasons. Only use headings to indicate sections of a page.
+
+Headings can also be indicated using Aria labels, but best practice is to use heading tags.
+
+Headings must be nested in order. All pages should have at least an H1. Subsections then go in sequence: H2, H3, H4, etc. While it is okay to skip heading levels, it is best practice to avoid doing so when possible. For example: H1, H2, H4 is okay since it maintains the proper sequential order, but H1, H2, H3 is better. H1, H4, H3 is not complaint. The exception to this is when returning to a lower numbered heading/subsection, because the previous section at that level ended.  
+
+Heading levels must also provide visual cues to the user. As the heading level increases, the size or weight of the font must decrease. Headings must also look visually distinct from non-headings. Expansion panels (accordion menus) and tab titles must be tagged as headings. For tables, cards, and other types of content, consider if a heading or a programmatic title is more appropriate.
+
+Acceptable example: 
+
+# H1 – Page Title
+## H2 – Section 1
+## H2 – Section 2
+### H3 – Section 2.1
+#### H4 – Section 2.1.1
+#### H4 – Section 2.1.2
+
+## H2 – Section 3
+### H3 – Section 3.1
+### H3 – Section 3.2
+
+
+
+
