@@ -28,6 +28,7 @@
 #### Content guidance
 * [Content style guide](Content-style-guide)
 * [Content editing and publishing workflow](Content-editing-and-publishing-workflow)
+* [Accessibility](Accessibility)
 
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
