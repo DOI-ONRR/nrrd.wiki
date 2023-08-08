@@ -44,7 +44,7 @@ You also need to include a link to the data on the page, preferably in the chart
 
 And make sure the linked data set meets accessibility requirements. 
 
-Resources
+#### Resources
 * [Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81)
 
 ### Logos
@@ -59,7 +59,7 @@ U.S. Department of the Interior logo. March 3, 1849
 
 Not all screen reading software read all signs and symbols correctly, so it is important to write out the word for symbols used in an image (eg. equals, squared, divided by).
 
-Resources
+#### Resources
 * [Accessible Text and Math](https://sps.northwestern.edu/distance-learning/how-do-i/course-accessible/writing-and-math-accessible.php) - includes an example of alt text for an equation and for a graph
 * [Why Don’t Screen Readers Always Read What’s on the Screen? Part 1: Punctuation and Typographic Symbols](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/) 
 
