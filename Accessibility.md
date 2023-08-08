@@ -10,3 +10,9 @@ Note that we have only included the rules and best practices for accessible desi
 Resources:
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
+
+## Alt Text
+
+Alt-text (aka alternative text) is text equivalent for a static image that is read aloud by screen readers.  
+
+A common misconception is that all images need thorough alt-text that includes all words that are in the image. Unfortunately, it’s not that simple.
