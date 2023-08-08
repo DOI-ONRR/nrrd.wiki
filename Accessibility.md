@@ -87,6 +87,52 @@ Resources
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
 * [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
 
+## Content Structure
+### Headings
+
+Headings are used to separate parts of the web page into sections that logically and visually make sense to the user. Headings must be tagged correctly in the code – this is done using the headings option in the CMS for onrr.gov or markdown for NRRD and the blog. Do not use regular text with bolded or increased font size to represent headings. And vice versa – do not use headings for aesthetic reasons. Only use headings to indicate sections of a page.
+
+Headings can also be indicated using Aria labels, but best practice is to use heading tags.
+
+Headings must be nested in order. All pages should have at least an H1. Subsections then go in sequence: H2, H3, H4, etc. While it is okay to skip heading levels, it is best practice to avoid doing so when possible. For example: H1, H2, H4 is okay since it maintains the proper sequential order, but H1, H2, H3 is better. H1, H4, H3 is not complaint. The exception to this is when returning to a lower numbered heading/subsection, because the previous section at that level ended.  
+
+Heading levels must also provide visual cues to the user. As the heading level increases, the size or weight of the font must decrease. Headings must also look visually distinct from non-headings. Expansion panels (accordion menus) and tab titles must be tagged as headings. For tables, cards, and other types of content, consider if a heading or a programmatic title is more appropriate.
+
+Acceptable example: 
+
+# H1 – Page Title
+## H2 – Section 1
+## H2 – Section 2
+### H3 – Section 2.1
+#### H4 – Section 2.1.1
+#### H4 – Section 2.1.2
+
+## H2 – Section 3
+### H3 – Section 3.1
+### H3 – Section 3.2
+
+### Lists
+* Use different types of lists to group information according to its nature to provide orientation for users.
+* Unordered lists are used when the order of the items is not relevant. List items in unordered lists are marked with a bullet.
+* Ordered lists are used for sequential information and are automatically enumerated by the browser.
+* Description lists are groups of related terms and descriptions which are connected programmatically.
+* Individual list items can contain a variety of HTML elements, including paragraphs, headings, form elements, and other (nested) lists.
+Resources
+* [Lists](https://www.w3.org/WAI/tutorials/page-structure/content/#lists)
+
+### Tables
+Tables take extra work to make accessible, but it is possible! 
+
+There are two kinds of tables: data tables and layout tables. 
+
+Layout tables are used to organize pieces of information visually and do not need row or column headers. Layout tables must be tagged as such – they must not be tagged as data tables.
+
+Data tables require column and/or row headers to make sense of the information in each cell. 
+* Header rows and columns must be coded as header rows and columns.
+* As a keyboard or screen reader moves through the table, the output for each cell must include the column and/or row heading as necessary, followed by the cell content.
+* Every data table needs a programmatically associated title. An unassociated title added as a heading or text might provide a visual cue but does not qualify as the programmatic table title.
+
+
 ## Data visualizations
 Creating accessible data visualizations means designing charts, graphs, and other visual representations of information in a way that is easy for everyone to understand. Accessibility ensures that data can be conveyed effectively to all users, regardless of their abilities or assistive technologies they may use. To achieve this, we consider factors like color contrast and object contrast and convey meaning not using only color. We use readable font size and descriptive labels. We add data table or source data for an alternate format. We provide alternative text descriptions for images because for people using screen readers, these descriptions are essential for comprehending the visual content. Additionally, interactive elements should be operable using a keyboard, making it accessible to those who cannot use a mouse. 
 
@@ -113,28 +159,6 @@ Checking your documents
 * [Microsoft Excel testing checklist (Word document)](https://assets.section508.gov/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
 * [Microsoft PowerPoint testing checklist (Word document)](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
 
-## Headings
-
-Headings are used to separate parts of the web page into sections that logically and visually make sense to the user. Headings must be tagged correctly in the code – this is done using the headings option in the CMS for onrr.gov or markdown for NRRD and the blog. Do not use regular text with bolded or increased font size to represent headings. And vice versa – do not use headings for aesthetic reasons. Only use headings to indicate sections of a page.
-
-Headings can also be indicated using Aria labels, but best practice is to use heading tags.
-
-Headings must be nested in order. All pages should have at least an H1. Subsections then go in sequence: H2, H3, H4, etc. While it is okay to skip heading levels, it is best practice to avoid doing so when possible. For example: H1, H2, H4 is okay since it maintains the proper sequential order, but H1, H2, H3 is better. H1, H4, H3 is not complaint. The exception to this is when returning to a lower numbered heading/subsection, because the previous section at that level ended.  
-
-Heading levels must also provide visual cues to the user. As the heading level increases, the size or weight of the font must decrease. Headings must also look visually distinct from non-headings. Expansion panels (accordion menus) and tab titles must be tagged as headings. For tables, cards, and other types of content, consider if a heading or a programmatic title is more appropriate.
-
-Acceptable example: 
-
-# H1 – Page Title
-## H2 – Section 1
-## H2 – Section 2
-### H3 – Section 2.1
-#### H4 – Section 2.1.1
-#### H4 – Section 2.1.2
-
-## H2 – Section 3
-### H3 – Section 3.1
-### H3 – Section 3.2
 
 ## Keyboard access
 Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
@@ -163,18 +187,6 @@ The exception is referring to items or content as “below.” This is acceptabl
 * Do not use ableist language in the link label or the text surrounding it. 
 * Words to avoid: see, click, view, read, talk, speak, display
 * Acceptable words: learn, find, review, access, contact, open
-
-## Tables
-Tables take extra work to make accessible, but it is possible! 
-
-There are two kinds of tables: data tables and layout tables. 
-
-Layout tables are used to organize pieces of information visually and do not need row or column headers. Layout tables must be tagged as such – they must not be tagged as data tables.
-
-Data tables require column and/or row headers to make sense of the information in each cell. 
-* Header rows and columns must be coded as header rows and columns.
-* As a keyboard or screen reader moves through the table, the output for each cell must include the column and/or row heading as necessary, followed by the cell content.
-* Every data table needs a programmatically associated title. An unassociated title added as a heading or text might provide a visual cue but does not qualify as the programmatic table title.
 
 ## Visible focus
 Visible focus refers to the way in which a link or button has a visible change when those using keyboard navigation land on it. Visible focus is often achieved with an outline or a change in color or hue.
