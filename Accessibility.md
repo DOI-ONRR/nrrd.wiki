@@ -1,1 +1,12 @@
-Accessibility
+# Accessibility
+## Introduction
+[Section 508 of the Rehabilitation Act](https://www.section508.gov/manage/laws-and-policies/#:~:text=Section%20508%20of%20the%20Rehabilitation,accessible%20to%20people%20with%20disabilities) requires that government Information and Communication Technology (ICT) be usable by people with disabilities. This includes websites. Section 508 specifically lists [WCAG 2.0](https://www.w3.org/TR/WCAG20/) as the required standard for compliance. On ODDD, we not only do everything we can to meet Section 508 compliance, but we also incorporate best practices that go beyond the compliance standards. Whenever possible, we aim for the most up-to-date version of WCAG at the AAA level (currently [version 2.2](https://www.w3.org/TR/WCAG22/)).
+
+We also follow the five design principles of [USWDS](https://designsystem.digital.gov/), one of which is [Embrace Accessibility](https://designsystem.digital.gov/design-principles/#embrace-accessibility). The USWDS web pages for Embrace Accessibility and [How to Use USWDS-Accessibility](https://designsystem.digital.gov/documentation/accessibility/) provide more detailed information and additional resources on why this is important in general and in our work as a government agency.
+
+To test our designs, content, and code, we use a combination of automated and manual testing tools and methods.
+Note that we have only included the rules and best practices for accessible design and development that apply to the work of ODDD. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
+
+Resources:
+* [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
+* [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
