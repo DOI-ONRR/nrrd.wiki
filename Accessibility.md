@@ -51,9 +51,9 @@ And make sure the linked data set meets accessibility requirements.
 
 Logos are considered meaningful and need alt-text. The alt text must include the organization name, the work logo, and any other text in the logo. Do not describe the color or any other attributes in the logo. 
 
-Examples: 
-ONRR: Office of Natural Resources Revenue logo
-U.S. Department of the Interior logo. March 3, 1849
+**Examples:** 
+* ONRR: Office of Natural Resources Revenue logo
+* U.S. Department of the Interior logo. March 3, 1849
 
 ### Equations
 
