@@ -5,7 +5,7 @@
 We also follow the five design principles of [USWDS](https://designsystem.digital.gov/), one of which is [Embrace Accessibility](https://designsystem.digital.gov/design-principles/#embrace-accessibility). The USWDS web pages for Embrace Accessibility and [How to Use USWDS-Accessibility](https://designsystem.digital.gov/documentation/accessibility/) provide more detailed information and additional resources on why this is important in general and in our work as a government agency.
 
 To test our designs, content, and code, we use a combination of automated and manual testing tools and methods.
-Note that we have only included the rules and best practices for accessible design and development that apply to the work of ODDD. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
+In this wiki, we only include the rules and best practices for accessible design and development that apply to ODDD's work. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
 
 Resources
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
@@ -19,7 +19,7 @@ A common misconception is that all images need thorough alt-text that includes a
 
 ### Meaningful versus decorative images
 
-The majority or image on onrr.gov and revenuedata.doi.gov are decorative. They do not provide the user with any information or context – they only add to the aesthetics of the page or provide visual cues that are duplicated with text (such as icons or the use of color in a chart key). Adding descriptive alt-text for non-meaningful (decorative) images does not just make more work for those using screen readers, but it actually violates Section 508. 
+The majority of images on onrr.gov and revenuedata.doi.gov are decorative. They do not provide the user with any information or context – they only add to the aesthetics of the page or provide visual cues that are duplicated with text (such as icons or the use of color in a chart key). Adding descriptive alt-text for non-meaningful (decorative) images does not just make more work for those using screen readers, but it actually violates Section 508. 
 
 For non-meaningful, decorative images, enter “” as the alt-text. 
 
