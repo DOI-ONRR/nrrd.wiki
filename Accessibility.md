@@ -139,5 +139,31 @@ Acceptable example:
 ### H3 – Section 3.2
 
 
+## Language
+### Plain Language
+We adhere to the principle of plain language. Once your content is written, use [Hemingway Editor](https://hemingwayapp.com/) to get the content down to grade 10 if possible (sometimes it’s necessary to use industry, legal, or policy terms that make getting down to grade 10 impossible).
+More details about how we use Plain Language can be found in the [Content Style Guide](https://github.com/DOI-ONRR/nrrd/wiki/Content-style-guide#plain-language).
 
+### Relative position
+
+Do not use language that refers to relative position on the page. For example, do not use statements such as: “Use the navigation on the left.” This means nothing to users with screen readers. 
+The exception is referring to items or content as “below.” This is acceptable only when what "below” is referring to is the very next thing on the page, as in this case “below” is considered synonymous with “next.” Acceptable example: “To learn more, review the list of articles below:”
+
+### Link Labels
+
+Link labels should accurately and distinctly describe what the link target is. 
+
+Do not use the same link label for different targets on the same page. 
+
+Avoid using different link labels on the same page that go to the same target. 
+
+If the targets are anchored links for different parts of page, then it’s okay to have 	different link labels.
+
+Do not use the word “here” in a link label. This is disorienting for screen readers. Such as “click here to access.”
+
+Do not use ableist language in the link label or the text surrounding it. 
+
+Words to avoid: see, click, view, read, talk, speak, display
+
+Acceptable words: learn, find, review, access, contact, open
 
