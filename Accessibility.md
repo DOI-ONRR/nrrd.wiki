@@ -32,7 +32,7 @@ However, many images either duplicate text found elsewhere on the page or provid
 
 
 If the image duplicates text or information found elsewhere on the page, use the alt text to refer to the text instead of duplicating it. 
-Example: “Refer to the text for more detailed information.”
+**Example:** “Refer to the text for more detailed information.”
 
 ### Charts and Graphs
 
@@ -96,7 +96,7 @@ Headings must be nested in order. All pages should have at least an H1. Subsecti
 
 Heading levels must also provide visual cues to the user. As the heading level increases, the size or weight of the font must decrease. Headings must also look visually distinct from non-headings. Expansion panels (accordion menus) and tab titles must be tagged as headings. For tables, cards, and other types of content, consider if a heading or a programmatic title is more appropriate.
 
-Acceptable example: 
+**Acceptable example:** 
 
 # H1 – Page Title
 ## H2 – Section 1
@@ -165,7 +165,7 @@ More details about how we use Plain Language can be found in the [Content Style 
 ### Relative position
 
 Do not use language that refers to relative position on the page. For example, do not use statements such as: “Use the navigation on the left.” This means nothing to users with screen readers. 
-The exception is referring to items or content as “below.” This is acceptable only when what "below” is referring to is the very next thing on the page, as in this case “below” is considered synonymous with “next.” Acceptable example: “To learn more, review the list of articles below:”
+The exception is referring to items or content as “below.” This is acceptable only when what "below” is referring to is the very next thing on the page, as in this case “below” is considered synonymous with “next.” **Acceptable example:** “To learn more, review the list of articles below:”
 
 ### Link Labels
 
