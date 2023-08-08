@@ -107,7 +107,7 @@ Heading levels must also provide visual cues to the user. As the heading level i
 * Description lists are groups of related terms and descriptions which are connected programmatically.
 * Individual list items can contain a variety of HTML elements, including paragraphs, headings, form elements, and other (nested) lists.
 #### Resources
-* [Lists](https://www.w3.org/WAI/tutorials/page-structure/content/#lists)
+* [W3 list guidance](https://www.w3.org/WAI/tutorials/page-structure/content/#lists)
 
 ### Tables
 Tables take extra work to make accessible, but it is possible! 
