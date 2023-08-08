@@ -176,4 +176,12 @@ Data tables require column and/or row headers to make sense of the information i
 * As a keyboard or screen reader moves through the table, the output for each cell must include the column and/or row heading as necessary, followed by the cell content.
 * Every data table needs a programmatically associated title. An unassociated title added as a heading or text might provide a visual cue but does not qualify as the programmatic table title.
 
+## Visible focus
+Visible focus refers to the way in which a link or button has a visible change when those using keyboard navigation land on it. Visible focus is often achieved with an outline or a change in color or hue.
+
+All elements that are interactive (such as links, buttons, filters, menu items, etc.) must have visible focus for keyboard navigation. 
+
+Visible focus for mouse navigation is best practice (interactive elements have visible focus when you hover over them), although not required for Section 508 compliance.
+
+
 
