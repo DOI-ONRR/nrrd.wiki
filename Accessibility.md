@@ -88,4 +88,11 @@ Resources:
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
 * [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
 
+## Data visualizations
+Creating accessible data visualizations means designing charts, graphs, and other visual representations of information in a way that is easy for everyone to understand. Accessibility ensures that data can be conveyed effectively to all users, regardless of their abilities or assistive technologies they may use. To achieve this, we consider factors like color contrast and object contrast and convey meaning not using only color. We use readable font size and descriptive labels. We add data table or source data for an alternate format. We provide alternative text descriptions for images because for people using screen readers, these descriptions are essential for comprehending the visual content. Additionally, interactive elements should be operable using a keyboard, making it accessible to those who cannot use a mouse. 
+
+Resources:
+* [Accessible data visualizations](https://it.wisc.edu/learn/make-it-accessible/accessible-data-visualizations/)
+* [Data visualizations, charts, and graphs](https://accessibility.huit.harvard.edu/data-viz-charts-graphs)
+
 
