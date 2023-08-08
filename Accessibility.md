@@ -67,3 +67,25 @@ Resources:
 
 Alt-text is concise and provides only what the user needs to put the image into context. On the other hand, an image description can be longer, go into more detail, and provide information beyond what is absolutely necessary for the user. Images marked as decorative in the alt-text might have an image description that tell the user what’s in the image. Image descriptions can also be used to enhance SEO. Image descriptions are not required for accessibility but can be helpful for all users. If you use image descriptions, do not duplicate what is in the alt-text – be intentional with the application of image descriptions.
 
+## Color and Contrast
+
+Color is crucial for accessibility because it helps ensure that information, products, and environments are inclusive to all individuals, regardless of their visual abilities. People with color vision deficiencies or color blindness may have trouble with certain color combinations, making it hard for them to see important details.
+
+We can improve accessibility by using color schemes that provide enough contrast between elements like text, buttons, and interactive elements. 
+
+Color can also convey meaning and information, making data visualizations and charts more understandable. It's important to emphasize color contrast and provide alternative visual cues such as patterns so that people with different visual abilities can access and engage with content and information.
+
+The Web Content Accessibility Guidelines (WCAG) issued by the World Wide Web Consortium (W3C) define minimum contrast ratios for colors to ensure accessibility in web content. For regular text and images of text, the minimum contrast ratio should be at least 4.5:1. For larger text (18pt or 14pt bold), the minimum contrast ratio can be lower, at 3:1.
+
+There are exceptions for certain types of text, like pure decoration, logos, or text not visible to anyone, which don't need to meet contrast requirements. User interface components, such as icons, should have a minimum contrast ratio of 3:1 against adjacent colors or backgrounds.
+
+While WCAG 2 doesn't prohibit specific color combinations, it requires that color alone should not be the only way of conveying information or distinguishing elements. For example, links should not rely solely on color to be identified; they should also have sufficient contrast with the surrounding text and a visual cue on hover or focus, such as underlining.
+
+In certain cases, such as user interface components, the contrast ratio requirements may be more strict. For example, icons and other essential graphics should have a contrast ratio of at least 3:1 against adjacent colors or backgrounds.
+
+Resources:
+
+* [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
+* [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
+
+
