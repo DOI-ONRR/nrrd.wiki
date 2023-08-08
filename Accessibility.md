@@ -180,7 +180,7 @@ The exception is referring to items or content as “below.” This is acceptabl
 
 ## Navigation
 
-### ## Keyboard access
+### Keyboard access
 Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
 
 Resources
