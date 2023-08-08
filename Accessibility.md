@@ -47,3 +47,23 @@ And make sure the linked data set meets accessibility requirements.
 Resources: 
 * [Writing Alt Text for Data Visualization](https://medium.com/nightingale/writing-alt-text-for-data-visualization-2a218ef43f81)
 
+### Logos
+
+Logos are considered meaningful and need alt-text. The alt text must include the organization name, the work logo, and any other text in the logo. Do not describe the color or any other attributes in the logo. 
+
+Examples: 
+ONRR: Office of Natural Resources Revenue logo
+U.S. Department of the Interior logo. March 3, 1849
+
+### Equations
+
+Not all screen reading software read all signs and symbols correctly, so it is important to write out the word for symbols used in an image (eg. equals, squared, divided by).
+
+Resources:
+* [Accessible Text and Math](https://sps.northwestern.edu/distance-learning/how-do-i/course-accessible/writing-and-math-accessible.php) - includes an example of alt text for an equation and for a graph
+* [Why Don’t Screen Readers Always Read What’s on the Screen? Part 1: Punctuation and Typographic Symbols](https://www.deque.com/blog/dont-screen-readers-read-whats-screen-part-1-punctuation-typographic-symbols/) 
+
+### Alt-text versus image description
+
+Alt-text is concise and provides only what the user needs to put the image into context. On the other hand, an image description can be longer, go into more detail, and provide information beyond what is absolutely necessary for the user. Images marked as decorative in the alt-text might have an image description that tell the user what’s in the image. Image descriptions can also be used to enhance SEO. Image descriptions are not required for accessibility but can be helpful for all users. If you use image descriptions, do not duplicate what is in the alt-text – be intentional with the application of image descriptions.
+
