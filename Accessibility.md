@@ -73,15 +73,13 @@ Color is crucial for accessibility because it helps ensure that information, pro
 
 We can improve accessibility by using color schemes that provide enough contrast between elements like text, buttons, and interactive elements. 
 
-Color can also convey meaning and information, making data visualizations and charts more understandable. It's important to emphasize color contrast and provide alternative visual cues such as patterns so that people with different visual abilities can access and engage with content and information.
+Color can also convey meaning and information, making data visualizations and charts more understandable. It's important to emphasize color contrast and provide alternative visual cues such as patterns so that people with different visual abilities can access and engage with content and information. 
 
-The WCAG define minimum contrast ratios for colors to ensure accessibility in web content. For regular text and images of text, the minimum contrast ratio should be at least 4.5:1. For larger text (18pt or 14pt bold), the minimum contrast ratio can be lower, at 3:1.
+Color alone should not be the only way of conveying information or distinguishing elements. For example, links should not rely solely on color to be identified; they should also have sufficient contrast with the surrounding text and a visual cue on hover or focus, such as underlining.
 
-There are exceptions for certain types of text, like pure decoration, logos, or text not visible to anyone, which don't need to meet contrast requirements. User interface components, such as icons, should have a minimum contrast ratio of 3:1 against adjacent colors or backgrounds.
+For regular text and images of text, the minimum contrast ratio should be at least 4.5:1. For larger text (18pt or 14pt bold), the minimum contrast ratio can be lower, at 3:1. User interface components, such as icons and other essential graphics, should have a minimum contrast ratio of 3:1 against adjacent colors or backgrounds.
 
-While WCAG 2.0 doesn't prohibit specific color combinations, it requires that color alone should not be the only way of conveying information or distinguishing elements. For example, links should not rely solely on color to be identified; they should also have sufficient contrast with the surrounding text and a visual cue on hover or focus, such as underlining.
-
-In certain cases, such as user interface components, the contrast ratio requirements may be more strict. For example, icons and other essential graphics should have a contrast ratio of at least 3:1 against adjacent colors or backgrounds.
+There are exceptions for certain types of text, like pure decoration, logos, or text not visible to anyone, which don't need to meet contrast requirements. 
 
 Resources
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
@@ -159,14 +157,6 @@ Checking your documents
 * [Microsoft Excel testing checklist (Word document)](https://assets.section508.gov/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
 * [Microsoft PowerPoint testing checklist (Word document)](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
 
-
-## Keyboard access
-Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
-
-Resources
-* [Keyboard accessibility guidelines](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation.html)
-* [Keyboard accessibility techniques](https://webaim.org/techniques/keyboard/)
-
 ## Language
 ### Plain Language
 We adhere to the principle of plain language. Once your content is written, use [Hemingway Editor](https://hemingwayapp.com/) to get the content down to grade 10 if possible (sometimes it’s necessary to use industry, legal, or policy terms that make getting down to grade 10 impossible).
@@ -188,7 +178,16 @@ The exception is referring to items or content as “below.” This is acceptabl
 * Words to avoid: see, click, view, read, talk, speak, display
 * Acceptable words: learn, find, review, access, contact, open
 
-## Visible focus
+## Navigation
+
+### ## Keyboard access
+Keyboard accessibility is about making sure that people can navigate and use all features of a website using only a keyboard. By doing this this, people can also use speech input, a mouse, and other assistive technologies to use the website. 
+
+Resources
+* [Keyboard accessibility guidelines](https://www.w3.org/TR/UNDERSTANDING-WCAG20/keyboard-operation.html)
+* [Keyboard accessibility techniques](https://webaim.org/techniques/keyboard/)
+
+### Visible focus
 Visible focus refers to the way in which a link or button has a visible change when those using keyboard navigation land on it. Visible focus is often achieved with an outline or a change in color or hue.
 
 All elements that are interactive (such as links, buttons, filters, menu items, etc.) must have visible focus for keyboard navigation. 
