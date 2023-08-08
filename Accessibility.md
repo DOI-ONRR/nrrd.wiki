@@ -151,19 +151,12 @@ The exception is referring to items or content as “below.” This is acceptabl
 
 ### Link Labels
 
-Link labels should accurately and distinctly describe what the link target is. 
-
-Do not use the same link label for different targets on the same page. 
-
-Avoid using different link labels on the same page that go to the same target. 
-
-If the targets are anchored links for different parts of page, then it’s okay to have 	different link labels.
-
-Do not use the word “here” in a link label. This is disorienting for screen readers. Such as “click here to access.”
-
-Do not use ableist language in the link label or the text surrounding it. 
-
-Words to avoid: see, click, view, read, talk, speak, display
-
-Acceptable words: learn, find, review, access, contact, open
+* Link labels should accurately and distinctly describe what the link target is. 
+* Do not use the same link label for different targets on the same page. 
+* Avoid using different link labels on the same page that go to the same target. 
+* If the targets are anchored links for different parts of page, then it’s okay to have different link labels.
+* Do not use the word “here” in a link label. This is disorienting for screen readers. Such as “click here to access.”
+* Do not use ableist language in the link label or the text surrounding it. 
+* Words to avoid: see, click, view, read, talk, speak, display
+* Acceptable words: learn, find, review, access, contact, open
 
