@@ -94,4 +94,4 @@
 
 ***
 
-For information about about our other website see our <a href="https://github.com/ONRR/onrr.gov-site/wiki">ONRR.gov wiki.
+For information about our other website see our <a href="https://github.com/ONRR/onrr.gov-site/wiki">ONRR.gov wiki.
