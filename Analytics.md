@@ -200,7 +200,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
-| August 2023 |**Chrome (29.76%)** <br> **Safari (22.24%)** <br> (not set) (17.04%) <br> Edge (6.34%) <br> Firefox (1.75%) |**Safari (11.94%)** <br> Chrome (9.34%) | | 
+| August 2023 |**Chrome (29.76%)** <br> **Safari (22.24%)** <br> **(not set) (17.04%)** <br> Edge (6.34%) <br> Firefox (1.75%) |**Safari (11.94%)** <br> Chrome (9.34%) | | 
 | July 2023 |**Chrome (36.87%)** <br> **Safari (22.97%)** <br> (not set) (8.61%) <br> Edge (5.26%) <br> Firefox (1.83%) |**Safari (11.74%)** <br> **Chrome (10.51%)** | | 
 | June 2023 |**Chrome (32.19%)** <br> **Safari (24.57%)** <br> **(not set) (11.52%)** <br> Edge (6.13%) <br> Firefox (1.78%) |**Safari (11.73%)** <br> Chrome (9.86%) | | 
 | May 2023 |**Safari (39.46%)** <br> **Chrome (30.44%)** <br> (not set) (7.38%) <br> Edge (4.06%) <br> Firefox (1.18%) |Safari (8.89%) <br> Chrome (6.97%) | | 
