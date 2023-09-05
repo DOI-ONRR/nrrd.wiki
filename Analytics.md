@@ -70,7 +70,7 @@ Oct 2021|[October 2021 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| August 2023|50|3 (5), 3 (5), gomesa (2)|
+| August 2023|50|3 (5), gomesa (2)|
 | July 2023|105|discovery (21), 3 (5), cite (2), indian (2), nothing (2)|
 | June 2023|54|discovery (14), 3 (6), oil and gas pre-production (2)|
 | May 2023|65|discovery (28), 3 (5), california (2), commodity (2), georgia (2)|
