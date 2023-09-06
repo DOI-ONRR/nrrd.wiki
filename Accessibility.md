@@ -11,7 +11,7 @@ In this wiki, we only include the rules and best practices for accessible design
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
 
-## Alt Text
+## Alt-Text
 
 Alt-text (aka alternative text) is text equivalent for a static image that is read aloud by screen readers.  
 
@@ -150,7 +150,7 @@ If you are submitting electronic documents (PDFs, Word documents, Excel spreadsh
 
 ## Language
 ### Plain Language
-We adhere to the principle of plain language. Once your content is written, use [Hemingway Editor](https://hemingwayapp.com/) to get the content down to grade 10 if possible (sometimes it’s necessary to use industry, legal, or policy terms that make getting down to grade 10 impossible).
+We adhere to the principle of plain language. Once your content is written, use [Hemingway Editor](https://hemingwayapp.com/) or Microsoft Editor to get the content down to grade 10 if possible (sometimes it’s necessary to use industry, legal, or policy terms that make getting down to grade 10 impossible).
 More details about how we use Plain Language can be found in the [Content Style Guide](https://github.com/DOI-ONRR/nrrd/wiki/Content-style-guide#plain-language).
 
 ### Relative position
