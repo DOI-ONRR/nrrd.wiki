@@ -11,8 +11,18 @@ In this wiki, we only include the rules and best practices for accessible design
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
 
-## Alt-Text
 
+# Table of Contents
+  * [Alt-text](#Alt-text)
+  * [Color and contrast](#Color-and-contrast)
+  * [Content structure](#Content-structure)
+  * [Data visualizations](#Data-visualizations)
+  * [Documents](#documents)
+  * [Language](#language)
+  * [Navigation](#navigation)
+
+
+## Alt-text
 Alt-text (aka alternative text) is text equivalent for a static image that is read aloud by screen readers.  
 
 A common misconception is that all images need thorough alt-text that includes all words that are in the image. Unfortunately, it’s not that simple.
@@ -34,7 +44,7 @@ However, many images either duplicate text found elsewhere on the page or provid
 If the image duplicates text or information found elsewhere on the page, use the alt text to refer to the text instead of duplicating it. 
 **Example:** “Refer to the text for more detailed information.”
 
-### Charts and Graphs
+### Charts and graphs
 
 Many of our charts, graphs, and data visualizations are interactive and change regularly as we get updated data. Here’s how to format the alt-text for these visualizations: 
 
@@ -67,7 +77,7 @@ Not all screen reading software read all signs and symbols correctly, so it is i
 
 Alt-text is concise and provides only what the user needs to put the image into context. On the other hand, an image description can be longer, go into more detail, and provide information beyond what is absolutely necessary for the user. Images marked as decorative in the alt-text might have an image description that tell the user what’s in the image. Image descriptions can also be used to enhance SEO. Image descriptions are not required for accessibility but can be helpful for all users. If you use image descriptions, do not duplicate what is in the alt-text – be intentional with the application of image descriptions.
 
-## Color and Contrast
+## Color and contrast
 
 Color is crucial for accessibility because it helps ensure that information, products, and environments are inclusive to all individuals, regardless of their visual abilities. People with color vision deficiencies or color blindness may have trouble with certain color combinations, making it hard for them to see important details.
 
@@ -85,7 +95,7 @@ There are exceptions for certain types of text, like pure decoration, logos, or 
 * [WebAIM color and contrast guidance](https://webaim.org/articles/contrast/)
 * [Colour Contrast Analyzer (CCA)](https://www.tpgi.com/color-contrast-checker/)
 
-## Content Structure
+## Content structure
 ### Headings
 
 Headings are used to separate parts of the web page into sections that logically and visually make sense to the user. Headings must be tagged correctly in the code – this is done using the headings option in the CMS for onrr.gov or markdown for NRRD and the blog. Do not use regular text with bolded or increased font size to represent headings. And vice versa – do not use headings for aesthetic reasons. Only use headings to indicate sections of a page.
@@ -149,7 +159,7 @@ If you are submitting electronic documents (PDFs, Word documents, Excel spreadsh
 * [Microsoft PowerPoint testing checklist (Word document)](https://assets.section508.gov/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
 
 ## Language
-### Plain Language
+### Plain language
 We adhere to the principle of plain language. Once your content is written, use [Hemingway Editor](https://hemingwayapp.com/) or Microsoft Editor to get the content down to grade 10 if possible (sometimes it’s necessary to use industry, legal, or policy terms that make getting down to grade 10 impossible).
 More details about how we use Plain Language can be found in the [Content Style Guide](https://github.com/DOI-ONRR/nrrd/wiki/Content-style-guide#plain-language).
 
@@ -161,7 +171,7 @@ The exception is referring to items or content as “below.” This is acceptabl
 
 **Acceptable example:** “To learn more, review the list of articles below:”
 
-### Link Labels
+### Link labels
 
 * Link labels should accurately and distinctly describe what the link target is. 
 * Do not use the same link label for different targets on the same page. 
