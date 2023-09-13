@@ -6,7 +6,8 @@ This page is for documenting technical solutions or tips to technical issues rel
   * [CircleCi pipeline faliures](#CircleCi-pipeline-faliures)
   * [Restaging application updates](#Restaging-application-updates)
   * [Service account passwords](#Service-account-passwords)
-  * [Hasura password access](#Hasura-password)
+  * [Hasura password access](#hasura-password-access)
+  * [Database backups](#database-backups)
   
 
 
@@ -56,3 +57,37 @@ The username and password for Hasura instances are stored in environment variabl
 1. Target the dev space: `cf target -s dev`
 2. Display environment variables: `cf env hasura-sandbox`
 3. See `HASURA_GRAPHQL_ADMIN_SECRET` under the User-provided section of the output.
+
+# Database backups
+
+circleci build pipelines currently use a database backup in the Github repository. When database objects are added or modified, a new backup must be taken and committed to the repository in `database/backup`. Follow the steps outlined below to take a new backup after database changes are applied.
+
+### Open a tunnel to the database
+
+Open a tunnel to the database service with the following command: 
+
+  `cf connect-to-service --no-client <app-name> <rds-service-name>`
+
+You will see output similar to this:
+
+```
+Skipping call to client CLI. Connection information:
+
+Host: localhost
+Port: <port>
+Username: <username>
+Password: <password>
+Name: <database-name>
+
+Leave this terminal open while you want to use the SSH tunnel. Press Control-C to stop.
+```
+
+### Create the backup
+
+In a separate terminal window, run the following command from the `database/backup` directory of the repository:
+
+`pg_dump --user=<username> -W --host=localhost --port=<port> --dbname=<database-name> -Fc -f database_backup.pg`
+
+You will be prompted for the user password listed when the tunnel was opened. Paste it in and press enter. The database will be dumped into the `database_backup.pg` file. 
+
+Commit the updated backup file to the repository and push to the remote. Once merged to `dev`, all subsequent database changes will include the database change you applied.
