@@ -10,7 +10,7 @@
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
     + [Glossary items](#glossary-items)
-    + [Hyperlinks](#hyperlinks)
+    + [Hyperlinks](#links)
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
     + [Subscript and superscript](#subscript-and-superscript)
