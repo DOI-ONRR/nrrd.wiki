@@ -84,9 +84,7 @@ More than any other writing technique, using active voice and specifying who is 
 
 ### Alt text
 
-Alt text adds a caption or description of a photo.  This helps to add context and detail, and is especially helpful for users who are blind.  Alt text is picked up by screen reading software and communicates the description of the image out loud.
-
-Writing alt text is inclusive design, so be sure to keep the purpose of your alt text in mind.  Alt text should be simple, informative and concise, but does not need to be short.  It is alright to allow up to six or even eight sentences to describe the contents of an image.
+Alt text is covered in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 
 ### Bulleted lists
@@ -149,8 +147,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Links
 
-- Keep links as content-rich as possible. Use descriptive links (see the [accessibility](#accessibility) section).
-- When a term with an acronym is linked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the link.
+Links are covered in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
 
 ### Numbers
 
