@@ -65,13 +65,7 @@ Word choice is an important part of communicating clearly.
 
 ### Accessibility
 
-- Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
-- “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
-- Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
-- Use descriptive links instead of 'click here' or 'read more.' People using screenreaders can survey just the links on the page, and could hear "Link, click here" over and over again. Use descriptive links instead, such as '[See this year's revenue data,](https://revenuedata.doi.gov/explore/#revenue)' instead of 'To see this year's revenue data, [click here](https://revenuedata.doi.gov/explore/#revenue).'
-- Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
-- Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
-- Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
+We have written separate [Accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility) guidance.
 
 ### Active voice
 
