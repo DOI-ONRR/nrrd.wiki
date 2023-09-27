@@ -52,14 +52,14 @@
 * [Monthly compliance report](Monthly-compliance-report)
 
 #### Design & user research processes
-* [User centered design process](User-Centered-Design-Process)
-* [Research norms and processes](Research-norms-and-processes) 
+* [Human centered design process](https://github.com/DOI-ONRR/research/wiki/Human-centered-design-process)
+* [User research study process](https://github.com/DOI-ONRR/research/wiki/User-research-study-process) 
 * [Design Standards](Design-Standards)
 * [Usability testing process](Usability-Testing-Process)
 * [User research participant guide](User-research-participant-guide)
 * [User research agreement](User-research-agreement)
 * [Observing user research](Observing-user-research)
-* [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
+* [Design and research in the federal government](https://github.com/DOI-ONRR/research/wiki/Doing-design-and-research-in-the-federal-government)
 * [Shaping process](Shaping-Process)
 * [Research wiki](https://github.com/DOI-ONRR/research/wiki)
 
