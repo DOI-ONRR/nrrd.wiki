@@ -1,4 +1,4 @@
-**This page is for older analytics, October 2017 - September 2021.**
+**This page is for older analytics, October 2017 - September 2022.**
 
 ## Users, sessions & page views
 ![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/NRRD_Users_Archive.PNG)
