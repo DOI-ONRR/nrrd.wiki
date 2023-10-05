@@ -75,7 +75,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
 1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
-   * Rename this file to match the monthly .CSV files located at GitHub\nrrd\database\static\csv
+   * Rename this file to match the monthly .CSV files located at GitHub\nrrd\database\static\csv.
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
    * Open the .CSV file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
 1. Open up GitHub desktop:
