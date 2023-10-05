@@ -75,6 +75,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
 1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
+   * Rename this file to match the monthly .CSV files located at GitHub\nrrd\database\static\csv
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
    * Open the .CSV file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
 1. Open up GitHub desktop:
@@ -85,9 +86,13 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
-1. Copy and paste only the new data (from the new .CSV file you previously saved to your computer) (don't upload the row headers) to existing .CSV file if you're uploading monthly disbursement (most recent month) or monthly production (Jan 2008 - most recent month). Save the file.
-   * Note: For monthly revenue data, you just need to copy the entire .CSV file over to the folder. There is no need to copy+paste new data into an existing .CSV file.
-   * Note: For monthly revenue data, make sure the revenue is formatted to only have 2 decimal places. Recently, we received the file with revenue formatted as "general" with more than 2 decimal places present. You need to make sure it's formatted with only 2 decimal places before uploading the file.
+1. Make sure your new monthly .CSV file name matches those located at GitHub\nrrd\database\static\csv.
+1. Overwrite the existing .CSV file located at GitHub\nrrd\database\static\csv with your new file.
+1. Within GitHub desktop, click:
+   * Repository > Show in explorer > database > changelog > changelog-data > choose correct .yaml file (revenue, production, or disbursements)
+   * Update the ID. Example: "production-monthly-YY-MONTH".
+   * Update the author to your name.
+   * Remember to save your work!
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements"
 1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
