@@ -86,10 +86,12 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
-1. Make sure your new monthly .CSV file name matches those located at GitHub\nrrd\database\static\csv.
 1. Overwrite the existing .CSV file located at GitHub\nrrd\database\static\csv with your new file.
+   * Make sure your new file name matches the monthly .CSV files located at GitHub\nrrd\database\static\csv.
+   * If the file names are the same, you can copy+paste the new .csv file into the appropriate folder to overwrite the older one.
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > changelog > changelog-data > choose correct .yaml file (revenue, production, or disbursements)
+   * Open the .yaml file in VSCode.
    * Update the ID. Example: "production-monthly-YY-MONTH".
    * Update the author to your name.
    * Remember to save your work!
