@@ -81,7 +81,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. Open up GitHub desktop:
    * navigate to the NRRD Repository, 
    * make sure your current branch is "Dev", and 
-   * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information
+   * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information.
 1. If this is the first new data set in this release, create a new branch in Github desktop. If there is already an existing pull request, then open that pull request and make your changes directly within that pull request. We want all of our data changes for each release to be within one branch and pull request. By working from the existing pull request, you are also working within the branch that was created for that pull request. 
    * Give the branch a simple but descriptive name like "upload monthly data"
 1. Within GitHub desktop, click:
@@ -90,13 +90,13 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Make sure your new file name matches the monthly .CSV files located at GitHub\nrrd\database\static\csv.
    * If the file names are the same, you can copy+paste the new .CSV file into the appropriate folder to overwrite the older one.
 1. Within GitHub desktop, click:
-   * Repository > Show in explorer > database > changelog > changelog-data > choose correct .yaml file (revenue, production, or disbursements)
+   * Repository > Show in explorer > database > changelog > changelog-data > choose correct .yaml file (revenue, production, or disbursements).
    * Open the .yaml file in VSCode.
    * Update the ID. Example: "production-monthly-YY-MONTH".
    * Update the author to your name.
    * Remember to save your work!
 1. Then, you need to commit. 
-   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements"
+   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements."
 1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
 1. For Pull Requests:
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
