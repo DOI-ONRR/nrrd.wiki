@@ -76,6 +76,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 1. Save the file as .CSV onto your computer. 
    * Rename this file to match the monthly .CSV files located at GitHub\nrrd\database\static\csv.
+      * REVENUE: for revenue, you just need to copy+paste the new monthly file in the location above. No need to rename it.
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
    * Open the .CSV file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
 1. Open up GitHub desktop:
@@ -89,11 +90,13 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
 1. Overwrite the existing .CSV file located at GitHub\nrrd\database\static\csv with your new file.
    * Make sure your new file name matches the monthly .CSV files located at GitHub\nrrd\database\static\csv.
    * If the file names are the same, you can copy+paste the new .CSV file into the appropriate folder to overwrite the older one.
+      * REVENUE: for revenue, you just need to copy+paste the new monthly file in the location above. No need to rename it for overwrite.
 1. Within GitHub desktop, click:
    * Repository > Show in explorer > database > changelog > changelog-data > choose correct .yaml file (revenue, production, or disbursements).
    * Open the .yaml file in VSCode.
    * Update the ID. Example: "production-monthly-YY-MONTH".
    * Update the author to your name.
+   * For revenue, make sure to rename the file with the latest monthly .csv file name.
    * Remember to save your work!
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements."
