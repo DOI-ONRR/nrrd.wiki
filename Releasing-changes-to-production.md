@@ -172,12 +172,13 @@ Every year, DORC sends us a revenue true-up file from the previous several years
 ## Manual updates to the Coal Excise Tax webpage
 The [Coal Excise Tax](https://revenuedata.doi.gov/how-revenue-works/coal-excise-tax) webpage contains a data table within the .mdx file that we manually update. The data is from the [IRS](https://www.irs.gov/statistics/soi-tax-stats-excise-tax-statistics).
 * Open the coal-excise-tax.mdx file located at GitHub\nrrd\src\pages\how-revenue-works.
-* Copy the latest table entry and paste it directly below. Update the new table entry to the correct new FY.
+* Copy the latest table entry and paste it directly below. 
+  * Update the new table entry to the correct new FY.
 * To update the table entry with the newest FY excise tax statistics, go to https://www.irs.gov/statistics/soi-tax-stats-excise-tax-statistics.
 * Download the Excel that contains the latest FY data.
 * Within the Excel, scroll down to the coal entry.
-  * For Subsurface mined, sum the "At 4.4 percent of sales price" and "At $0.55 per ton" entries. Add that summed value to the "Surface mining" column of the .mdx table.
-  * For Mined Underground, sum the "At 4.4 percent of sales price" and "At $1.10 per ton" entries. Add that summed value to the "Subsurface mining" column of the .mdx table.
+  * For Surface mined, sum the "At 4.4 percent of sales price" and "At $0.55 per ton" entries. Add that summed value to the "Surface mining" column of the .mdx table.
+  * For Mined underground, sum the "At 4.4 percent of sales price" and "At $1.10 per ton" entries. Add that summed value to the "Subsurface mining" column of the .mdx table.
   * For a total, sum together the surface and subsurface columns. Add that summed value to the "Total" column of the .mdx table.
 * Save the .mdx file and include it in your PR.
 
