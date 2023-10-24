@@ -169,8 +169,8 @@ Every year, DORC sends us a revenue true-up file from the previous several years
 * Save the file, then rename the file to have the most recent month in the file name. (Jan 2005-MONTH YEAR Revenues for NRRD_CSV)
 * Create the PR.
 
-## Manual updates to the Coal Excise Tax webpage
-The [Coal Excise Tax](https://revenuedata.doi.gov/how-revenue-works/coal-excise-tax) webpage contains a data table within the .mdx file that we manually update. The data is from the [IRS](https://www.irs.gov/statistics/soi-tax-stats-excise-tax-statistics).
+## Manual updates to the Coal Excise Tax webpage (to be done each fiscal year)
+The [Coal Excise Tax](https://revenuedata.doi.gov/how-revenue-works/coal-excise-tax) webpage contains a data table within the .mdx file that we manually update for each fiscal year (FY). The data is from the [IRS](https://www.irs.gov/statistics/soi-tax-stats-excise-tax-statistics).
 * Open the coal-excise-tax.mdx file located at GitHub\nrrd\src\pages\how-revenue-works.
 * Copy the latest table entry and paste it directly below. 
   * Update the new table entry to the correct new FY.
