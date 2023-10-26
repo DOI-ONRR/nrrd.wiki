@@ -105,7 +105,7 @@ Homepage - Source File
 Query Data - In the 'Period' category, filter to 'Monthly' and check the following:
    - [ ] One Land Type filter
    - [ ] One Revenue Type filter
-   - [ ] One State (for Yearly data only)
+   - [ ] One State 
    - [ ] One Offshore Region
    - [ ] One to three Commodities
    - [ ] Clear All and change grouping
@@ -194,7 +194,7 @@ Query Data
 - With a selected fiscal or calendar year range, verify the data is correct and then for the conditions below. 
    - [ ] One Land Type filter
    - [ ] One Revenue Type filter
-   - [ ] One State (for Yearly data only)
+   - [ ] One State 
    - [ ] One Offshore Region
    - [ ] One to three Commodities
    - [ ] Clear All and change grouping
