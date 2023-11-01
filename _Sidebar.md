@@ -13,6 +13,7 @@
 * [Creating a new branch](Creating-a-new-branch)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
 * [Releasing changes](Releasing-changes-to-production)
+* [Database change management](Database-change-management)
 * [Tech Solutions](Tech-Solutions)
 
 #### Data overview and uploads
