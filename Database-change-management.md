@@ -2,7 +2,7 @@
 
 Changes to both the database schema and data are managed via [Liquibase](https://docs.liquibase.com/home.html). Please see the Liquibase documentation for a better understanding of the main concepts.
 
-The primary changelog is located at `database\changelog\changelog-root.yaml` and includes the paths and files of other changelogs. The following table provides a mapping of schema objects to path.
+The primary changelog is located at `database/changelog/changelog-root.yaml` and includes the paths and files of other changelogs. The following table provides a mapping of schema objects to path.
 
 | Description | Changelog path | Object source path |
 | --- | --- | --- |
