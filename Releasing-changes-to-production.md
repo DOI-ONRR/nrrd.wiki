@@ -48,10 +48,6 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![image](https://user-images.githubusercontent.com/40175688/220367186-ab15ee82-083c-46b3-a5ab-4113782d8eb4.png)
 
-### Notify DORC
-
-DORC would also like to review the data once it is on the live site. Use the NRRD mailbox (nrrd@onrr.gov) to email DORC (ONRR-DDIDMDATARET@onrr.gov) and let them know that the newest data is on the live site for their review.
-
 ### Celebrate!
 
 ![An emoji corgi parade to celebrate](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/corgi-parade.PNG)
@@ -96,6 +92,7 @@ The Revenue, Disbursement, and Production data are updated on a monthly basis. B
    * Open the .yaml file in VSCode.
    * Update the ID. Example: "production-monthly-YY-MONTH".
    * Update the author to your name.
+   * For disbursements, make sure that you update the year parameter when you are changing fiscal years. Example: "CALL load_disbursement_monthly(YYYY)"
    * For revenue, make sure to rename the file with the latest monthly .csv file name.
    * Remember to save your work!
 1. Then, you need to commit. 
