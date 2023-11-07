@@ -10,6 +10,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Oct 2023 |19,843|13,159|12,192|
 **FY 2023 Totals** |**225,903**|**116,042**|**102,773**|
 Sep 2023 |11,120|12,335|11,393|
 Aug 2023 |11,640|6,833|6,210|
@@ -33,6 +34,7 @@ Oct 2022 |53,740|23,379|19,644|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Oct 2023|[September 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2023_10.pdf)
 Sep 2023|[September 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_09.pdf)
 Aug 2023|[August 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_08.pdf)
 Jul 2023|[July 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY23/nrrd_2023_07.pdf)
@@ -49,6 +51,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
+| October 2023|65|3 (5), geothermal (2)|
 | **FY 2023 Totals**|**949**|**discovery (70), 3 (62), 276994 (29), gomesa (13)**|  | 
 | September 2023|65|3 (6), navajo nation (3), shingle springs (3)|
 | August 2023|50|3 (5), gomesa (2)|
@@ -71,6 +74,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
+| October 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) | 4,467 (32.16%) <br> 2,315 (16.67%) <br> 1,210 (8.71%) | |
 | **FY 2023 Totals** |  [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set) | 31,429 (24.15%) <br> 28,141 (21.63%) <br> 17,669 (13.58%) | |
 | September 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) | 5,218 (40.33%) <br> 1,580 (12.21%) <br> 1,115 (8.62%) | |
 | August 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br> (not set)| 1,706 (22.80%) <br> 1,392 (18.60%) <br> 1,032 (13.79%) | |
@@ -92,6 +96,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source | Report |
 | :----- | :---------------- | :-------- | :------ | :------ |
+| October 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br>  [Home](https://revenuedata.doi.gov/) |4,391<br>1,605<br>565| Direct<br>Google<br>Direct| |
 | **FY 2023 Totals**| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set)| 21,423<br>19,985<br>14,943| Direct<br>Google<br>Direct| |
 | September 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br>  [Home](https://revenuedata.doi.gov/) |5,061<br>1,095<br>550| Direct<br>Google<br>Direct| |
 | August 2023 | [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set) <br> [Home](https://revenuedata.doi.gov/) |1,222<br>899<br>821| Google<br>Direct<br>Direct| |
@@ -114,6 +119,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
+| October 2023|88.67% | 0.33% | 11.00% |  |
 | **FY 2023 Totals**| **82.74%** | **0.60%** | **16.66%** |  |
 | September 2023|90.32% | 0.26% | 9.42% |  |
 | August 2023|79.08% | 0.50% | 20.42% |  |
@@ -139,6 +145,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | Report |
 | :---- | :--------------- | :-------------- | :-------------- | :----- |
+| October 2023 |**Safari (56.31%)** <br> **Chrome (23.03%)** <br> (not set) (3.63%) <br> Edge (3.32%) <br> Firefox (1.02%) |Safari (6.83%) <br> Chrome (4.78%) | | 
 | **FY 2023 Totals** |**Chrome (42.87%)** <br> **Safari (24.15%)** <br>  not set (7.92%) <br> Edge (4.30%) <br> Firefox (1.56%)  |Safari (9.54%) <br> Chrome (7.37%)| |  
 | September 2023 |**Safari (62.04%)** <br> **Chrome (18.32%)** <br> (not set) (4.30%) <br> Edge (3.06%) <br> Firefox (1.01%) |Safari (5.75%) <br> Chrome (4.40%) | | 
 | August 2023 |**Chrome (29.76%)** <br> **Safari (22.24%)** <br> **(not set) (17.04%)** <br> Edge (6.34%) <br> Firefox (1.75%) |**Safari (11.94%)** <br> Chrome (9.34%) | | 
@@ -164,6 +171,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
 |**FY 23 Totals**|**8,458**|**2,334**|
+|Oct 2023|184|190|
 |Sep 2023|361|37|
 |Aug 2023|328|131|
 |Jul 2023|327|171|
