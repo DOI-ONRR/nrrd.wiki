@@ -51,7 +51,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| October 2023|65|3 (5), geothermal (2)|
+| October 2023|61|3 (5), geothermal (2)|
 | **FY 2023 Totals**|**949**|**discovery (70), 3 (62), 276994 (29), gomesa (13)**|  | 
 | September 2023|65|3 (6), navajo nation (3), shingle springs (3)|
 | August 2023|50|3 (5), gomesa (2)|
