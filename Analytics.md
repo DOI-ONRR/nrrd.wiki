@@ -77,7 +77,7 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | Report |
 | :----- | :---------------- | :-------- | :------ |
-| November 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> (not set)  <br> [Home](https://revenuedata.doi.gov/) | 3,362 (24.38%) <br> 2,639(19.14%) <br> 1,519 (11.01%) | |
+| November 2023 | [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> (not set)  <br> [Home](https://revenuedata.doi.gov/) | 3,362 (24.38%) <br> 2,639 (19.14%) <br> 1,519 (11.01%) | |
 | October 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) | 4,467 (32.16%) <br> 2,315 (16.67%) <br> 1,210 (8.71%) | |
 | **FY 2023 Totals** |  [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> (not set) | 31,429 (24.15%) <br> 28,141 (21.63%) <br> 17,669 (13.58%) | |
 | September 2023 | (not set) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) | 5,218 (40.33%) <br> 1,580 (12.21%) <br> 1,115 (8.62%) | |
