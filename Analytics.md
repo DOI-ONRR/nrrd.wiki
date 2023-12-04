@@ -177,7 +177,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
-|Oct 2023|15|1252|
+|Oct 2023|15|252|
 |Oct 2023|184|190|
 |**FY 23 Totals**|**8,458**|**2,334**|
 |Sep 2023|361|37|
