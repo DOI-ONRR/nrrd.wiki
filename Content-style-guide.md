@@ -65,7 +65,7 @@ Word choice is an important part of communicating clearly.
 
 ### Accessibility
 
-We have written separate [Accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility) guidance.
+We have written separate [Accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Active voice
 
