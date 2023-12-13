@@ -66,7 +66,9 @@ Occasionally, we may have a situation, such as an urgent bug fix or data update,
 
 ## How to upload monthly datasets
 
-The Revenue, Disbursement, and Production data are updated on a monthly basis. Below are directions for properly uploading the data.
+The Revenue, Disbursement, and Production data are updated on a monthly basis. This section provides directions for properly uploading the data.
+
+When making regular updates to monthly data sets, use the Github issue label "Maintenance".
 
 1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC (or other respective group) with the new monthly data attached as an Excel document.
 1. Save this original excel file from the email in Teams folder (General > NRRD > Data)
