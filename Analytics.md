@@ -1,5 +1,7 @@
 This page is to track site analytics. 
 
+Use the "Metrics" label for Github issues related to pulling and presenting analytics.
+
 Monthly analytics from October 2022 - Present are here. Please check the [analytics archive](https://github.com/ONRR/nrrd/wiki/analytics-archive) for monthly analytics from October 2017 - September 2022.
 
 ## Users, sessions & page views
