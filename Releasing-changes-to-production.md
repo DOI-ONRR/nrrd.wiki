@@ -136,6 +136,8 @@ This dataset will be updated on a monthly bases. Below are directions for proper
 
 Some datasets, especially ones that we only get yearly, will have unique issues that need resolving. This is where we compile known issues in hopes that it will help us resolve problems for the next year.
 
+For data issues that are beyond the scope of regular data updates, including troubleshooting, add the label "Data Management" to your Github issue.
+
 ### Production - Fiscal Year
 Here are issues found in previous FY Production datasets:
 * As of FY21, this datasets now includes all of OGOR-B. This means that DORC converted their old data system to OGOR-B data and had to create a new pull utilizing SAS. They are working out the bugs of this new pull.
