@@ -7,6 +7,9 @@ We also follow the five design principles of [USWDS](https://designsystem.digita
 To test our designs, content, and code, we use a combination of automated and manual testing tools and methods.
 In this wiki, we only include the rules and best practices for accessible design and development that apply to ODDD's work. We don’t produce or post audio or video, and we don’t have auto-updating content on our sites.  
 
+When working on problems that address 508, WCAG, or accessibility best practices, use the "Accessibility" and "Enhancement" labels for your Github issues.
+
+
 #### Resources
 * [U.S. Access Board Section 508 standards and guidelines](https://www.access-board.gov/guidelines-and-standards/communications-and-it/about-the-ict-refresh/final-rule/text-of-the-standards-and-guidelines)
 * [Department of the Interior list of reference sites for Section 508](https://www.doi.gov/ocio/section508/references)
