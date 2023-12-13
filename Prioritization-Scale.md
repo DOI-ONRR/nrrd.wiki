@@ -1,3 +1,5 @@
+These correspond to Github issue labels. Use the descriptions below to determine if a prioritization label should be added to your issue.
+
 ## P1: Show stopper
 Work on this immediately. Must-have for next release. 
 
