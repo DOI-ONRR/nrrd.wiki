@@ -9,3 +9,9 @@ Try to ensure that Issues are an amount of work that can be completed within a S
 
 ## Labels 
 Labels are added to Issues to further describe and categorize each Issue. Labels should be used to help organize like Issues and help with work planning.
+
+You'll find some guidance for using labels in various sections of this wiki. You can also look up details on when to apply labels on the Labels page in the Issues section of each repository.
+
+* [NRRD labels](https://github.com/DOI-ONRR/nrrd/labels)
+* [onrr.gov labels](https://github.com/DOI-ONRR/onrr.gov-site/labels)
+* [Blog labels](https://github.com/DOI-ONRR/blog-nrrd)
