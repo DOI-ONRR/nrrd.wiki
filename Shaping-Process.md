@@ -20,6 +20,8 @@ Two-week agile sprints are so focused on delivery, they don’t leave much time 
 
 We’re using a modified version of Basecamp’s process that fits into our two-week sprint cycle and takes into account that we have a single team, not a separate team for shaping and one for building. We’ll modify these steps as we use the process more and learn. This is what has worked, so far for a single project. 
 
+Be sure to add the "design" label to Github issues involving any of the shaping phases.
+
 ### Phase 1: Define the scope 
 
 The purpose of this phase is to get everyone on the same page with regards to the scope of the problem we’re solving. 
