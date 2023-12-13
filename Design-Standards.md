@@ -23,7 +23,7 @@ The site is meant to serve a wide range of users, ranging from experts who know 
 It’s a challenge to design complex data-heavy content for mobile. Everyone uses a smartphone, though, so do the design work necessary to make everything responsive. For example, collapse longer content into accordions, or disable map hover behavior on mobile in favor of state selectors.
 
 ### Make it accessible
-We also adhere to accessibility guidelines laid down in [Section 508](https://accessibility.18f.gov/checklist/), so those with impaired vision can access all of the information on the site in some way.
+Use the guidelines and 508 standards listed on the [Accessibility page](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ## Styles
 See our [pattern library](https://revenuedata.doi.gov/patterns/) for styles.
