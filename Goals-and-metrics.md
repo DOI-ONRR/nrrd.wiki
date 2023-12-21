@@ -20,7 +20,8 @@ In the beginning of fiscal year 24, we made a strategic decision to reassess our
   </tr>
   <tr>
     <th>What we’re measuring</th>
-    <td>Accessibility testing (method, score, webpage), track number of issues identified, or recommendations identified from accessibility testing, track DOI annual report score and number of issues resolved from accessibility testing, and identify efforts to promote accessibility and receive feedback</td>
+    <td>
+* Accessibility testing (method, score, webpage), track number of issues identified, or recommendations identified from accessibility testing, track DOI annual report score and number of issues resolved from accessibility testing, and identify efforts to promote accessibility and receive feedback</td>
   </tr>
 </table>
 
