@@ -266,3 +266,18 @@ Query Data - In the 'Period' category, filter to 'Fiscal Year' and check the fol
 
 Download Page
 - [ ] Dates and file size are correct for csv and excel
+
+**Federal Sales Calendar Year**
+
+Download Page
+- [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
+- [ ] Dates and file size are correct for csv and excel
+
+Query Data
+   - [ ] One to three Commodities
+   - [ ] One Land Type filter
+   - [ ] One State 
+   - [ ] One Offshore Region
+   - [ ] Add a column
+   - [ ] Clear All and change grouping
+   - [ ] Downloads matches filtered data
