@@ -15,12 +15,12 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
 
 ![interface to select a release from dev into master](https://github.com/ONRR/doi-extractives-data/blob/research/assets/img/pullrequests/pr-dev-master.PNG)
 
-5. Fill in the PR description with a list of major changes in that release as well as a checklist for the new datasets. Provide a preview link to the development site. 
+5. Fill in the PR description with a list of major changes in that release and include the [checklist for reviewing data](https://github.com/DOI-ONRR/nrrd/wiki/Checklists-for-Reviewing-Data) . Provide the link to the development site. 
 
 ![image](https://user-images.githubusercontent.com/40175688/220364638-10369c79-73fd-42b1-ad25-df7108912402.png)
 
 
-7. Use the [Preview link for the dev branch](https://dev-nrrd.app.cloud.gov/) to carefully review the site and make sure only the expected things have changed.
+7. Use the [link for the dev branch](https://dev-nrrd.app.cloud.gov/) to carefully review the site and make sure only the expected things have changed.
      - It can be helpful to have the live site open in another window for visual regression testing.
      - Check different layouts and interactions
      - Make sure data is still present and unchanged (or changed only in expected ways).
