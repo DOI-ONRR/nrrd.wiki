@@ -5,11 +5,10 @@ We aim to release changes to the [live site](https://revenuedata.doi.gov/) once 
 For our regular releases, we follow this process:
 
 1. Before starting the release process, make sure any PRs that should be part of the release are merged into `dev`.
-2. Create a branch for release-releated changes by updating the version in the `gatsby-config.js` file and updating the what's new section in the `WhatsNew.js` file.
-Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. Here are some examples from our site that relate to the semantic versioning:
-     - A bug with icon presentation in IE 11 would be a patch. 
-     - A routine data update would be a minor version.
-     - Re-branding the website from USEITI to NRRD was a major version.
+2. Create a branch for release-releated changes by updating the version in the `gatsby-config.js` file and updating the what's new section in the `WhatsNew.js` file (src/components/content-partials/WhatsNew.mdx).Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. 
+![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/b4f2b218-25c9-4459-bff8-73c8454adade)
+![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/bff288c3-3aae-493b-addb-dc113d3f7816)
+
 3. Open a PR with the release changes branch and assign a team member to review it. Once it has been reviewed, merge this PR to `dev`.
 4. Open a PR from `dev` to `master`(usually done by the product manager or someone acting in that role). If you are releasing a new blog, this step will need to be done in the blog-nrrd repository as well.
 
@@ -34,7 +33,8 @@ Refer to the current version and the [Semantic Versioning Site](https://semver.o
      - Select master for the target branch. This is the branch where the release will be published.
      - Fill in the version number (with a “v”) and the date for the release title.
      - Save the release as a draft.
-
+![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/bdc65334-dd7b-49f0-8f3c-ff9989e08734)
+![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/738cac2f-91d1-4cab-91ac-e98840f659d3)
 ![image](https://user-images.githubusercontent.com/40175688/220366602-6d94d14e-7a27-4825-b008-b90d85d21d42.png)
 
 
