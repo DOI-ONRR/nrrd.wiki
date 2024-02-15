@@ -53,7 +53,7 @@
 * [Monthly compliance report](Monthly-compliance-report)
 
 #### Design & user research processes
-* [Human centered design process](https://github.com/DOI-ONRR/research/wiki/Human-centered-design-process)
+* [Human centered design process](https://github.com/DOI-ONRR/research/wiki/Human%E2%80%90centered-design-process)
 * [User research study process](https://github.com/DOI-ONRR/research/wiki/User-research-study-process) 
 * [Design Standards](Design-Standards)
 * [Usability testing process](Usability-Testing-Process)
