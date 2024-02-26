@@ -167,7 +167,8 @@ Every year, DORC sends us a revenue true-up file from the previous several years
 * Then, add in the new data to this file. 
 * Make sure the entire revenue column is formatted as a number, NOT as a currency (this was an issue with the 2023 dataset).
 * Check to make sure all data is present before saving the file.
-* Save the file, then rename the file to have the most recent month in the file name. (Jan 2005-MONTH YEAR Revenues for NRRD_CSV)
+* Save the file, then rename the file to have the most recent month in the file name. (Jan 2005-MONTH YEAR Revenues for NRRD_CSV.csv)
+* At GitHub\nrrd\database\changelog\changelog-data, open the "revenue-true-up.yaml" file. Update the file name to match the .csv file name in the previous step. Also update the ID (revenue-true-up-2024) and author appropriately. Save this file.
 * Create the PR.
 
 ## Manual updates to the Coal Excise Tax webpage (to be done each fiscal year)
