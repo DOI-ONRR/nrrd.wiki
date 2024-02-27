@@ -5,7 +5,9 @@ We aim to release changes to the [live site](https://revenuedata.doi.gov/) once 
 For our regular releases, we follow this process:
 
 1. Before starting the release process, make sure any PRs that should be part of the release are merged into `dev`.
-2. Create a branch for release-releated changes by updating the version in the `gatsby-config.js` file and updating the what's new section in the `WhatsNew.js` file (src/components/content-partials/WhatsNew.mdx).Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. 
+2. Create a branch for release-releated changes by updating the version in the `gatsby-config.js` file and updating the what's new section in the `WhatsNew.js` file (src/components/content-partials/WhatsNew.mdx).
+Our team uses the semantic version system of Major.Minor.Patch to guide our releases version. Major may include a new dataset; minor may include monthly data updates, new functions, or several cosmetic or content changes; patch may include a fix to an incorrect value within a dataset. Refer to the current version and the [Semantic Versioning Site](https://semver.org/) to determine which version number to use. 
+
 ![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/b4f2b218-25c9-4459-bff8-73c8454adade)
 ![image](https://github.com/DOI-ONRR/nrrd/assets/40175688/bff288c3-3aae-493b-addb-dc113d3f7816)
 
