@@ -39,7 +39,7 @@ Our team is comprised of:
 - developer (1)
 - user experience designers (2)
 - content strategist (1)
-- program analyst (1)
+- customer experience strategist (1)
 
 Our larger team includes data governance and data management specialists.
 
