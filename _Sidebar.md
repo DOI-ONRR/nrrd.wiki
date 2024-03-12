@@ -37,7 +37,8 @@
   * [Blog metrics](https://github.com/DOI-ONRR/nrrd/wiki/Goals-and-metrics#what-does-success-look-like-for-our-blog)
 * [Analytics](Analytics)
   * [Analytics archive](analytics-archive)
-* [DAP templates & instructions](Analytics-Reports)
+* [DAP-GA4 templates & instructions](ga4-reports)
+* [DAP-GA360 templates & instructions](Analytics-Reports)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
 
 ### Open Data, Design, and Development (ODDD) Team Processes
