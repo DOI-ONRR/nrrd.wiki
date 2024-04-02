@@ -146,7 +146,8 @@ Oct 2022|[October 2022 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile | Report |
 | :----- | :------- | :------ | :------ | :------ |
-| February 2024|70.93% | 1.09% | 28.00% |  |
+| March 2024|70.93% | 1.09% | 28.00% |  |
+| February 2024|76.15% | 0.86% | 23.00% |  |
 | January 2024|72.91% | 0.68% | 26.41% |  |
 | December 2023|69.47% | 0.94% | 29.59% |  |
 | November 2023|84.03% | 0.55% | 15.42% |  |
