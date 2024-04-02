@@ -202,8 +202,17 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | **FY 2019 Totals**| **Chrome (53.89%)** <br> Safari (4.48%) <br> Internet Explorer (4.34%) <br> Firefox (3.42%) <br> Edge (2.59%) | **Safari (12.92%)** <br> **Chrome (10.15%)** | Safari (4.13%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY2019.pdf) |
 | **FY 2018 Totals** <br> NRRD portal only | **Chrome (53.37%)** <br> Internet Explorer (8.06%) <br> Safari (5.33%) <br> Firefox (4.64%) <br> Edge (3.10%)| **Safari (11.22%)** <br> Chrome (6.78%) | Safari (3.73%) <br> Internet Explorer (1.27%) | [View PDF](https://github.com/ONRR/doi-extractives-data/blob/research/research/Analytics/FY19/Browsers_FY18.pdf) |
 
-
 ## Downloads
+**Month**|**Total Unique Events**|**Document Downloaded**|**Event Count**|
+:-----:|:-----:|:-----:|:-----:|
+|Mar 2024|358|[Federal Revenue by Company Excel](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.xlsx) <br> [Federal Revenue by Company CSV](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.csv) <br>  [Fiscal Year Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv)|42<br>31<br>30|
+
+## Outbound Links
+**Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
+:-----:|:-----:|:-----:|:-----:|
+|Mar 2024|447|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [Felix S. Cohen's Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1/mode/2up) <br>  [25 U.S. Code § 396](https://www.law.cornell.edu/uscode/text/25/396)|79<br>26<br>22|
+
+## Downloads (GA360)
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
