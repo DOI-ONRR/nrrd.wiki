@@ -13,7 +13,7 @@ Below is a table showing the details of the analytics we pull every month. Each 
 **Metric**|**Rows**|**Columns**|**Values**|**Filters**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Pageviews, Sessions, Users|Landing page + query string| |Views, Sessions, Total users|Hostname contains revenuedata.doi.gov
-Site Searches|Event Name & Serch Term| |Event Count|Hostname contains revenuedata.doi.gov; Event name exactly matches view\_search\_results
+Site Searches|Event Name & Search Term| |Event Count|Hostname contains revenuedata.doi.gov; Event name exactly matches view\_search\_results
 Landing Page|Landing page + query string| |Sessions|Hostname contains revenuedata.doi.gov
 Referring Pages|Page Referrer & Landing page + query string| |Sessions, Entrances|Hostname contains revenuedata.doi.gov
 Devices|Device Category| |Total Users, Sessions|Hostname contains revenuedata.doi.gov
@@ -25,6 +25,6 @@ Outbound Links|Event Name & Outbound & Hostname & Link URL| |Event Count|Hostnam
 
 DAP is constantly improving GA4. Some of our GA4 metrics still need improvement. Here are details.
 
-* **Site Searches:** I believe DAP has fixed the issue here. I can now get data within ODDD and DOI Agency profiles. All totals are very close, but some search terms differ from GA360 results.
-* **Downloads:** The document results look accurate, but event counts differ from GA360. Need to follow up with DAP.
-* **Outbound Links:** The outbound link results look accurate, but event counts differ from GA360. Need to follow up with DAP.
+* **Site Searches:** I believe DAP has fixed the issue here. I can now get data within ODDD and DOI Agency profiles. All totals are very close, but some search terms differ from UA results.
+* **Downloads:** The document results look accurate, but event counts differ from UA. Need to follow up with DAP.
+* **Outbound Links:** The outbound link results look accurate, but event counts differ from UA. Need to follow up with DAP.
