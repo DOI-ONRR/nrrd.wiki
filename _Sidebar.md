@@ -38,7 +38,7 @@
 * [Analytics](Analytics)
   * [Analytics archive](analytics-archive)
 * [DAP-GA4 templates & instructions](GA4-Reports)
-* [DAP-GA360 templates & instructions](Analytics-Reports)
+* [DAP-UA templates & instructions](Analytics-Reports)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/nrrd-research)
 
 ### Open Data, Design, and Development (ODDD) Team Processes
