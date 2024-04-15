@@ -137,12 +137,6 @@ Optional: If this is the first new data set in this release, create a new branch
    * Include the federal sales checklist in the Pull Request description, or as a comment.
 
 
-
-
-
-
-
-
 ## How to upload OGOR-B data
 
 This dataset will be updated on a monthly bases. Below are directions for properly uploading the data.
