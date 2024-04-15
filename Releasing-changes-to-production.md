@@ -106,6 +106,42 @@ When making regular updates to monthly data sets, use the Github issue label "Ma
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
    * Remember your Branch Name - you will need it to fill out the Pull Request.
    * Include the appropriate checklist (those listed below on this page in the appendix) in the Pull Request description, or as a comment.
+## How to upload annual Federal Sales data
+1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC with the new annual data attached as an Excel document.
+2. Save this original excel file from the email in Teams folder (General > NRRD > Data)
+3. Save the file as .CSV onto your computer as federal-sales.csv
+   * Rename this file to match the monthly .CSV files located at GitHub\nrrd\database\static\csv.
+   * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
+4. Open up GitHub desktop:
+   * navigate to the NRRD Repository, 
+   * make sure your current branch is "Dev", and 
+   * refresh the repository by clicking "Fetch origin" to make sure it is updated before adding new information.
+Optional: If this is the first new data set in this release, create a new branch in Github desktop. If there is already an existing pull request, then open that pull request and make your changes directly within that pull request. We want all our data changes for each release to be within one branch and pull request. By working from the existing pull request, you are also working within the branch that was created for that pull request. 
+   * Give the branch a simple but descriptive name like "federal sales"
+5. Within GitHub desktop, click:
+   * Repository > Show in explorer > database > Static > csv > choose correct folder (revenue, production, or disbursements)
+6. Overwrite the existing .CSV file located at GitHub\nrrd\database\static\csv with your new file.
+   * Make sure your new file name matches the monthly .CSV files located at GitHub\nrrd\database\static\csv.
+7. Open the federal_sales_notes csv file in the GitHub\nrrd\database\static\csv\data_dictionary folder and update the date the data was pulled. DORC will provide this information.
+8. Manually update the date on the GitHub\nrrd\src\pages\downloads\federal-sales.mdx and GitHub\nrrd\src\pages\downloads\index.mdx files
+9. Open up the yaml file in GitHub\nrrd\database\changelog\changelog-data\sales.yaml
+   * Update the ID. “sales-MON-YYYY”
+   * Update the author to your name.
+   * Remember to save your work!
+10. Then, you need to commit. 
+   * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded federal sales."
+11. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
+12. For Pull Requests:
+   * For data uploads, we usually do one monthly Pull Request for all the uploads.
+   * Remember your Branch Name - you will need it to fill out the Pull Request.
+   * Include the federal sales checklist in the Pull Request description, or as a comment.
+
+
+
+
+
+
+
 
 ## How to upload OGOR-B data
 
