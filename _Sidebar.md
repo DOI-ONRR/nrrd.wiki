@@ -18,9 +18,9 @@
 
 #### Data overview and uploads
 * [Data overview](Data-Overview)
-* [How to upload monthly data](Data-and-content-updates)
-* [How to upload OGOR-B Data](Data-and-content-updates)
-* [Troubleshooting for specific datasets](Data-and-content-updates)
+* [How to upload monthly data](Data-and-content-updates#how-to-upload-monthly-data)
+* [How to upload OGOR-B Data](Data-and-content-updates#how-to-upload-ogor-b-data)
+* [Troubleshooting for specific datasets](Data-and-content-updates#troubleshooting-for-specific-datasets)
 
 #### Data checklists and templates
 * [Checklists for reviewing data](Checklists-for-Reviewing-Data)
