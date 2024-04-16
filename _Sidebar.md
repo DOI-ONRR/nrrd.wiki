@@ -18,8 +18,8 @@
 
 #### Data overview and uploads
 * [Data overview](Data-Overview)
-* [How to upload monthly data](Data-and content-updates)
-* [How to upload OGOR-B Data](Data-and-content updates)
+* [How to upload monthly data](Data-and-content-updates)
+* [How to upload OGOR-B Data](Data-and-content-updates)
 * [Troubleshooting for specific datasets](Data-and-content-updates)
 
 #### Data checklists and templates
