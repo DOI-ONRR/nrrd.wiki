@@ -46,21 +46,21 @@ Explore Data - Map and Detail Card
 - Select a year and select a state with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
-    - [ ] With only 2-3 commodities selected
+    - [ ] With 2-3 additional commodities
  
 - Select a year and select a county with data, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
-    - [ ] With only 2-3 commodities selected.
+    - [ ] With 2-3 additional commodities
  
 - Select a year and select an offshore area, verify information on the detail cards are correct as well as the Production Over Time line graph. Repeat with the latest available year.
     - [ ] Period - Calendar Year
     - [ ] Period - Fiscal Year
-    - [ ] With only 2-3 commodities selected.
+    - [ ] With 2-3 additional commodities
  
 - [ ] Select a state and county without data and verify the expected information is displayed.
-- [ ] Add Nationwide Federal Card and verify the expected information is displayed.
-- [ ] Add Native American Card and verify the expected information is displayed.
+- [ ] Add Nationwide Federal Card and verify the expected information is displayed
+- [ ] Add Native American Card and verify the expected information is displayed
 
 Explore Data - Nationwide Production Summary and Top Nationwide Locations
 - Verify breakdowns by production type and source are correct as well nationwide locations for the conditions below.
