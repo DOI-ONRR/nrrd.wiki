@@ -38,7 +38,7 @@ Monthly Snap Shot
 - [ ] Check graphs match homepage
 
 **Production Calendar Year or Fiscal Year**
-NOTE: "Mixed Exploratory" land category is removed from the product totals seen in Query and Explore.
+<br> NOTE: "Mixed Exploratory" land category is removed from the product totals seen in Query and Explore.
 	
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
 
