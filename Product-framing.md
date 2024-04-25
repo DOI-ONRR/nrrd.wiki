@@ -105,12 +105,12 @@ _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 <td>It’s our job to present the data in such a way as to inform public debate and policy decisions, not to define them. The data and context should be an accurate accounting of activities, not priorities.</td>
 </tr>
 <tr>
-<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: <ul><li>Granular price data</li><li>Revenue data for individual leases</li> <li>Payment details</li><li>Detailed tribal disbursements</li></ul></td>
+<td>We won’t provide data that could expose PII (Personally Identifiable Information) or violate trade secrets or trust responsibilities, e.g.: <ul><li>Granular price data</li><li>Revenue data for individual leases</li> <li>Payment details</li><li>Detailed tribal disbursements</li><li>Tribal sales data</li></ul></td>
 <td>Our work needs to comply with federal law in every way. Exposing data that could be used to personally identify individuals, expose trade secrets, or undermine trust responsibility may violate federal law and risks the integrity of the product and the DOI as a whole.</td>
 </tr>
 <tr>
 <td>Explain how to go through the leasing and reporting process to companies.</td>
-<td>Our product reports production and revenue data for extractive activity on federal land, but it is not meant to be a guidebook for navigating the process of bidding and leasing federal land for the purpose of production. Other agencies (viz. BLM and BOEM) manage the bidding and leasing process for extractive activity on federal lands and waters and are in a better position to describe and support that process for interested parties.</td>
+<td>Our product reports production and revenue data for extractive activity on federal land, but it is not meant to be a guidebook for navigating the process of bidding and leasing federal land for the purpose of production. Other agencies (ie. BLM and BOEM) manage the bidding and leasing process for extractive activity on federal lands and waters and are in a better position to describe and support that process for interested parties.</td>
 </tr>
 <tr>
 <td>Go beyond energy and minerals revenue (e.g. grazing revenue; Forest Service revenue)
@@ -124,7 +124,7 @@ _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 <table>
 <tbody><tr>
 <th>Description</td>
-<th>How we might mitigate</td>
+<th>How we can mitigate</td>
 <th>Criticality</td>
 </tr>
 <tr>
@@ -133,33 +133,18 @@ _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 <td>High</td>
 </tr>
 <tr>
-<td>Our work on NRRD relies heavily on fundamental support from the specific individuals currently in leadership positions at DOI. If that leadership were to change, it’s unclear if that support will remain.</td>
-<td><ul><li>Continue evangelizing the value of what we’re doing to DOI leadership</li> <li>Identify new opportunities to share successes within the org</li><li>Show DOI leaders how this work is part of ONRR’s core mission</li></ul></td>
+<td>We’re a small team with four products to manage.</td>
+<td><ul><li>Keep the scope of the site small but high-value, to minimize maintenance.</li> <li>Continue to drive home the value of NRRD to help build support for funding and staff.</li><li>Use laws, policies, and EOs to prioritize enhancements (Section 508, M-23-22, etc.) </li></ul></td>
 <td>High</td>
 </tr>
 <tr>
-<td>A significant portion of the technical team members are term-limited, and the prospect of hiring new permanent, remote team members is unlikely.</td>
-<td><ul><li>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence</li> <li>Devise a long-term plan for ad-hoc technical support (contractors, etc)</li> <li>Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org.</li> <li>Continue to drive home the value of NRRD to help build support for funding and staff.</li> <li>Build the site to be sustainable and maintainable with minimal technical resources.</li></ul></td>
-<td>High</td>
-</tr>
-<tr>
-<td>Lack of IT support for in-house technology expertise, open source development, and agile/iterative processes.</td>
+<td>There is minimal IT support at ONRR for in-house technology expertise, open source development, and agile/iterative processes.</td>
 <td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos</li><li> Continue to seek creative compromises with IT</li></ul></td>
 <td>Medium</td>
 </tr>
 <tr>
-<td>ONRR team being pulled in several directions/having a lot of other responsibilities beyond NRRD.</td>
-<td><ul><li>Taking on onrr.gov will take a lot of our resources.</li> <li>Team could also be pulled away to support FACA committees and other special projects.</li></ul></td>
-<td>Medium</td>
-</tr>
-<tr>
 <td>Silos at ONRR make collaboration challenging, and could reduce support for the project.</td>
-<td><ul><li>Find small, low-risk opportunities to collaborate and build trust, and build upon those (e.g. trainings/brown bags, joint user research, etc)</li> <li>Advocate to leadership for more collaboration opportunities across parts of the org</li><li>We get our data from multiple groups and have to duplicate efforts to work with separate groups.</li></ul></td>
-<td>Medium</td>
-</tr>
-<tr>
-<td>Difficulties obtaining data from other parts of DOI or outside DOI.</td>
-<td><ul><li>Identify what outside data we rely on now, and are likely to in the future, and where we get that data, to assess risk and decide how we strengthen those sources</li> <li>Prioritize what external data we need to achieve our vision in the first place</li> <li>If the DOI data integration effort comes to fruition, that may help</li> <li>Build alliances with other Bureaus</li></ul></td>
+<td><ul><li>Find small, low-risk opportunities to collaborate and initiate trust, and build upon those (e.g. trainings/brown bags, joint user research, etc.)</li> <li>Advocate to leadership for more collaboration opportunities across parts of the org</li></ul></td>
 <td>Medium</td>
 </tr>
 <tr>
@@ -168,12 +153,7 @@ _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 <td>Medium</td>
 </tr>
 <tr>
-<td>User-centered design is challenging when it’s difficult to find users to participate in research when government legal requirements create barriers.</td>
-<td><ul><li>Constant cold emailing potential participants.</li> <li>Finding groups where our potential users congregate to partner with.</li></ul></td>
-<td>Medium</td>
-</tr>
-<tr>
-<td>Department priorities sometimes conflict with researched user needs, which affect design decisions.</td> <td><ul></li> <li>Outreach and education about user-centered design.</li> <li>Outreach and education about user-centered design.</li><li>Find creative ways to design for both.</li></ul></td>
+<td>Department priorities sometimes conflict with researched user needs, which affect design decisions.</td> <td><ul></li> <li>Outreach and education about user-centered design.</li><li>Make time and space for finding creative solutions.</li></ul></td>
 <td>Medium</td>
 </tr>
 </tbody></table>
