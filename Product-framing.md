@@ -1,4 +1,4 @@
-_Teams from 18F and the Office of Natural Resources Revenue drafted this new product framing document during January and February, 2018. This has been further revised by ONRR in September 2019 to reflect user research findings._
+_Teams from 18F and the Office of Natural Resources Revenue drafted the original product framing document during January and February, 2018. ODDD most recently revised in 2024 to reflect changing user needs, team structure, site management, and ONRR priorities._
 
 ## Problem statement
 
