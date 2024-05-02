@@ -19,7 +19,7 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 **`NewPerson`:** Take judicious notes on what about this onboarding process or the websites are confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
 
 ## Get access to GitHub so that you can complete this checklist
-- [ ] **Follow [our instructions](https://github.com/DOI-ONRR/nrrd/wiki/How-to-join-DOI-ONRR-GitHub) to get a license so you can access our GitHub. 
+  - [ ] Follow [our instructions](https://github.com/DOI-ONRR/nrrd/wiki/How-to-join-DOI-ONRR-GitHub) to get a license so you can access our GitHub. 
 
   - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. (Skip steps #4 and #5)
 
