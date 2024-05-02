@@ -19,8 +19,7 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 **`NewPerson`:** Take judicious notes on what about this onboarding process or the websites are confusing or frustrating. If you notice a problem (especially with things like documentation), you are more than welcome to fix it! At the very least, please share this information with your buddy so we can make the team/platform better. You can also file issues and pull requests as soon as you feel comfortable doing so.
 
 ## Get access to GitHub so that you can complete this checklist
-- [ ] **Create a GitHub account that you can use for government work**  
-GitHub is a platform for collaborative web development. 
+- [ ] **Follow [our instructions](https://github.com/DOI-ONRR/nrrd/wiki/How-to-join-DOI-ONRR-GitHub) to get a license so you can access our GitHub. 
 
   - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. (Skip steps #4 and #5)
 
@@ -133,8 +132,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 - [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
     Check that the IT Non-Core Software request form lists the most recent version of a software. If it does not, double check with an ODDD team member which software version we use before placing the request.  
 
-- [ ] Get access to the NRRD Teams Group and Data Display Outlook team calendar. @Maroyafaied is the owner of these.
-
+- [ ] Get access to the NRRD Teams Group and Data Display Outlook team calendar.
 - [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
 
