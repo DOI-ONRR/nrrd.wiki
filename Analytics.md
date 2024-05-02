@@ -225,6 +225,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
+|Apr 2024|30|696|
 |Mar 2024|11|578|
 |Feb 2024|15|634|
 |Jan 2024|118|882|
