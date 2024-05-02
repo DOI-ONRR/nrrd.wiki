@@ -25,7 +25,7 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 
   - [ ] Let the Product Manager (or anyone who is an admin) know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
-  - [ ] Subscribe to the [NRRD repository](https://github.com/ONRR/nrrd) and [ONRR.gov repository](https://github.com/ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/ONRR/research) and the [blog](https://github.com/ONRR/blog-nrrd), that you should subscribe to.
+  - [ ] Subscribe to the [NRRD repository](https://github.com/DOI-ONRR/nrrd) and [ONRR.gov repository](https://github.com/DOI-ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/DOI-ONRR/research) and the [blog](https://github.com/DOI-ONRR/blog-nrrd), that you should subscribe to.
 
 ## Get access to other project tools and services that the team uses to communicate
 
@@ -37,63 +37,63 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 
 ## Learn about the project background and how the team works
 
-- [ ] Read the [NRRD Product Framing](https://github.com/onrr/nrrd/wiki/product-framing) document
+- [ ] Read the [NRRD Product Framing](https://github.com/DOI-onrr/nrrd/wiki/product-framing) document
 
-- [ ] Read the [ONRR.gov Product Framing](https://github.com/ONRR/onrr.gov-site/wiki/Product-framing) document
+- [ ] Read the [ONRR.gov Product Framing](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Product-framing) document
 
-- [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/ONRR/nrrd/wiki/home)
+- [ ] Read about the current status of the project on the [homepage of the wiki](https://github.com/DOI-ONRR/nrrd/wiki/home)
 
-- [ ] `Buddy`: Add `NewPerson` to the  [humans.txt](https://github.com/ONRR/nrrd/blob/dev/humans.txt) project team list.
+- [ ] `Buddy`: Add `NewPerson` to the  [humans.txt](https://github.com/DOI-ONRR/nrrd/blob/dev/humans.txt) project team list.
 
-- [ ] Read the [Basics for making distributed work work](https://github.com/ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
+- [ ] Read the [Basics for making distributed work work](https://github.com/DOI-ONRR/nrrd/wiki/Basics-for-making-distributed-work-work)
 
 - [ ] Meet with the Product Manager for an introduction to project routines, expectations, and rituals
-  - [ ] Discuss [project meetings](https://github.com/ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
+  - [ ] Discuss [project meetings](https://github.com/DOI-ONRR/nrrd/wiki/Joining-the-Natural-Resources-Revenue-Data-project-team#meetings): what they are, how they are run, and how the new person is expected to participate at each
   - [ ] Review the most recent [ODDD team roadmap](https://app.zenhub.com/workspaces/data-display-5464fa79c3cc8d7f4c384eaf/roadmap)
 
 
 ## Familiarize yourself with the new onrr.gov CMS
-- [ ] Read through the [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide)
-- [ ] Read the new method for [releasing changes to production](https://github.com/ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
+- [ ] Read through the [CMS user guide](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-user-guide)
+- [ ] Read the new method for [releasing changes to production](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
 
 
 ## Data Checklist
 
 - [ ] Learn about the different data sets in our NRRD website by visiting the [download page](https://revenuedata.doi.gov/downloads/)
-- [ ] Learn about the [data types](https://github.com/ONRR/nrrd/wiki/Data-Overview) within NRRD as well as which data sets tie into which features
+- [ ] Learn about the [data types](https://github.com/DOI-ONRR/nrrd/wiki/Data-Overview) within NRRD as well as which data sets tie into which features
 - [ ] Learn about the different data visuals on our NRRD website by visiting the [Explore Data Page](https://revenuedata.doi.gov/explore)
 - [ ] Learn about the [Query data page](https://revenuedata.doi.gov/query-data)
-- [ ] Review the [how to upload data checklist](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
-- [ ] Review the [checklists for reviewing newly uploaded data](https://github.com/ONRR/nrrd/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes)
+- [ ] Review the [how to upload data checklist](https://github.com/DOI-ONRR/nrrd/wiki/Releasing-changes-to-production#how-to-upload-monthly-datasets)
+- [ ] Review the [checklists for reviewing newly uploaded data](https://github.com/DOI-ONRR/nrrd/wiki/Releasing-changes-to-production#appendix-things-to-check-while-reviewing-changes)
 
 
 ## Design checklist
 
-- [ ] **Learn about [what you need to know about doing design and research in the federal government](https://github.com/onrr/nrrd/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
+- [ ] **Learn about [what you need to know about doing design and research in the federal government](https://github.com/DOI-onrr/nrrd/wiki/What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)**  
 
 - [ ] **Learn about our user research practice**  
 Our research plans and findings are documented in the open as part of our GitHub repository. You can find the research at any time by changing the branch in the repo to the “research” branch.
-  - [ ] Read about NRRD's [Research norms and processes](https://github.com/ONRR/nrrd/wiki/Research-norms-and-processes)
-  - [ ] Learn about [NRRD's user types](https://github.com/ONRR/research/blob/main/nrrd-research/00_UserTypes/00_UserTypes.md)
-  - [ ] Learn about [onrr.gov's user types](https://github.com/ONRR/onrr.gov-site/wiki/Product-framing#key-scenarios)
+  - [ ] Read about NRRD's [Research norms and processes](https://github.com/DOI-ONRR/nrrd/wiki/Research-norms-and-processes)
+  - [ ] Learn about [NRRD's user types](https://github.com/DOI-ONRR/research/blob/main/nrrd-research/00_UserTypes/00_UserTypes.md)
+  - [ ] Learn about [onrr.gov's user types](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Product-framing#key-scenarios)
 
 - [ ] **Read through the research work:**
-  - [ ] [NRRD research and findings](https://github.com/ONRR/research/tree/main/nrrd-research)
-  - [ ] [onrr.gov research and findings](https://github.com/ONRR/research/tree/main/onnr-dot-gov-research)
+  - [ ] [NRRD research and findings](https://github.com/DOI-ONRR/research/tree/main/nrrd-research)
+  - [ ] [onrr.gov research and findings](https://github.com/DOI-ONRR/research/tree/main/onnr-dot-gov-research)
 
 - [ ] **Review the style guides to get a sense of how to write and talk about content**
-  - [ ] [NRRD content guide](https://github.com/ONRR/nrrd/wiki/Content-style-guide) 
-  - [ ] [onrr.gov content guide](https://github.com/ONRR/onrr.gov-site/wiki/Content-guide) 
+  - [ ] [NRRD content guide](https://github.com/DOI-ONRR/nrrd/wiki/Content-style-guide) 
+  - [ ] [onrr.gov content guide](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Content-guide) 
 
-- [ ] **Read the [design principles for the NRRD site](https://github.com/ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**  
+- [ ] **Read the [design principles for the NRRD site](https://github.com/DOI-ONRR/nrrd/wiki/Design-Standards#design-principles-for-the-nrrd-site)**  
 
 - [ ] **Browse the [onrr.gov design folder](https://doimspp.sharepoint.com/sites/NRRD/Shared%20Documents/Forms/AllItems.aspx?csf=1&web=1&e=KVSp1z&cid=4eb1a5b0%2Dcb90%2D487d%2Da5ff%2D485bb99cbeb2&FolderCTID=0x01200044BDC74607AB0342BAC14F3B92EB1E28&id=%2Fsites%2FNRRD%2FShared%20Documents%2FGeneral%2FONRR%2Egov%2FDesign&viewid=144f35a1%2D90d4%2D4ed2%2D9f31%2D521ec6887304) to get a feel for the work involved in the website redesign**  
 
 - [ ] **Link to the [Axure cloud folder](https://app.axure.cloud/app/fs/manage/60e31095-504c-4ed4-9cf8-d4613c9075d7/5d339fef-2e4b-4d7e-a470-25041f66cadd) where redesign prototypes and widget libraries are stored**
 
-- [ ] **Read about [how to design with NRRD data](https://github.com/ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
+- [ ] **Read about [how to design with NRRD data](https://github.com/DOI-ONRR/nrrd/wiki/Little-rules-for-designing-with-data)**  
 
-- [ ] **Read about [onrr.gov's accessibility policy](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility-Policy) and [accessibility resources](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility)**  
+- [ ] **Read about [onrr.gov's accessibility policy](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-Policy) and [accessibility resources](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility)**  
 
 
 ## Development checklist
@@ -106,8 +106,8 @@ Our research plans and findings are documented in the open as part of our GitHub
 - [ ] Review OPW contingency plan ( this will need to reviewed on annual basis)
 - [ ] Install docker and preferred IDE (for example Visual Studio Code)
 - [ ] Complete the Gatsby Fundamentals Tutorial [https://www.gatsbyjs.org/tutorial/](url)
-- [ ] Review [Technical Overview](https://github.com/ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
-- [ ] Clone repository locally git clone https://github.com/ONRR/nrrd
+- [ ] Review [Technical Overview](https://github.com/DOI-ONRR/nrrd/wiki/Technical-Overview) to become familiar with our tech stack and tools
+- [ ] Clone repository locally git clone https://github.com/DOI-ONRR/nrrd
 - [ ] Run docker-compose up
   * You should have localhost running on port 8000
 
@@ -121,6 +121,7 @@ Our research plans and findings are documented in the open as part of our GitHub
 ## General
 - [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
 GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
+  * **Download GitHub desktop and [add our repositories](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
   * **Understand the [GitHub workflow](https://guides.github.com/introduction/flow/) that code-based changes to the website go through.**  
     Even if you won’t be contributing code changes, it helps to share the same vocabulary as your team.  
   * **Learn about [GitHub issues](https://guides.github.com/features/issues/)**  
@@ -132,7 +133,7 @@ GitHub is traditionally a development tool, not a design tool. It may take some 
 - [ ] **Get access to any software needed (Axure, Adobe Pro, GitHub Desktop, Atom, Visio, etc.)**  
     Check that the IT Non-Core Software request form lists the most recent version of a software. If it does not, double check with an ODDD team member which software version we use before placing the request.  
 
-- [ ] Get access to the NRRD Teams Group and Data Display Outlook team calendar.
+- [ ] Get access to the ODDD Teams Group and ODDD Outlook team calendar.
 - [ ] **Join the [UX Community of Practice](https://digital.gov/communities/user-experience/#) email listserv and any other [digital.gov communities](https://digital.gov/communities/) you are interested in joining** (optional)  
 A mailing list of fellow UX designers across government. Useful for sharing resources and learning about challenges shared by other practitioners.
 
