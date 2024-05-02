@@ -221,7 +221,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 |Apr 2024|448|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [Felix S. Cohen's Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1/mode/2up) <br>  [25 U.S. Code § 396](https://www.law.cornell.edu/uscode/text/25/396) <br>  [BOEM GOMESA](https://www.boem.gov/GOMESA)|85<br>33<br>25<br>25|
 |Mar 2024|447|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [Felix S. Cohen's Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1/mode/2up) <br>  [25 U.S. Code § 396](https://www.law.cornell.edu/uscode/text/25/396)|79<br>26<br>22|
 
-## Downloads (GA360)
+## Downloads (Universal Analytics)
 
 **Month**|**Query Downloads**|**Downloads from Downloads Page**|
 :-----:|:-----:|:-----:|
