@@ -12,7 +12,7 @@ I tried to warn you! We aren’t called NRRD for nuthin’. But don’t worry; i
 
 ## When to add or change content
 
-I feel for you. You just completed a [content audit](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide), and now you have a bunch of stuff to update, augment, or otherwise edit. 
+I feel for you. You just completed a content audit, and now you have a bunch of stuff to update, augment, or otherwise edit. (Content audit resources: [ONRR blog post](https://blog-nrrd.doi.gov/onrr-content-audit/), [NRRD blog post](https://blog-nrrd.doi.gov/content-audit/), [archived wiki page](https://github.com/ONRR/doi-extractives-data/wiki/Content-audits%3A-a-%28sort-of%29-guide).)
 
 Or perhaps someone in leadership called and told you to add a photo of their cat to their bio.
 
