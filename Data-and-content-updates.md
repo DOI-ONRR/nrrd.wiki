@@ -1,6 +1,6 @@
 ## How to upload monthly datasets
 
-The Revenue, Disbursement, and Production data are updated on a monthly basis. This section provides directions for properly uploading the data.
+The Revenue, Disbursement, and Production data are updated on a monthly basis. This section provides directions for properly uploading the data. We track our[monthly date release schedule](https://doimspp.sharepoint.com/:x:/s/NRRD/EbG19NZ56CxKmVTwlui8BRQBVoKUdPXYGI8ZM8XpvVM-vg?email=Lindsay.Goldstein%40onrr.gov&e=YAXOxh) in an excel sheet as well.
 
 When making regular updates to monthly data sets, use the Github issue label "Maintenance".
 
