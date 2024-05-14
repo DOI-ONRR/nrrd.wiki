@@ -12,7 +12,7 @@ Type | Source | Commodities | Geography | Years
 [Federal Revenue by Company](https://revenuedata.doi.gov/downloads/federal-revenue-by-company/) | ONRR | _all_ | _N/A_ | 2013-2023
 [Federal Sales by Calendar Year](https://revenuedata.doi.gov/downloads/federal-sales/) | ONRR | oil, gas, NGLs | Federal (states) | 2013-2023
 [Disbursements by Month](https://revenuedata.doi.gov/downloads/disbursements-by-month/) | ONRR | _all_ | Federal (states, counties (for geothermal)), Native American (without geography)| October 2018-Most recent month
-[Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | Federal (states), Native American (without geography) | 2003-2022
+[Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | Federal (states), Native American (without geography) | 2003-2023
 [Historical Disbursements by Fiscal Year](https://revenuedata.doi.gov/downloads/disbursements/) |ONRR |_N/A_ | Federal (states), Native American (without geography) | 1982-2002
 ## Features List
 ### Homepage - Revenue
