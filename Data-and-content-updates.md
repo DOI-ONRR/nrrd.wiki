@@ -38,7 +38,10 @@ When making regular updates to monthly data sets, use the Github issue label "Ma
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
    * Remember your Branch Name - you will need it to fill out the Pull Request.
    * Include the appropriate checklist (those listed below on this page in the appendix) in the Pull Request description, or as a comment.
+
+
 ## How to upload annual Federal Sales data
+
 1. The Open Data, Design and Development (ODDD) Team will receive an email from DORC with the new annual data attached as an Excel document.
 2. Save this original excel file from the email in Teams folder (General > NRRD > Data)
 3. Save the file as .CSV onto your computer as federal-sales.csv
@@ -105,6 +108,7 @@ Some datasets, especially ones that we only get yearly, will have unique issues 
 For data issues that are beyond the scope of regular data updates, including troubleshooting, add the label "Data Management" to your Github issue.
 
 ### Production - Fiscal Year
+
 Here are issues found in previous FY Production datasets:
 * As of FY21, this datasets now includes all of OGOR-B. This means that DORC converted their old data system to OGOR-B data and had to create a new pull utilizing SAS. They are working out the bugs of this new pull.
 * When we get the new dataset, we need to make sure that the data is properly 'rolled up'. Meaning, there should only be one line item per commodity per location per year. If for example, you see multiple line items for oil in the Gulf of Mexico in a given year, the data is not properly rolled up. If the data is not rolled up, we need to go back to DORC and request a new dataset.
@@ -114,6 +118,7 @@ Here are issues found in previous FY Production datasets:
 * Make sure that the 'land class' and 'land category' columns are in the correct location in the dataset given to us by DORC. It should match the order within the CSV file the following location "Repository > Show in explorer > database > Static > csv > production > fiscal_year_production.csv". When you copy+paste the new data to this CSV file, make sure you keep the column order present.
 
 ### Revenue - Federal Revenue by Company
+
 Here are issues found in previous CY Federal Revenue by Company datasets:
 * All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY2013-CY2019.CSV"
 * Before adding in the new data, make sure the dataset DORC sent does not have any $0.00 or blank cells in the revenue column. If it does, confirm with DORC that it is ok to delete these line items.
