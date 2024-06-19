@@ -7,4 +7,8 @@ As an intern, we have professional expectations that your intern mentor on ODDD 
 Each of the following sections includes a scavenger hunt type of self-check – these are questions to help guide you as you explore our content. Don’t worry - we won’t test you on these! And keep in mind the wikis and websites are always available, so there’s no need to memorize their content. In fact, many ODDD team members references the wikis and websites on daily basis! 
 
 ## Read the wikis
-The ODDD teams wikis are full of information on how to use the CMS, our user research process, pulling analytics, and so much more! There are 3 wikis:
+The ODDD teams wikis are full of information on how to use the CMS, our user research process, pulling analytics, and so much more! 
+There are 3 wikis:
+* [NRRD wiki](https://github.com/DOI-ONRR/nrrd/wiki/)
+•	ONRR wiki ( HYPERLINK "https://github.com/DOI-ONRR/onrr.gov-site/wiki"https://github.com/DOI-ONRR/onrr.gov-site/wiki)
+•	Blog wiki (https://github.com/DOI-ONRR/blog-nrrd/wiki) ￼
