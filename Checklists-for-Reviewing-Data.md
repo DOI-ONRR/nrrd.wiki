@@ -209,9 +209,6 @@ Download Page
 
 - [ ] Make sure the downloaded data matches the raw data. Raw data saved here (Insert Teams link to raw file)
      * Note: Make sure both datasets have the same sum. If there are line items that have the same fund type, revenue type, and location, they will be 'rolled up' together so the line item count may differ between the raw data and downloaded data.
-- [ ] Check Treasury Fund column is deleted
-- [ ] Check Hidalgo Caounty is changed to Hidalgo County under county column
-- [ ] Check "BLM - Permit Processing and Improvement" is changed to to "Lease Processing and Improvement" (BLM) under fund type column
 
 Homepage - Yearly Breakdown
 - Select a year and verify the amounts and comparisons are correct for the conditions below. Repeat with the most recent year.
