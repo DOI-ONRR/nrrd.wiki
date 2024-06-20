@@ -10,5 +10,66 @@ Each of the following sections includes a scavenger hunt type of self-check – 
 The ODDD teams wikis are full of information on how to use the CMS, our user research process, pulling analytics, and so much more! 
 There are 3 wikis:
 * [NRRD wiki](https://github.com/DOI-ONRR/nrrd/wiki/)
-•	ONRR wiki ( HYPERLINK "https://github.com/DOI-ONRR/onrr.gov-site/wiki"https://github.com/DOI-ONRR/onrr.gov-site/wiki)
-•	Blog wiki (https://github.com/DOI-ONRR/blog-nrrd/wiki) ￼
+* [ONRR wiki](https://github.com/DOI-ONRR/onrr.gov-site/wiki)
+* [Blog wiki](https://github.com/DOI-ONRR/blog-nrrd/wiki)
+
+It’s ok and encouraged to take your time reading through the wikis. There is a TON of information on there and there is no expectation that you will be an expert in navigating the wikis as well as an expert on the content within them.
+
+* Use the right-side navigation pane to browse topics. 
+  * At the top of the right-side navigation, you can click the grey “Pages” drop-down to view all subsections for each topic in the navigation.
+  * You can also use the search option with “Pages” to look for specific key words. To find this, toggle the “Pages” carrot.
+* If you find something in the wiki that needs updating and/or confusing, please let us know! The wiki is very easy to update, and we will include you in the process.
+
+### Wiki Scavenger Hunt
+1. What pages would you find more information about ONRR.gov and NRRD user types?
+2. Can you list the different user types?
+3. What are two metrics that we are tracking?
+4. Where would you go to find information about checking data on NRRD?
+   * (hint: if you're having trouble, try different search words related to data review).
+5. How would you find information about past user research studies?
+6. You’ve been asked to write a blog. Where would you find blog writing guidance?
+7. Where would you go to learn how to check the accessibility of a PDF?
+8. What page(s) provide information about design for our sites?
+
+## Familiarize yourself with revenuedata.doi.gov (we call it "the NRRD or NRRD")
+This is our data website. It also has a significant amount of information about how ONRR and revenue works.
+While you are reviewing, look for anything that is confusing and note to ask us about. We want our information to be in plain language and written to a mid-high school reading level, so your feedback is important.
+
+* Checklist:
+  * Use the search feature. Test by using search terms: revenue, reclamation fund, wind.
+  * Review the Homepage
+    * Click through the summary charts for charts for the 3 major datasets (revenue, production, disbursements) .
+    * Review the renewables and monthly factsheets.
+* Explore data - Map-based tool to visualize 3 major datasets.
+  * Choose a state, county and offshore area and review for each data type – revenue, production, disbursements. Make sure to scroll through the entire page to see the different visualizations.
+* Query data - online pivot tables to drill down into the data without having to download whole files. Can download filtered views.
+  * Explore each different data type – revenue, production, federal revenue by company, disbursements and federal sales data.
+  * Explore the different filter functions for each datatype.
+  * Download a filtered data selection.
+* Download data - The download data pages contain the raw datasets, scope, FAQs and data dictionaries. Helpful for detailed questions.
+  * Review each data download page
+* How revenue works - narratives that explain how the federal government receives revenue from natural resources and where that revenue goes.
+  * Read through our data, land ownership, laws and regulations, natural resources on Native American lands, resources to revenue and accountability.
+* Glossary - key terms to understanding the natural resource revenue process.
+  * Review the terms
+  * Filter (top right) to the different glossary categories and review different categories.
+
+### NRRD Scavenger Hunt
+1. Search for disbursements in the search box. What did you find? Can you find the data download page from the search results? What is 1 fund that receives disbursements from natural resource revenue?
+2. On the homepage, find how much revenue ONRR collected from coal in April 2024. Is there anyway else you could find this information?
+3. Where would you go to learn more about the offshore leasing process? What agencies are involved?
+4. How could you find out more about renewable energy?
+5. What is one of the newest datasets available on the NRRD? Where could you find that?
+6. Where would you go to find information about your state? Are there any commodities produced on federal lands or waters for your state?
+7. What data is available for Native American lands?
+8. What webpage would you go to learn more about the General Allotment Act of 1887 (Dawes Act)? 
+   * (hint: check in How Revenue Works).
+9. What is the difference between sales year and accounting year? Which is used in the federal sales dataset?
+
+
+
+
+
+
+
+
