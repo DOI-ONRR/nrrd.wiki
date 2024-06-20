@@ -21,12 +21,13 @@ It’s ok and encouraged to take your time reading through the wikis. There is a
 * If you find something in the wiki that needs updating and/or confusing, please let us know! The wiki is very easy to update, and we will include you in the process.
 
 ### Wiki scavenger hunt
-1. What pages would you find more information about ONRR.gov and NRRD user types?
-2. Can you list the different user types?
+1. What pages would you find more information about ONRR.gov and NRRD user types, user scenarios or people that use our sites?
+2. Can you list some the types of users or user scenarios?
 3. What are two metrics that we are tracking?
 4. Where would you go to find information about checking data on NRRD?
    * (hint: if you're having trouble, try different search words related to data review).
-5. How would you find information about past user research studies?
+5. How would you find information about past user research studies? 
+   *  (hint: check the [research repo](https://github.com/DOI-ONRR/research))
 6. You’ve been asked to write a blog. Where would you find blog writing guidance?
 7. Where would you go to learn how to check the accessibility of a PDF?
 8. What page(s) provide information about design for our sites?
