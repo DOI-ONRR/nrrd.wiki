@@ -13,7 +13,7 @@ There are 3 wikis:
 * [ONRR.gov wiki](https://github.com/DOI-ONRR/onrr.gov-site/wiki)
 * [Blog wiki](https://github.com/DOI-ONRR/blog-nrrd/wiki)
 
-It’s ok and encouraged to take your time reading through the wikis. There is a TON of information on there and there is no expectation that you will be an expert in navigating the wikis as well as an expert on the content within them.
+It’s ok and encouraged to take your time reading through the wikis. There is a TON of information on there and there is no expectation that you will be an expert in navigating the wikis nor an expert on the content within them.
 
 * Use the right-side navigation pane to browse topics. 
   * At the top of the right-side navigation, you can click the grey “Pages” drop-down to view all subsections for each topic in the navigation.
