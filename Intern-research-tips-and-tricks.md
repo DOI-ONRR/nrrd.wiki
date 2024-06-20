@@ -20,7 +20,7 @@ It’s ok and encouraged to take your time reading through the wikis. There is a
   * You can also use the search option with “Pages” to look for specific key words. To find this, toggle the “Pages” carrot.
 * If you find something in the wiki that needs updating and/or confusing, please let us know! The wiki is very easy to update, and we will include you in the process.
 
-### Wiki Scavenger Hunt
+### Wiki scavenger hunt
 1. What pages would you find more information about ONRR.gov and NRRD user types?
 2. Can you list the different user types?
 3. What are two metrics that we are tracking?
@@ -35,7 +35,7 @@ It’s ok and encouraged to take your time reading through the wikis. There is a
 This is our data website. It also has a significant amount of information about how ONRR and revenue works.
 While you are reviewing, look for anything that is confusing and note to ask us about. We want our information to be in plain language and written to a mid-high school reading level, so your feedback is important.
 
-* Checklist:
+### NRRD checklist:
   * Use the search feature. Test by using search terms: revenue, reclamation fund, wind.
   * Review the Homepage
     * Click through the summary charts for charts for the 3 major datasets (revenue, production, disbursements) .
@@ -54,7 +54,7 @@ While you are reviewing, look for anything that is confusing and note to ask us 
   * Review the terms
   * Filter (top right) to the different glossary categories and review different categories.
 
-### NRRD Scavenger Hunt
+### NRRD scavenger hunt
 1. Search for disbursements in the search box. What did you find? Can you find the data download page from the search results? What is 1 fund that receives disbursements from natural resource revenue?
 2. On the homepage, find how much revenue ONRR collected from coal in April 2024. Is there anyway else you could find this information?
 3. Where would you go to learn more about the offshore leasing process? What agencies are involved?
@@ -65,6 +65,40 @@ While you are reviewing, look for anything that is confusing and note to ask us 
 8. What webpage would you go to learn more about the General Allotment Act of 1887 (Dawes Act)? 
    * (hint: check in How Revenue Works).
 9. What is the difference between sales year and accounting year? Which is used in the federal sales dataset?
+
+## Familiarize yourself with onrr.gov
+This website contains all the resources and information industry needs to report and pay royalties. This site is the primary public facing website for ONRR.
+
+### onrr.gov checklist:
+* Use the search feature
+  * Test the search for key terms like: 2014, OGOR, reporting
+* Homepage
+  * Review the cards, which contained our most viewed pages and also summaries of the top navigation options.
+* Getting started
+  * Read through: How Leasing Works, New Reporter Checklists, System Access, and New Reporter Training
+* Reporting
+  * Read through all tabs within: O&G Production, O&G Revenue, Solid Minerals, and Geothermal.
+* References
+  * Includes many pages of guidance to help reporter and payors follow our regulations and governing statutes.
+  * Review all subpages and focus on Handbooks and Valuation & Pricing pages. Be sure to review the Valuation Examples.
+* Paying
+  * Read through: Payment Options, Late Payment Interest, Unpaid Debt.
+* Compliance and Enforcement
+  * Read through: Compliance, Enforcement & Litigation Support, Appeal, and STRAC
+* Indian Resources
+  * ONRR has an important trust responsibility to American Indians. Take time to understand ONRR’s role.
+  * Read through: Assistance, Tribal Consultation, Indian Pricing, Indian References, Tribal Lockbox Payments.
+* About ONRR
+  * Make sure to know ONRR’s mission, vision, and organizational values.
+  * Read through: Public Affairs, Organization & Leadership, Office Locations, Employment, Engagement, Interagency Coordination, FOIA, and Anti-Harassment Program.
+* Contacts
+  * Test out the contacts search, using search terms: Shell, Chevron, BLM. Read the search tips. 
+  * Explore the contacts pages.
+* Events
+  * Review upcoming events.
+* Glossary
+  * Browse through key terms.
+
 
 
 
