@@ -99,9 +99,40 @@ This website contains all the resources and information industry needs to report
 * Glossary
   * Browse through key terms.
 
+### onrr.gov scavenger hunt
+1. Who would a new reporter contact to get their ONRR customer ID?
+2. Where would you go to find the royalty equation? What is the royalty equation?
+3. What were the IBMP prices for Navajo Nation in January 2024?
+4. What resource(s) would you use to learn how to properly report federal processed gas?
+5. What were the interest rates for Oil & Gas during 1/1/2024-3/31/2024?
+6. What is FOGRMA? Where would you find amendments to FOGRMA? 
+7. What is one upcoming event?
+8. Who is ONRR’s director?
+9. Who are the royalty contacts for Chevron?
+10. How much did ONRR disburse to GOMESA in FY24? What is GOMESA?
 
+## Researching outside of ODDD resources (the rest of the internet!)
+You might run into a general question that is not ODDD or ONRR specific. You probably have probably done plenty of research for your academic coursework, but government research can be a little different. Here are some tips on how to research online for topics that might come up while you’re working with ODDD.
+1. Define your research question
+   * Clearly define your research question or objective. Understand what information you need and why. This will help you stay focused and avoid irrelevant information.
+2. Identify reliable sources
+   * Use official federal websites and reputable sources. Look for websites ending in .gov or .edu, as these are generally more reliable.
+   * Verify the credibility of the source. Check the author's qualifications, the date of publication, and the website's reputation.
+3. Use effective search strategies
+   * Use specific keywords. Combine keywords to narrow down your search. For example, use "federal environmental policies 2023" instead of just "environmental policies."
+   * Use quotation marks for exact phrases. This will help you find information that includes the exact phrase you are looking for.
+   * Use advanced search operators. Operators like "site: .gov" restrict searches to government websites, which can be very useful.
+4. Evaluate information critically
+   * Check for accuracy and bias. Cross-check information with multiple sources. Be cautious of websites with strong biases or agendas.
+   * Consider the timeliness. Ensure the information is up-to-date, especially for rapidly changing topics.
+5. Organize your findings
+   * Take detailed notes. Include the source of each piece of information, so you can reference it later.
+6. Save your sources
+   * Keep track of your sources. Use citation tools, bookmarks, or keep a detailed list of references to ensure you properly attribute all information.
 
-
+### Research scavenger hunt
+1. Where would you go to find out more about digital innovation in the federal government?
+2. Where would you go to learn more about other agencies within the Department of the Interior? How many bureaus are within DOI?
 
 
 
