@@ -62,7 +62,7 @@ While you are reviewing, look for anything that is confusing and note to ask us 
 4. How could you find out more about renewable energy?
 5. What is one of the newest datasets available on the NRRD? Where could you find that?
 6. Where would you go to find information about your state? Are there any commodities produced on federal lands or waters for your state?
-7. What data is available for Native American lands?
+7. Name 3 kinds of data available for Native American lands.
 8. What webpage would you go to learn more about the General Allotment Act of 1887 (Dawes Act)? 
    * (hint: check in How Revenue Works).
 9. What is the difference between sales year and accounting year? Which is used in the federal sales dataset?
@@ -132,7 +132,7 @@ You might run into a general question that is not ODDD or ONRR specific. You pro
    * Keep track of your sources. Use citation tools, bookmarks, or keep a detailed list of references to ensure you properly attribute all information.
 
 ### Research scavenger hunt
-1. Where would you go to find out more about digital innovation in the federal government?
+1. What are two sites or blogs where you can learn more about digital innovation in the federal government?
 2. Where would you go to learn more about other agencies within the Department of the Interior? How many bureaus are within DOI?
 
 
