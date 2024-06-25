@@ -7,18 +7,18 @@ As an intern, we have professional expectations that your mentor on ODDD discuss
 Each of the following sections includes a scavenger hunt type of self-check – these are questions to help guide you as you explore our content. Don’t worry, we won’t test you on these! And keep in mind the wikis and websites are always available, so there’s no need to memorize their content. In fact, many ODDD team members reference the wikis and websites on daily basis! 
 
 ## Read the wikis
-The ODDD teams wikis are full of information on how to use the CMS, our user research process, pulling analytics, and so much more! 
+The ODDD team's wikis are full of information on how to use the CMS, our user research process, pulling analytics, and so much more! 
 There are 3 wikis:
 * [NRRD wiki](https://github.com/DOI-ONRR/nrrd/wiki/)
 * [ONRR.gov wiki](https://github.com/DOI-ONRR/onrr.gov-site/wiki)
 * [Blog wiki](https://github.com/DOI-ONRR/blog-nrrd/wiki)
 
-It’s ok and encouraged to take your time reading through the wikis. There is a TON of information on there and there is no expectation that you will be an expert in navigating the wikis nor an expert on the content within them.
+It’s ok and encouraged to take your time reading through the wikis. There is a TON of information and we do not expect you to be an expert in navigating the wikis nor an expert on the content within them.
 
 * Use the right-side navigation pane to browse topics. 
   * At the top of the right-side navigation, you can click the grey “Pages” drop-down to view all subsections for each topic in the navigation.
   * You can also use the search option with “Pages” to look for specific key words. To find this, toggle the “Pages” carrot.
-* If you find something in the wiki that needs updating and/or confusing, please let us know! The wiki is very easy to update, and we will include you in the process.
+* If you find something in the wiki that needs updating or is confusing, please let us know! The wiki is very easy to update, and we will include you in the process.
 
 ### Wiki scavenger hunt
 1. What pages would you find more information about ONRR.gov and NRRD user types, user scenarios or people that use our sites?
@@ -32,7 +32,7 @@ It’s ok and encouraged to take your time reading through the wikis. There is a
 7. Where would you go to learn how to check the accessibility of a PDF?
 8. What page(s) provide information about design for our sites?
 
-## Familiarize yourself with revenuedata.doi.gov (we call it "the NRRD or NRRD")
+## Familiarize yourself with revenuedata.doi.gov (we call it "the NRRD" or "NRRD")
 This is our data website. It also has a significant amount of information about how ONRR and revenue works.
 While you are reviewing, look for anything that is confusing and note to ask us about. We want our information to be in plain language and written to a mid-high school reading level, so your feedback is important.
 
@@ -113,7 +113,7 @@ This website contains all the resources and information industry needs to report
 10. How much did ONRR disburse to GOMESA in FY24? What is GOMESA?
 
 ## Researching outside of ODDD resources (the rest of the internet!)
-You might run into a general question that is not ODDD or ONRR specific. You probably have probably done plenty of research for your academic coursework, but government research can be a little different. Here are some tips on how to research online for topics that might come up while you’re working with ODDD.
+You might run into a general question that is not ODDD or ONRR specific. You probably have done plenty of research for your academic coursework, but government research can be a little different. Here are some tips on how to research online for topics that might come up while you’re working with ODDD.
 1. Define your research question
    * Clearly define your research question or objective. Understand what information you need and why. This will help you stay focused and avoid irrelevant information.
 2. Identify reliable sources
