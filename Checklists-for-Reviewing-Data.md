@@ -73,7 +73,7 @@ Query Data, in the 'Period' category, filter to either 'Calendar Year' or 'Fisca
 - [ ] One Land Type filter
 - [ ] One State
 - [ ] One Offshore Region
-- [ ] One to three Product
+- [ ] One to three Products
 - [ ] Downloads matches filtered data
 
 Download Page
@@ -109,7 +109,7 @@ Query Data - In the 'Period' category, filter to 'Monthly' and check the followi
    - [ ] One State 
    - [ ] One Offshore Region
    - [ ] One to three Commodities
-   - [ ] Clear All and change grouping
+   - [ ] Clear all and change grouping
    - [ ] Downloads matches filtered data
 
 Download Page
