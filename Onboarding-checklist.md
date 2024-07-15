@@ -121,7 +121,7 @@ Our research plans and findings are documented in the open as part of our GitHub
 ## General
 - [ ] **If you are new to GitHub, learn about how it works, and how to make it work for you**  
 GitHub is traditionally a development tool, not a design tool. It may take some time and experimenting to figure out how to work within its framework as a designer. Some places to start:
-  * **Download GitHub desktop and [add our repositories](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)
+  * **Download GitHub desktop and [add our repositories](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop)**
   * **Understand the [GitHub workflow](https://guides.github.com/introduction/flow/) that code-based changes to the website go through.**  
     Even if you won’t be contributing code changes, it helps to share the same vocabulary as your team.  
   * **Learn about [GitHub issues](https://guides.github.com/features/issues/)**  
