@@ -180,7 +180,7 @@ Oct 2018|Unavailable|
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | Report | 
 | :----- | :--------------------- | :--------- | :------ |
-| **FY 2024 Totals**|**868**|discovery (38), gomesa (12), Dividend (9)**|  | 
+| **FY 2024 Totals**|**868**|**discovery (38), gomesa (12), Dividend (9)**|  | 
 | September 2024|46|oil production (2), mcf (2)|
 | August 2024|54|markus (4), 2014 (2), District of Columbia (2), GOMESA (2)|
 | July 2024|37|appreciation (2), specific (2)|
