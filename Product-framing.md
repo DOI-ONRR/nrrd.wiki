@@ -21,45 +21,36 @@ Our NRRD [user types](https://github.com/ONRR/research/blob/main/nrrd-research/0
 
 ### Question answerers
 1. A **congressional staffer** needs specific, accurate data on oil royalties and disbursements because they need to provide support for a proposed bill. They need to quickly and easily find data about how much oil was produced on federal land in their state, how much royalty revenue was generated, and how much their state received. 
-
 _NRRD categories that meet their needs: Query Data_
 
 2. An **external liaison** for ONRR frequently fields questions from the public and congress, such as how much money the Gulf of Mexico generated from GOMESA. They look in databases first, then use NRRD to verify the answer or get URLs they can share with the question asker. 
-
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 3. A **BLM or DOI economist** uses NRRD to look up how much calendar year royalties, monthly royalties, and sales volume in order project future government revenues and determine fair market values. 
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Domain learners
-4. A **new county commissioner** in a western state with significant oil and gas production on federal land ran for office largely on a platform of government transparency and accountability. They want to know how extractive revenues from federal land are disbursed at the state and county level. Using NRRD, they find out how much was disbursed to their county and state each month. This data allows them to hold the state accountable, advocate for their constituents, and inform public debate about extractive industry in their county. 
-
+4. A **new county commissioner** in a western state with significant oil and gas production on federal land ran for office largely on a platform of government transparency and accountability. They want to know how extractive revenues from federal land are disbursed at the state and county level. Using NRRD, they find out how much was disbursed to their county and state each month. This data allows them to hold the state accountable, advocate for their constituents, and inform public debate about extractive industry in their county.
 _NRRD categories that meet their needs: Query Data, Explore Data_
 
-5. A **tribal leader**  is working with the federal government to simplify the land-use authorization process. They use NRRD to find information on the tribal leasing process. 
-
+5. A **tribal leader**  is working with the federal government to simplify the land-use authorization process. They use NRRD to find information on the tribal leasing process.
 _NRRD categories that meet their needs: How Revenue Works_
 
-6. An **intergovernmental affairs analyst** in the Office of the Secretary routinely pulls data to inform their interactions with Interior stakeholders. They have only one week to generate a GOMESA disbursements data trend analysis to present to Gulf state elected officials. They use NRRD to find detailed, up-to-date GOMESA raw data to use as the basis of the analysis. 
-
+6. An **intergovernmental affairs analyst** in the Office of the Secretary routinely pulls data to inform their interactions with Interior stakeholders. They have only one week to generate a GOMESA disbursements data trend analysis to present to Gulf state elected officials. They use NRRD to find detailed, up-to-date GOMESA raw data to use as the basis of the analysis.
 _NRRD categories that meet their needs: Data Downloads_
 
-7. A **public affairs officer** from an oil company uses NRRD to get numbers to use in press releases about their company’s extractive activities and to do comparisons against other companies. They trust the numbers are accurate because they come from a government site. 
-
+7. A **public affairs officer** from an oil company uses NRRD to get numbers to use in press releases about their company’s extractive activities and to do comparisons against other companies. They trust the numbers are accurate because they come from a government site.
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Agenda supporters
-8. An **analyst** for an NGO needs to research how public energy resources are used. They want to determine how much federal gas is vented and flared and whether the government is collecting revenues for that production. They also want to be able to pinpoint specific companies that have high flaring and venting volumes, so the companies can be held accountable. The analyst finds data on NRRD that they trust for gas production on federal lands and how the gas produced was used.  
-
+8. An **analyst** for an NGO needs to research how public energy resources are used. They want to determine how much federal gas is vented and flared and whether the government is collecting revenues for that production. They also want to be able to pinpoint specific companies that have high flaring and venting volumes, so the companies can be held accountable. The analyst finds data on NRRD that they trust for gas production on federal lands and how the gas produced was used.
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Storytellers
-9. A **student of public policy** is writing an academic paper focusing on how public land management balances recreation, energy production, and conservation priorities. They need to find federal production volumes and locations on the NRRD site and want to use that data to inform their claims about federal government land-use policy. 
-
+9. A **student of public policy** is writing an academic paper focusing on how public land management balances recreation, energy production, and conservation priorities. They need to find federal production volumes and locations on the NRRD site and want to use that data to inform their claims about federal government land-use policy.
 _NRRD categories that meet their needs: Explore Data_
 
-10. A **journalist** at a regional news outlet is writing a story about policy and energy production on public land. They’re looking for data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy. This information will help them back up their story with accurate numbers that haven’t been influenced by personal or political objectives. 
-
+10. A **journalist** at a regional news outlet is writing a story about policy and energy production on public land. They’re looking for data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy. This information will help them back up their story with accurate numbers that haven’t been influenced by personal or political objectives.
 _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 
 ## Product Goals 
