@@ -62,8 +62,8 @@ _NRRD categories that meet their needs: Explore Data_
 10. A **journalist** at a regional news outlet is writing a story about policy and energy production on public land. They’re looking for data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy. This information will help them back up their story with accurate numbers that haven’t been influenced by personal or political objectives.
 _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 
-### Internal collaborator
-ONRR sharers are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, an ONRR sharer provide the raw data to publish on the site. 
+### ONRR collaborator
+ONRR collaborator are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, an ONRR sharer provide the raw data to publish on the site. 
 
 11. The **ONRR program manager provides internal guidance** about ONRR’s internal data processes. They direct internal team members to NRRD to learn about how a dataset is formed. This allows the ONRR employees to build case studies about the data.
 
