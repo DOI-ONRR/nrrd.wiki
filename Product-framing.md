@@ -19,7 +19,10 @@ We are informing policy debates and raising public awareness by building the def
 The following are what we believe are specific and common use cases for NRRD, organized by user type.  These scenarios help us to focus our efforts in content design and site architecture. 
 Our NRRD [user types](https://github.com/ONRR/research/blob/main/nrrd-research/00_UserTypes/00_UserTypes.md) have additional information on what we know about our users.
 
+
 ### Question answerers
+Question Answerers generally come to the site with a known question and need to provide the answer to that question directly to the person who asked it. A large portion are internal ONRR analysts who field questions from external audiences and previously used the decommissioned internal site. Congressional staffers also often fall into this user type.
+
 1. A **congressional staffer** needs specific, accurate data on oil royalties and disbursements because they need to provide support for a proposed bill. They need to quickly and easily find data about how much oil was produced on federal land in their state, how much royalty revenue was generated, and how much their state received. 
 _NRRD categories that meet their needs: Query Data_
 
@@ -30,6 +33,8 @@ _NRRD categories that meet their needs: Query Data, Data Downloads_
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Domain learners
+Domain Learners are engaged at a higher level and want to understand the bigger picture. They are in charge of a domain, such as a federal government agency, state, county, or Native American tribe and want to know what is going on in that domain. They need to make decisions and answer questions based on what they see in the data.
+
 4. A **new county commissioner** in a western state with significant oil and gas production on federal land ran for office largely on a platform of government transparency and accountability. They want to know how extractive revenues from federal land are disbursed at the state and county level. Using NRRD, they find out how much was disbursed to their county and state each month. This data allows them to hold the state accountable, advocate for their constituents, and inform public debate about extractive industry in their county.
 _NRRD categories that meet their needs: Query Data, Explore Data_
 
@@ -43,15 +48,28 @@ _NRRD categories that meet their needs: Data Downloads_
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Agenda supporters
+Agenda Supporters are people who work for organizations, such as non-governmental organizations (NGOs), or are political appointees or congressional staffers who are committed to a cause. They look for data to support their cause and may revise their agenda based on what they find from exploring the data. They generally want to take action based on their agenda.
+
 8. An **analyst** for an NGO needs to research how public energy resources are used. They want to determine how much federal gas is vented and flared and whether the government is collecting revenues for that production. They also want to be able to pinpoint specific companies that have high flaring and venting volumes, so the companies can be held accountable. The analyst finds data on NRRD that they trust for gas production on federal lands and how the gas produced was used.
 _NRRD categories that meet their needs: Query Data, Data Downloads_
 
 ### Storytellers
+Storytellers are often journalists and academics who want to understand what is happening and learn from the data whether there’s a story to tell. They also come to the site when they already have a story in mind and need a number or want to flesh it out with information from multiple sources. Their primary goal is to tell the story in a compelling and factual way.
+
 9. A **student of public policy** is writing an academic paper focusing on how public land management balances recreation, energy production, and conservation priorities. They need to find federal production volumes and locations on the NRRD site and want to use that data to inform their claims about federal government land-use policy.
 _NRRD categories that meet their needs: Explore Data_
 
 10. A **journalist** at a regional news outlet is writing a story about policy and energy production on public land. They’re looking for data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy. This information will help them back up their story with accurate numbers that haven’t been influenced by personal or political objectives.
 _NRRD categories that meet their needs: Explore Data, How Revenue Works_
+
+### ONRR sharer
+ONRR sharers are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, an ONRR sharer provide the raw data to publish on the site. 
+
+11. The **ONRR program manager provides internal guidance** about ONRR’s internal data processes. They direct internal team members to NRRD to learn about how a dataset is formed. This allows the ONRR employees to build case studies about the data.
+
+12. An **ONRR employee** uses NRRD to validate their dataset. They have a different dataset that they want to QAQC. They use query data to find the publicly available values to check against their internal dataset quickly and easily.
+
+13. An **ONRR employee** who provides the raw data that will eventually be published on the NRRD site. This employee pulls the raw data from internal systems and sends it to the ODDD team, who then review the numbers and then publish on the NRRD site.
 
 ## Product Goals 
 | Goal                                                                                                          | Outcome                                                                                                                                                                                                             | Relevant scenarios            |
