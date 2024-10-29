@@ -11,9 +11,9 @@ Because natural resources data can require specialized knowledge to interpret an
 
 ## Our vision
 
-
 We are informing policy debates and raising public awareness by building the definitive source of timely and useful data about how the government manages federal energy and mineral resources, through revenue, production, and disbursements. We meet varied user needs by providing information and data in multiple formats.
 
+![Two triangles with the titles "Finding data on site" and "Usage of data". Different shapes represent user research participants, Question Answerer, Agenda Supporter, Domain Learner, Storyteller, and ONRR Collaborator.](https://github.com/DOI-ONRR/research/blob/main/nrrd-research/00_UserTypes/AllUsers-NRRDwiki-Oct2024.PNG)
 
 ## Key scenarios
 The following are what we believe are specific and common use cases for NRRD, organized by user type.  These scenarios help us to focus our efforts in content design and site architecture. 
@@ -63,7 +63,7 @@ _NRRD categories that meet their needs: Explore Data_
 _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 
 ### ONRR collaborators
-ONRR collaborator are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, an ONRR sharer provide the raw data to publish on the site. 
+ONRR collaborators are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, an ONRR sharer provide the raw data to publish on the site. 
 
 11. The **ONRR program manager provides internal guidance** about ONRR’s internal data processes. They direct internal team members to NRRD to learn about how a dataset is formed. This allows the ONRR employees to build case studies about the data.
 
