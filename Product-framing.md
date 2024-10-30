@@ -65,7 +65,7 @@ _NRRD categories that meet their needs: Explore Data, How Revenue Works_
 ### ONRR collaborators
 ONRR collaborators are often ONRR employees who typically use the NRRD site peripherally to complete a larger task internal to ONRR. In some cases, they provide the raw data to publish on the site. 
 
-11. The **ONRR program manager provides internal guidance** about ONRR’s internal data processes. They direct internal team members to NRRD to learn about how a dataset is formed. This allows the ONRR employees to build case studies about the data.
+11. The **ONRR program manager provides guidance** about ONRR’s data processes. They direct internal team members to NRRD to learn about how a dataset is formed. This allows the ONRR employees to build case studies about the data.
 
 12. An **ONRR employee** uses NRRD to validate their dataset. They have a different dataset that they want to QAQC. They use query data to find the publicly available values to check against their internal dataset quickly and easily.
 
