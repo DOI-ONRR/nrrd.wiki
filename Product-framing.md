@@ -69,7 +69,7 @@ ONRR collaborators are often ONRR employees who use the NRRD site peripherally t
 
 12. An **ONRR employee validates their dataset** using NRRD. They have a different dataset that they want to QAQC. They use query data to find the publicly available values to check against their internal dataset quickly and easily.
 
-13. An **ONRR employee** provides the raw data that will eventually be published on the NRRD site. This employee pulls the raw data from internal systems and sends it to the ODDD team, who then review the numbers and then publish on the NRRD site.
+13. An **ONRR employee** provides the raw data that will eventually be published on the NRRD site. This employee pulls the raw data from internal systems and sends it to the ODDD team, who then review the numbers and publish on the NRRD site.
 
 ## Product Goals 
 | Goal                                                                                                          | Outcome                                                                                                                                                                                                             | Relevant scenarios            |
