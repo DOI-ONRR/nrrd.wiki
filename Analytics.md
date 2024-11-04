@@ -110,8 +110,8 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
-|Oct 2024|337|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [onrr.gov](https://www.onrr.gov) |992<br>307<br>292|
-|**FY 2024 Totals**|7,161|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |56<br>32<br>24|
+|Oct 2024|337|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |56<br>32<br>24|
+|**FY 2024 Totals**|7,161|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) |992<br>307<br>292|
 
 
 
