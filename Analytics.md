@@ -42,8 +42,8 @@ Oct 2023|[October 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
-| Oct 2024 |65|hii (2), logs (2), Dividend (9)**|  
-| **FY 2024 Totals**|**868**|**discovery (38), gomesa (12), stumpage (2)|  
+| Oct 2024 |65|hii (2), logs (2), stumpage (2)|  
+| **FY 2024 Totals**|**868**|**discovery (38), gomesa (12), Dividend (9)**|  
 | **FY 2023 Totals**|**949**|**discovery (70), 3 (62), 276994 (29), gomesa (13)**|   
 | **FY 2022 Totals**|**701**|**3 (73), gomesa (13), american indian natural resources (6), lwcf (5)**|   
 | **FY 2021 Totals**|**526**|**gomesa (12), 3 (12), native american (7), glossary (6)**|   
