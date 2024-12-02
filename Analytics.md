@@ -28,18 +28,6 @@ Oct 2024 |10,775|7,071|5,987|
 :-----:|:-----:|
 Nov 2024|[November 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2024_11.pdf)
 Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2024_10.pdf)
-Sep 2024|[September 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_09.pdf)
-Aug 2024|[August 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_08.pdf)
-Jul 2024|[July 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_07.pdf)
-Jun 2024|[June 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_06.pdf)
-May 2024|[May 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_05.pdf)
-Apr 2024|[April 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_04.pdf)
-Mar 2024|[March 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_03.pdf)
-Feb 2024|[February 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_02.pdf)
-Jan 2024|[January 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2024_01.pdf)
-Dec 2023|[December 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2023_12.pdf)
-Nov 2023|[November 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2023_11.pdf)
-Oct 2023|[October 2023 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY24/nrrd_2023_10.pdf)
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
