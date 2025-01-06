@@ -12,6 +12,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Dec 2024 |7,872|4,328|3,571|
 Nov 2024 |9,686|5,723|4,369|
 Oct 2024 |10,775|7,071|5,987|
 **FY 2024 Totals** |**161,430**|**77,876**|**66,790**|
@@ -26,12 +27,14 @@ Oct 2024 |10,775|7,071|5,987|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Dec 2024|[December 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2024_12.pdf)
 Nov 2024|[November 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2024_11.pdf)
 Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2024_10.pdf)
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
+| Dec 2024 |30|history of native american reservation (3)|  
 | Nov 2024 |191|1 (6), test (4), 2 (3)|  
 | Oct 2024 |65|hii (2), logs (2), stumpage (2)|  
 | **FY 2024 Totals**|**868**|**discovery (38), gomesa (12), Dividend (9)**|  
@@ -45,6 +48,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| Dec 2024 |  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  (not set) | 1,614 (37.29%) <br> 895 (20.68%) <br> 227 (5.24%) | 
 | Nov 2024 |  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  (not set) | 1,999 (34.93%) <br> 1,192 (20.83%) <br> 331 (5.78%) | 
 | Oct 2024 |  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  [About](https://revenuedata.doi.gov/about/) | 1,934 (27.35%) <br> 1,622 (22.94%) <br> 368 (5.20%) | 
 | **FY 2024 Totals** |  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  (not set) | 22,192 (35.04%) <br> 11,703 (18.48%) <br> 4,276 (6.75%) | 
@@ -56,7 +60,8 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 
 ## Referring Pages
 | Month | Landing Page | Sessions | Source |
-| :----- | :---------------- | :-------- | :------ | 
+| :----- | :---------------- | :-------- | :------ |
+| Dec 2024| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) | 1,332<br>922<br>231| Google<br>Direct<br>Direct| 
 | Nov 2024| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) | 1,617<br>1,196<br>289| Google<br>Direct<br>Direct|
 | Oct 2024| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  [About](https://revenuedata.doi.gov/about/) | 1,538<br>1,306<br>365| Google<br>Direct<br>Direct|
 | **FY 2024 Totals**| [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) | 17,973<br>12,309<br>3,005| Google<br>Direct<br>Direct| 
@@ -70,6 +75,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile |
 | :----- | :------- | :------ | :------ | 
+| Dec 2024| 70.46% | 0.84% | 28.68% |  
 | Nov 2024| 74.50% | 0.96% | 24.61% |  
 | Oct 2024| 85.27% | 0.63% | 15.23% |  
 | **FY 2024 Totals**| **70.86%** | **1.05%** | **28.22%** |  
@@ -86,6 +92,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | 
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Dec 2024 |**Chrome (47.35%)** <br> Safari (7.81%) <br>  Edge (6.64%) <br> not set (6.10%) <br> Firefox (1.93%)  |**Safari (14.17%)** <br> **Chrome (12.24%)**| 
 | Nov 2024 |**Chrome (50.61%)** <br> Edge (8.45%) <br>  Safari (7.39%) <br> not set (5.58%) <br> Firefox (2.08%)  |**Safari (12.11%)** <br> **Chrome (11.31%)**| 
 | Oct 2024 |**Chrome (69.48%)** <br> Safari (5.04%) <br>  not set (4.81%) <br> Safari (4.38%) <br> Firefox (1.30%)  |Safari (8.18%) <br> Chrome (6.41%)| 
 | **FY 2024 Totals** |**Chrome (44.66%)** <br> Safari (8.95%) <br>  Edge (7.40%) <br> not set (7.16%) <br> Firefox (1.97%)  |**Safari (15.67%)** <br> **Chrome (11.48%)**| 
@@ -99,6 +106,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Downloads
 **Month**|**Total Unique Events**|**Document Downloaded**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
+|Dec 2024|223|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) <br> [All Revenue Excel](https://revenuedata.doi.gov/downloads/all_revenue.xlsx)|30<br>16<br>15|
 |Nov 2024|411|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [All Revenue Excel](https://revenuedata.doi.gov/downloads/all_revenue.xlsx) <br> [Monthly Revenue CSV](https://revenuedata.doi.gov/downloads/monthly_revenue.csv)|65<br>35<br>26|
 |Oct 2024|262|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Production CSV](https://revenuedata.doi.gov/downloads/monthly_production.csv) <br> [CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv)|34<br>28<br>20|
 |**FY 2024 Totals**|5,118|[Monthly Production CSV](https://revenuedata.doi.gov/downloads/monthly_production.csv) <br> [Calendar Year Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) <br> [Monthly Production Excel](https://revenuedata.doi.gov/downloads/monthly_production.xlsx)|607<br>520<br>433|
@@ -106,6 +114,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
+|Dec 2024|299|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) <br>  [Leases of allotted lands for mining purposes](https://www.law.cornell.edu/uscode/text/25/396) |42<br>21<br>20|
 |Nov 2024|381|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |53<br>32<br>23|
 |Oct 2024|337|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |56<br>32<br>24|
 |**FY 2024 Totals**|7,161|[BIA FAQs](https://www.bia.gov/frequently-asked-questions) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) |992<br>307<br>292|
