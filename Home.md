@@ -16,10 +16,6 @@ Our team follows [user-centered design and development practices](https://github
 
 We work in the open, with open-source tools. We believe this approach is a good fit for government. [All of our site changes]( https://github.com/ONRR/nrrd) and [issues]( https://github.com/ONRR/nrrd/issues) are captured here in our GitHub repository, and anyone can clone our codebase. [Our license is Creative Commons]( https://github.com/ONRR/doi-extractives-data/blob/dev/LICENSE.md) and in the public domain.
 
-### Our duty is to everyone
-
-We work for the people of the United States, and thus believe [our product and work processes must be accessible and inclusive to everyone]( https://revenuedata.doi.gov/blog/our-duty-design-for-accessibility/). As a result, accessibility is among our core success metrics.
-
 ## Products we maintain
 
 ### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
