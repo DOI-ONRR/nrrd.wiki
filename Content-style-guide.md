@@ -15,7 +15,6 @@
     + [Punctuation](#punctuation)
     + [Subscript and superscript](#subscript-and-superscript)
 - [Specific words and phrases](#specific-words-and-phrases)
-    + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
 - [Glossary terms in markdown](#glossary-terms) 
 - [Additional resources](#additional-resources) 
