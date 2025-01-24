@@ -125,8 +125,6 @@ In the beginning of fiscal year 24, we made a strategic decision to reassess our
     <br></br>
     Track the number of users who accepted recruitment and participated in the study 
     <br></br>
-    Inclusive research (how we plan research and document in the research plan)
-    <br></br>
     Track the number of findings/recommendations resulting from user research
     <br></br>
     Identify user-centered design efforts
