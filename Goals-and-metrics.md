@@ -22,9 +22,7 @@ In the beginning of fiscal year 24, we made a strategic decision to reassess our
     Follow accessibility standards 
     <br></br>
     Test for accessibility
-    <br></br>
-    Conduct inclusive research
-    </td>
+
   </tr>
   <tr>
     <th>What we’re measuring</th>
