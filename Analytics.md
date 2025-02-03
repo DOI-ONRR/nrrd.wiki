@@ -122,7 +122,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
-|Dec 2025|318|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [BOEM GOMESA PDF](https://www.boem.gov/sites/default/files/oil-and-gas-energy-program/Enercy-Economics/Econ/GMOESA.pdf)  |44<br>32<br>18|
+|Dec 2025|318|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [BOEM GOMESA PDF](https://www.boem.gov/sites/default/files/oil-and-gas-energy-program/Energy-Economics/Econ/GOMESA.pdf)  |44<br>32<br>18|
 |Dec 2024|299|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) <br>  [Leases of allotted lands for mining purposes](https://www.law.cornell.edu/uscode/text/25/396) |42<br>21<br>20|
 |Nov 2024|381|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |53<br>32<br>23|
 |Oct 2024|337|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://www.onrr.gov) <br>  [Handbook of Federal Indian Law](https://archive.org/details/ERIC_ED061008/page/n1) |56<br>32<br>24|
