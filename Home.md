@@ -4,10 +4,6 @@
 
 <p align="center"><em>This wiki is home to our documentation for <a href="https://revenuedata.doi.gov/">Natural Resources Revenue Data</a> and details about the Open Data, Design, and Development (ODDD) Team's processes.<br>For information about about our other website see our <a href="https://github.com/ONRR/onrr.gov-site/wiki">ONRR.gov wiki</a>.</em></p>
 
-## Principles
-
-Our working principles are based largely on those of [18F]( https://18f.gsa.gov/), with whom we partnered on earlier versions of the site between 2014 and 2018.
-
 ### User-centered design and development
 
 Our team follows [user-centered design and development practices](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at nrrd@onrr.gov.
