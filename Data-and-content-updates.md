@@ -121,12 +121,12 @@ Here are issues found in previous FY Production datasets:
 ### Revenue - Federal Revenue by Company
 
 Here are issues found in previous CY Federal Revenue by Company datasets:
-* All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY2013-CY2019.CSV"
+* All updates are to be made in the CSV file located at: "Repository > Show in explorer > database > Static > csv > federal_revenue_by_company_CY20##.CSV"
 * Before adding in the new data, make sure the dataset DORC sent does not have any $0.00 or blank cells in the revenue column. If it does, confirm with DORC that it is ok to delete these line items.
 * In the new dataset, also make sure that the revenue agency types all have spaces between the dashes. For example, it should be "ONRR - Royalties" and not "ONRR-Royalties". If there are no spaces in between the dashes, use Excel's find and replace to make sure all agency type names are corrected.
-* This file name (federal_revenue_by_company_CY2013-CY2019.CSV) needs to be updated to reflect that the most recent CY.
-* The data tab within the CSV file also needs to be updated to remove "CY20" from it.
-* There is an excel file in the same location as the CSV. This file does not need updating and should be removed.
+* This file name (federal_revenue_by_company_CY20##.CSV) needs to be updated to reflect that the most recent CY.
+* Within this file, remove the old CY data, and replace it with the newest CY data only. Make sure that the column headings do not change.
+* Update the revenue-by-company.yaml file at "nrrd\database\changelog\changelog-data" to have the new CY file name.
 
 ### Revenue true-up
 
