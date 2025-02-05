@@ -21,8 +21,6 @@ In order to get `NewPerson` productively contributing to the Open Data, Design, 
 ## Get access to GitHub so that you can complete this checklist
   - [ ] Follow [our instructions](https://github.com/DOI-ONRR/nrrd/wiki/How-to-join-DOI-ONRR-GitHub) to get a license so you can access our GitHub. 
 
-  - [ ] Follow [18F’s setup instructions](https://handbook.18f.gov/github/#setup) to create a GitHub account, or link an existing account to your government work. (Skip steps #4 and #5)
-
   - [ ] Let the Product Manager (or anyone who is an admin) know when your account has been created, and what your username is. Ask them to add you as a member or contributor to the project repository so that you can make contributions, and to add you to the ONRR GitHub organization.
 
   - [ ] Subscribe to the [NRRD repository](https://github.com/DOI-ONRR/nrrd) and [ONRR.gov repository](https://github.com/DOI-ONRR/onrr.gov-site) (through the [GitHub watch feature](https://help.github.com/articles/watching-and-unwatching-repositories/)) to get notifications of project activity. We also have separate repos for [user research](https://github.com/DOI-ONRR/research) and the [blog](https://github.com/DOI-ONRR/blog-nrrd), that you should subscribe to.
