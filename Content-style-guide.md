@@ -19,9 +19,6 @@
 - [Glossary terms in markdown](#glossary-terms) 
 - [Additional resources](#additional-resources) 
 
-## Introduction 
-- This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
-
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
 
