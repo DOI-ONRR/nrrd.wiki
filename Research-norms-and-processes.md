@@ -4,7 +4,7 @@ Our research plans and findings are documented in the open as part of our GitHub
 
 ## NRRD's user research practice
 
-This document describes past norms for how we've done research on the NRRD project, supplemented with resources on how we do research at [18F](https://18f.gsa.gov). These are not perfect best practices; this is just a list of tips, tricks, and common elements to help you get started.
+This document describes past norms for how we've done research on the NRRD project. These are not perfect best practices; this is just a list of tips, tricks, and common elements to help you get started.
 
 - [Plan your research](#plan-your-research)
     + [Write a research plan](#write-a-research-plan)
