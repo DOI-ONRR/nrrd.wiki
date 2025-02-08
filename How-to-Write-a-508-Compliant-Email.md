@@ -100,4 +100,4 @@ Check Accessibility will check for accessibility options and provide a list of f
 
 **References**
 
-This guide draws heavily from the 18F Accessibility Guide and the Microsoft guide titled “Make your Outlook email accessible to people with disabilities” (https://support.microsoft.com/en-us/office/make-your-outlook-email-accessible-to-people-with-disabilities-71ce71f4-7b15-4b7a-a2e3-cf91721bbacb). 
+This guide draws heavily from the Microsoft guide titled [“Make your Outlook email accessible to people with disabilities”](https://support.microsoft.com/en-us/office/make-your-outlook-email-accessible-to-people-with-disabilities-71ce71f4-7b15-4b7a-a2e3-cf91721bbacb). 
