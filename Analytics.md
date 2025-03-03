@@ -38,7 +38,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
-| Feb 2025 |75|fisacl year revenue, 2004 - 2023 (2), GOMESA (3), Surface (3), Colorado (3)| 
+| Feb 2025 |75|fisacl year revenue, 2004 - 2023 (2), GOMESA (2), Surface (2), Colorado (2)| 
 | Jan 2025 |98|GOMESA (5), finance (3), gulf of mexico (3), methane (3)| 
 | Dec 2024 |30|history of native american reservation (3)|  
 | Nov 2024 |191|1 (6), test (4), 2 (3)|  
