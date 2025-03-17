@@ -8,6 +8,7 @@ This page is for documenting technical solutions or tips to technical issues rel
   * [Service account passwords](#Service-account-passwords)
   * [Hasura password access](#hasura-password-access)
   * [Database backups](#database-backups)
+  * [Manual builds and deployments](#manual-builds-and-deployments)
   
 
 
@@ -91,3 +92,49 @@ In a separate terminal window, run the following command from the `database/back
 You will be prompted for the user password listed when the tunnel was opened. Paste it in and press enter. The database will be dumped into the `database_backup.pg` file. 
 
 Commit the updated backup file to the repository and push to the remote. Once merged to `dev`, all subsequent database changes will include the database change you applied.
+
+# Manual builds and deployments
+
+In the event that CircleCI is unavailable, follow these steps to manually build and deploy the NRRD. Please note that you will need to install Node (or nvm) and the aws cli locally. From the `nrrd` project directory in terminal, issue the following commands:
+
+### Set environment variables
+```
+# build environment variables
+export CIRCLE_STAGE="nrrd-preview"
+export CIRCLE_BRANCH="<your-github-branch>"
+export GATSBY_HASURA_URI="https://hasura-sandbox.app.cloud.gov/v1/graphql"
+
+# aws environment variables
+export AWS_ACCESS_KEY_ID="<access-key-id>"
+export AWS_SECRET_ACCESS_KEY="<secret-access-key>"
+export AWS_REGION="us-gov-west-1"
+export AWS_BUCKET_NAME="<bucket>"
+```
+
+### Sync downloads to local
+```
+aws s3 sync "s3://${AWS_BUCKET_NAME}/downloads/" ./static/downloads
+```
+
+### Build the site
+```
+npm run clean; npm run build
+```
+
+### Deploy
+For preview:
+```
+aws s3 sync public "s3://${AWS_BUCKET_NAME}/sites/${CIRCLE_BRANCH}/"
+```
+
+For dev and prod:
+You will need to install the Cloud Foundry (CF) CLI tool. See [cloud.gov](https://cloud.gov/docs/getting-started/setup/#set-up-the-command-line) for instructions. After logging in and pointing to the appropriate space, run the following command.
+
+```
+cf push dev-nrrd -f ./manifest.yml
+```
+for dev or
+```
+cf push nrrd -f ./manifest.yml
+```
+for prod
