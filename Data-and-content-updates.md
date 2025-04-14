@@ -35,6 +35,11 @@ When making regular updates to monthly data sets, use the Github issue label "Ma
    * Remember to save your work!
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements."
+1. Within GitHub desktop, click:
+   * Repository > Show in explorer > nrrd > src > compontents > fact sheet > FactSheetBanner.js.
+   * Open the .jsfile in VSCode.
+   * Update the date published for the fact sheet at the bottom of the file. 
+   * Remember to save your work!
 1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
 1. For Pull Requests:
    * For these monthly data uploads, we usually do one monthly Pull Request for all the uploads.
