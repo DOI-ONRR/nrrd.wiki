@@ -118,9 +118,9 @@ For data issues that are beyond the scope of regular data updates, including tro
 
 Here are issues found in previous CY Production datasets:
 * Within the "Product" column, make sure the units are with the product name. 
-    * For example, make sure the product say "Clay (ton)" instead of just "Clay". In the CY24 datasets, none of the units were included and we had to manually add them in for each product.
+    * For example, make sure the products say "Clay (ton)" instead of just "Clay". In the CY24 datasets, none of the units were included and we had to manually add them in for each product.
 * Within the "Product" column, make sure there are no commas within the geothermal product lines.
-    * For example, make sure geothermal products are listed like "Geothermal - direct use - millions of gallons (mgal)"
+    * For example, make sure geothermal products are listed like "Geothermal - direct use - millions of gallons (mgal)" and NOT "Geothermal - direct use, millions of gallons (mgal)"
 * Also for geothermal products, make sure it's "Direct Use" not "Direct Utilization" for consistency.
 
 
