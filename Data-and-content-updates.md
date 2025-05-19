@@ -122,6 +122,7 @@ Here are issues found in previous CY Production datasets:
 * Within the "Product" column, make sure there are no commas within the geothermal product lines.
     * For example, make sure geothermal products are listed like "Geothermal - direct use - millions of gallons (mgal)" and NOT "Geothermal - direct use, millions of gallons (mgal)"
 * Also for geothermal products, make sure it's "Direct Use" not "Direct Utilization" for consistency.
+* Check to see if "Geothermal - direct use - millions of pounds (mlb)" is present in the dataset. In CY24, this product was incorrectly reported. If present, check with DORC-DISC-RV to verify that it is indeed correct.
 
 
 ### Production - Fiscal Year
