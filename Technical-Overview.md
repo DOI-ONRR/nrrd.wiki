@@ -10,7 +10,7 @@ We use [JAMstack](https://jamstack.org/what-is-jamstack/) as our architectural d
 ## Development Environment
 * [Gatsbyjs](https://www.gatsbyjs.com/) - Static site generator and our development environment setup
 * [Docker](https://www.docker.com/) - We have dockerized our development environment to easily get started on any platform (except for government issued laptops)
-* [CircleCI](https://app.circleci.com/projects/project-dashboard/github/ONRR/) - Provides continuous integration, creates previews and runs tests 
+* [GitHub Actions](https://github.com/features/actions) - CI/CD (Continuous Integration and Continuous Deployment) tool built into GitHub. It allows us to automate tasks, such as building, testing, and deploying your website, directly from our repository
 
 ## Frontend Overview
 * [Reactjs](https://reactjs.org/) - Client side state management
