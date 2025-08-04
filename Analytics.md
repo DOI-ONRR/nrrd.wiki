@@ -170,7 +170,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
-|Jul 2025|308|[onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) |39<br>28<br>24|
+|Jul 2025|308|[onrr.gov](https://onrr.gov) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) |39<br>28<br>24|
 |Jun 2025|437|[GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov)   |29<br>22<br>17|
 |May 2025|259|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [onrr.gov](https://onrr.gov)   |31<br>26<br>18|
 |Apr 2025|186|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases)  |28<br>14<br>11|
