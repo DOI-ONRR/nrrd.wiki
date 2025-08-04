@@ -12,6 +12,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Jul 2025 |10,953|6,276|5,254|
 Jun 2025 |9,354|4,742|3,750|
 May 2025 |10,624|6,181|4,983|
 Apr 2025 |10,370|6,477|5,125|
@@ -33,6 +34,7 @@ Oct 2024 |10,775|7,071|5,987|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Jul 2025|[July 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_07.pdf)
 Jun 2025|[June 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_06.pdf)
 May 2025|[May 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_05.pdf)
 Apr 2025|[April 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_04.pdf)
@@ -46,6 +48,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
+| Jul 2025 |45|american soda (3), discovery (3)| 
 | Jun 2025 |39|test (4), gulf of mexico (3), columbia basin (2), gomesa (2), shell (2), solar (2)| 
 | May 2025 |59|solar (6), native land in america (4), new owner (3), gas (3), nevada (3)| 
 | Apr 2025 |37|Gulf of Mexico Security Act (2), bronco utah operations (2), gas lease (2), mineral owner (2), solar (2)| 
@@ -66,6 +69,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| July 2025 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br>   [Offshore Gulf](https://revenuedata.doi.gov/explore/offshore-gulf) | 1,284 (20.46%) <br> 508 (8.09%) <br> 367 (5.85%) | 
 | June 2025 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br>   (not set) | 1,811 (38.19%) <br> 627 (13.22%) <br> 292 (6.16%) | 
 | May 2025 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br>   (not set) | 1,127 (28.10%) <br> 907 (22.61%) <br> 311 (7.75%) | 
 | Apr 2025 |  [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Home](https://revenuedata.doi.gov/) <br>  (not set) | 855 (23.00%) <br> 848 (22.81%) <br> 293 (7.88%) | 
@@ -85,6 +89,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source |
 | :----- | :---------------- | :-------- | :------ |
+| July 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Offshore Gulf](https://revenuedata.doi.gov/explore/offshore-gulf) | 1,259<br>361<br>332| Direct<br>Google<br>Google|
 | June 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Offshore Gulf](https://revenuedata.doi.gov/explore/offshore-gulf) | 1,798<br>472<br>240| Direct<br>Google<br>Google|
 | May 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) | 1,174<br>709<br>158| Direct<br>Google<br>Direct|
 | Apr 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) | 866<br>606<br>208| Direct<br>Google<br>Direct|
@@ -105,6 +110,7 @@ Oct 2024|[October 2024 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile |
 | :----- | :------- | :------ | :------ | 
+| Jul 2025| 80.17% | 0.36% | 19.59% |
 | Jun 2025| 85.30% | 0.36% | 14.34% |
 | May 2025| 79.51% | 0.68% | 19.94% | 
 | Apr 2025| 79.96% | 0.58% | 19.54% | 
@@ -128,6 +134,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | 
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Jul 2025 |**Chrome (56.66%)** <br> **Edge (10.02%)** <br>  not set (7.63%)  |Safari (9.26%) <br> Chrome (8.75%)|
 | Jun 2025 |**Chrome (66.97%)** <br> Edge (8.13%) <br>  not set (5.59%)  |Chrome (6.50%) <br> Safari (6.42%)|
 | May 2025 |**Chrome (54.56%)** <br> not set (8.05%) <br>  Safari (7.11%)  |Safari (9.39%) <br> Chrome (8.70%)|
 | Apr 2025 |**Chrome (53.23%)** <br> **Edge (11.45%)** <br>  Safari (8.09%)  |Safari (8.52%) <br> Chrome (8.23%)| 
@@ -148,6 +155,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Downloads
 **Month**|**Total Unique Events**|**Document Downloaded**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
+|Jul 2025|299|[CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) <br> [Monthly Revenue CSV](https://revenuedata.doi.gov/downloads/monthly_revenue.csv) <br> [FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) |23<br>23<br>22|
 |Jun 2025|254|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Revenue CSV](https://revenuedata.doi.gov/downloads/monthly_revenue.csv) <br> [Federal Revenue by Company CSV](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.csv) |28<br>18<br>14|
 |May 2025|285|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Production Excel](https://revenuedata.doi.gov/downloads/monthly_production.xlsx) <br> [CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) |36<br>22<br>21|
 |Apr 2025|254|[CY Revenue CSV](https://revenuedata.doi.gov/downloads/calendar_year_revenue.csv) <br> [Federal Revenue by Company CSV](https://revenuedata.doi.gov/downloads/federal_revenue_by_company.csv) <br> [Monthly Revenue CSV](https://revenuedata.doi.gov/downloads/monthly_revenue.csv) |33<br>28<br>23|
@@ -162,7 +170,9 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
-|May 2025|437|[GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov)   |39<br>28<br>24|
+|Jul 2025|308|[onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) |39<br>28<br>24|
+|Jun 2025|437|[GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov)   |29<br>22<br>17|
+|May 2025|259|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br> [onrr.gov](https://onrr.gov)   |31<br>26<br>18|
 |Apr 2025|186|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases)  |28<br>14<br>11|
 |Mar 2025|300|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases)  |33<br>25<br>22|
 |Feb 2025|404|[BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases)  |40<br>30<br>28|
