@@ -11,7 +11,7 @@ When making regular updates to monthly data sets, use the Github issue label "Ma
       * REVENUE TROUBLESHOOTING: 
           * There is no need to rename the file. You will be moving that new monthly file into the location above at a later step. 
           * Make sure the revenue value column is formatted as a number (not currency) without commas and a negative sign for negative numbers instead of parentheses. 
-          * Make sure that "Federal" listed in land class column for "Not Tied to a Lease" land category column.
+          * Make sure that "Federal" listed in the land class column for "Not Tied to a Lease" land category columns.
       * DISBURSEMENTS: delete the first row in the file and change the column name from "state name" to "state".
    * The file needs to be saved as a .CSV and NOT an Excel workbook for the upload.
    * Open the .CSV file in notepad. Check to make sure there are no extra commas at the end of the data/document. If there are extra commas, delete them and save the document. (These commas can prevent the data from properly uploading.)
