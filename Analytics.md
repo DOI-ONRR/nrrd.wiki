@@ -37,6 +37,7 @@ Oct 2024 |10,775|7,071|5,987|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+**Fiscal Year 2025**|[FY 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_FY.pdf)
 Sep 2025|[September 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_09.pdf)
 Aug 2025|[August 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_08.pdf)
 Jul 2025|[July 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY25/nrrd_2025_07.pdf)
