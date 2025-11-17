@@ -1,16 +1,16 @@
 **This page is for older analytics, October 2017 - September 2025.**
 
 ## Table of contents
-- [Users, sessions & page views](##Users,-sessions-&-page-views)
-- [Monthly Dashboard Report](##Monthly-Dashboard-Report)
-- [Site Searches](##Site-Searches)
-- [Landing Pages](##Landing-Pages) 
-- [Referring Pages](##Referring-Pages)
-- [Devices](##Devices)
-- [Browsers](##Browsers)
-- [Downloads](##Downloads)
-- [Outbound Links](##Outbound-Links)
-- [Analytics we are no longer tracking](##Analytics-we-are-no-longer-tracking)
+- [Users, sessions & page views](#Users,-sessions--page-views)
+- [Monthly Dashboard Report](#Monthly-Dashboard-Report)
+- [Site Searches](#Site-Searches)
+- [Landing Pages](#Landing-Pages) 
+- [Referring Pages](#Referring-Pages)
+- [Devices](#Devices)
+- [Browsers](#Browsers)
+- [Downloads](#Downloads)
+- [Outbound Links](#Outbound-Links)
+- [Analytics we are no longer tracking](#Analytics-we-are-no-longer-tracking)
 
 ## Users, sessions & page views
 ![Users, session, and page views on a line chart. Numbers are in table below.](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/NRRD_Users_Archive.PNG)
