@@ -1,7 +1,7 @@
 **This page is for older analytics, October 2017 - September 2025.**
 
 ## Table of contents
-- [Users, sessions & page views](#Users-sessions--page-views)
+- [Users, sessions, & page views](#Users-sessions--page-views)
 - [Monthly Dashboard Report](#Monthly-Dashboard-Report)
 - [Site Searches](#Site-Searches)
 - [Landing Pages](#Landing-Pages) 
