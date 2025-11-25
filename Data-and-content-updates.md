@@ -37,10 +37,15 @@ When making regular updates to monthly data sets, use the Github issue label "Ma
    * Remember to save your work!
 1. Then, you need to commit. 
    * In summary section of the Commit in GitHub desktop, write a brief description such as "uploaded monthly disbursements."
-1. Within GitHub desktop, click:
+1. TO UPDATE FACT SHEET: Within GitHub desktop, click:
    * Repository > Show in explorer > nrrd > src > compontents > fact sheet > FactSheetBanner.js.
    * Open the .jsfile in VSCode.
    * Update the date published for the fact sheet at the bottom of the file. 
+   * Remember to save your work!
+1. TO UPDATE WHAT'S NEW: Within GitHub desktop, click:
+   * Repository > Show in explorer > nrrd > src > compontents > section > ReleaseDetails > ReleaseDetails.js
+   * Open the .jsfile in VSCode.
+   * Update the links to the relevant links that have been updated with this release. 
    * Remember to save your work!
 1. Hit the commit button and create a Pull Request. If you are committing to an existing pull request, it will append the new information. You will use the same preview link to see your updates. 
 1. For Pull Requests:
