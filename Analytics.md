@@ -12,6 +12,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**
 :-----:|:-----:|:-----:|:-----:|
+Jan 2026 |8,557|5,000|4,265|
 Dec 2025 |12,460|8,393|7,424|
 Nov 2025 |15,874|10,463|9,363|
 Oct 2025 |15,182|10,730|9,788|
@@ -28,6 +29,7 @@ Oct 2025 |15,182|10,730|9,788|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Jan 2026|[January 2026 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/nrrd_2026_01.pdf)
 Dec 2025|[December 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/nrrd_2025_12.pdf)
 Nov 2025|[November 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/nrrd_2025_11.pdf)
 Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrrd-research/Analytics/FY26/nrrd_2025_10.pdf)
@@ -36,6 +38,7 @@ Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
+| Jan 2025 |34|payment history (4),when did native americans get their land taken (2)|
 | Dec 2025 |90|discovery (17), alaska (3), test (3)|
 | Nov 2025 |127|discovery (68), gomesa (3), mining (2)|
 | Oct 2025 |121|discovery (68)|
@@ -51,6 +54,7 @@ Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| Jan 2026 | [Home](https://revenuedata.doi.gov/) <br> [Explore](https://revenuedata.doi.gov/explore) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) | 989 (19.78%) <br> 638 (12.76%) <br> 607 (12.14%) | 
 | Dec 2025 | [Home](https://revenuedata.doi.gov/) <br> [Coal Excise Tax](https://revenuedata.doi.gov/how-revenue-works/coal-excise-tax) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) | 1,058 (12.61%) <br> 799 (9.52%) <br> 679 (8.09%) | 
 | Nov 2025 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> [Explore](https://revenuedata.doi.gov/explore) | 1,153 (11.02%) <br> 956 (9.14%) <br> 417 (3.99%) | 
 | Oct 2025 | [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-revenue-works/native-american-ownership-governance/) <br> not set | 2,006 (18.36%) <br> 1,267 (11.60%) <br> 375 (3.43%) | 
@@ -65,6 +69,7 @@ Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Referring Pages
 | Month | Landing Page | Sessions | Source |
 | :----- | :---------------- | :-------- | :------ |
+| Jan 2026| [Home](https://revenuedata.doi.gov/) <br> [Explore](https://revenuedata.doi.gov/explore) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/)  |641<br>389<br>335| Direct<br>Direct<br>Google|
 | Dec 2025| [Coal Excise Tax](https://revenuedata.doi.gov/how-revenue-works/coal-excise-tax) <br> [Home](https://revenuedata.doi.gov/) <br> [Archive- Greenlee Case Study](https://revenuedata.doi.gov/archive/case-studies/greenlee/)  |781<br>741<br>379| Direct<br>Direct<br>Direct|
 | Nov 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Query Data](https://revenuedata.doi.gov/query-data/)  | 861<br>673<br>346| Direct<br>Google<br>Direct|
 | Oct 2025| [Home](https://revenuedata.doi.gov/) <br> [Native American Governance](https://revenuedata.doi.gov/how-it-works/native-american-ownership-governance/) <br> [Query Data](https://revenuedata.doi.gov/query-data/)  | 1,952<br>1,014<br>236| Direct<br>Google<br>Direct|
@@ -80,6 +85,7 @@ Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Devices
 | Month | Desktop | Tablet | Mobile |
 | :----- | :------- | :------ | :------ | 
+| Jan 2026| 88.39% | 0.89% | 11.07% |
 | Dec 2025| 92.84% | 0.36% | 6.84% |
 | Nov 2025| 92.21% | 0.30% | 7.50% |
 | Oct 2025| 93.65% | 0.15% | 5.94% |
@@ -98,6 +104,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers | 
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Jan 2026 |**Chrome (75.24%)**, Edge (6.31%),  Safari (3.70%), not set (2.13%), Firefox (1.71%) |Chrome (5.32%), Safari (4.85%)|
 | Dec 2025 |**Chrome (80.19%)**, Edge (6.60%),  Firefox (5.45%), Safari (5.13%) |Chrome (3.64%), Safari (3.02%)|
 | Nov 2025 |**Chrome (82.77%)**, Safari (3.37%),  Edge (3.01%), not set (2.66%) |Safari (3.82%), Chrome (3.21%)|
 | Oct 2025 |**Chrome (85.09%)**, Edge (3.23%),  not set (2.78%), Safari (2.43%) |Safari (3.11%), Chrome (2.61%)|
@@ -113,6 +120,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Downloads
 **Month**|**Total Unique Events**|**Document Downloaded**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
+|Jan 2026|189|[Monthly Disbursements Excel](https://revenuedata.doi.gov/downloads/monthly_disbursements.xlsx) <br> [FY Disbursements Excel](https://revenuedata.doi.gov/downloads/fiscal_year_disbursements.xlsx) <br> [FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) |16<br>14<br>12|
 |Dec 2025|274|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Production CSV](https://revenuedata.doi.gov/downloads/monthly_Production.csv) <br> [FY Disbursements Excel](https://revenuedata.doi.gov/downloads/fiscal_year_disbursements.xlsx) |26<br>19<br>17|
 |Nov 2025|195|[FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Production CSV](https://revenuedata.doi.gov/downloads/monthly_Production.csv) <br> [CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) |21<br>14<br>13|
 |Oct 2025|242|[CY Production CSV](https://revenuedata.doi.gov/downloads/calendar_year_production.csv) <br> [FY Revenue CSV](https://revenuedata.doi.gov/downloads/fiscal_year_revenue.csv) <br> [Monthly Production CSV](https://revenuedata.doi.gov/downloads/monthly_Production.csv) |20<br>20<br>17|
@@ -122,6 +130,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 ## Outbound Links
 **Month**|**Total Unique Events**|**Outbound Link**|**Event Count**|
 :-----:|:-----:|:-----:|:-----:|
+|Jan 2026|230| [onrr.gov](https://onrr.gov) <br> [GitHub NRRD Releases](https://www.github.com/ONRR/nrrd/releases) <br>  [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation)  |53<br>22<br>16|
 |Dec 2025|238| [Archive to Prod](https://www.revenuedata.doi.gov) <br> [onrr.gov](https://onrr.gov) <br>  [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation)  |22<br>22<br>20|
 |Nov 2025|261| [onrr.gov](https://onrr.gov) <br> [Archive to Prod](https://www.revenuedata.doi.gov) <br> [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation)  |31<br>23<br>22|
 |Oct 2025|267| [BIA FAQs - Indian Reservation](https://www.bia.gov/faqs/what-federal-indian-reservation) <br> [Archive to Prod](https://www.revenuedata.doi.gov) <br> [onrr.gov](https://onrr.gov) |25<br>23<br>17|
