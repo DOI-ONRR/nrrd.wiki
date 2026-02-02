@@ -38,7 +38,7 @@ Oct 2025|[October 2025 Dashboard](https://github.com/ONRR/research/blob/main/nrr
 ## Site Searches
 | Month | Total Unique Searches | Top Terms |
 | :----- | :--------------------- | :--------- | 
-| Jan 2025 |34|payment history (4),when did native americans get their land taken (2)|
+| Jan 2025 |34|payment history (4), when did native americans get their land taken (2)|
 | Dec 2025 |90|discovery (17), alaska (3), test (3)|
 | Nov 2025 |127|discovery (68), gomesa (3), mining (2)|
 | Oct 2025 |121|discovery (68)|
