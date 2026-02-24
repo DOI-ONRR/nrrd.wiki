@@ -9,7 +9,7 @@ We use [JAMstack](https://jamstack.org/what-is-jamstack/) as our architectural d
 
 ## Development Environment
 * [Gatsbyjs](https://www.gatsbyjs.com/) - Static site generator and our development environment setup
-* [Docker](https://www.docker.com/) - We have dockerized our development environment to easily get started on any platform (except for government issued laptops)
+* [Docker](https://www.docker.com/) - We have dockerized our development environment to easily get started on any platform 
 * [GitHub Actions](https://github.com/features/actions) - CI/CD (Continuous Integration and Continuous Deployment) tool built into GitHub. It allows us to automate tasks, such as building, testing, and deploying your website, directly from our repository
 
 ## Frontend Overview
@@ -27,6 +27,3 @@ We use [JAMstack](https://jamstack.org/what-is-jamstack/) as our architectural d
 * Previews - User Acceptance testing, each code branch has a preview site generated
 * [ESLint](https://eslint.org/) - Code syntax and formatting
 * [Jest](https://jestjs.io/en/) - Javascript Testing Framework
-* [react-testing-library](https://testing-library.com/docs/intro) - Integration, Unit testing
-* [puppeteer](https://github.com/puppeteer/puppeteer) - End to End testing
-* [lighthouse](https://github.com/GoogleChrome/lighthouse) - Performance and Accessibility testing
